@@ -115,8 +115,8 @@ BugContest,21
     5,PINSIR,13,14
     5,SCYTHER,13,14
 PokeRadar,40
-    50,BUTTERFREE,15,18
     50,BEEDRILL,15,18
+    50,BUTTERFREE,15,18
 #-------------------------------
 [031] # Route 3
 Land,21
@@ -309,3 +309,10 @@ Land,21
     10,PIKACHU,11,14
     10,SANDSHREW_1,11,14
     10,VULPIX_1,11,14
+#-------------------------------
+[076] # Battle Frontier Demo
+Land,21
+    20,CHARMANDER,5
+    20,FROAKIE,5
+    20,TREECKO,5
+    20,KORAIDON,70
