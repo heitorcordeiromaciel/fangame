@@ -4,7 +4,7 @@
 
 ---
 
-## 🧱 1. Raid Den System (Core Structure)
+## 1. Raid Den System (Core Structure)
 System that manages raid den spawns, data persistence, and initiation.
 
 ### ✅ Done
@@ -22,7 +22,7 @@ System that manages raid den spawns, data persistence, and initiation.
 
 ---
 
-## 🔢 2. Raid Pokémon Generation
+## 2. Raid Pokémon Generation
 Dynamic and fair raid Pokémon generation based on star rating and BST.
 
 ### ✅ Done
@@ -39,7 +39,7 @@ Dynamic and fair raid Pokémon generation based on star rating and BST.
 
 ---
 
-## 💎 3. Tera Raid Battle Rules
+## 3. Tera Raid Battle Rules
 Special mechanics for Tera raids.
 
 ### ✅ Done
@@ -57,7 +57,7 @@ Special mechanics for Tera raids.
 
 ---
 
-## 🛡️ 4. Midbattle Raid Mechanics
+## 4. Midbattle Raid Mechanics
 Replicating Gen 8/9 boss mechanics.
 
 ### 🛠️ To Do
@@ -70,7 +70,7 @@ Replicating Gen 8/9 boss mechanics.
 
 ---
 
-## ⏳ 5. Raid Turn Timer
+## 5. Raid Turn Timer
 Implements loss after turn limit is reached.
 
 ### 🛠️ To Do
@@ -81,7 +81,7 @@ Implements loss after turn limit is reached.
 
 ---
 
-## 🎁 6. Raid Loot & Rewards
+## 6. Raid Loot & Rewards
 Post-battle rewards system based on star level.
 
 ### 🛠️ To Do
@@ -93,7 +93,7 @@ Post-battle rewards system based on star level.
 
 ---
 
-## 🖼️ 7. Den UI / Visual Interface
+## 7. Den UI / Visual Interface
 Replace text-based interface with proper UI scene.
 
 ### 🛠️ To Do
@@ -108,7 +108,7 @@ Replace text-based interface with proper UI scene.
 
 ---
 
-## ⚡ 8. Max Raid System (Future)
+## 8. Max Raid System (Future)
 Structure for Dynamax boss raids.
 
 ### 🛠️ To Do
@@ -120,7 +120,7 @@ Structure for Dynamax boss raids.
 
 ---
 
-## 🧪 9. Debugging & Testing Tools
+## 9. Debugging & Testing Tools
 Dev tools to help with rapid testing.
 
 ### 🛠️ To Do
@@ -131,7 +131,7 @@ Dev tools to help with rapid testing.
 
 ---
 
-## 🎨 10. Visual Polish & Bonus Features
+## 10. Visual Polish & Bonus Features
 Optional but immersive extras.
 
 ### 🛠️ To Do
