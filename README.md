@@ -50,10 +50,10 @@ Special mechanics for Tera raids.
 - [x] Status immunities: :SLEEP, :FROZEN, :OHKO, :ATTRACT, etc.
 
 ### 🛠️ To Do
-- [ ] Visual display for **Tera Type icon**
-- [ ] Add Tera Type icon in battle/status bar
+- [x] Visual display for **Tera Type icon**
+- [x] Add Tera Type icon in battle/status bar
 - [ ] Prevent player Terastallizing in raids
-- [ ] Add Tera crystal **break animation**
+- [x] Add Tera crystal **break animation**
 
 ---
 
@@ -97,8 +97,8 @@ Post-battle rewards system based on star level.
 Replace text-based interface with proper UI scene.
 
 ### 🛠️ To Do
-- [ ] Create `Scene_RaidDen` and UI scene
-- [ ] Show:
+- [x] Create `Scene_RaidDen` and UI scene
+- [x] Show:
   - Pokémon silhouette/sprite
   - Star rating (⭐️ icons)
   - Tera type icon
