@@ -156,6 +156,26 @@ HeadbuttHigh
     30,SHROOMISH,14,17
     20,BURMY,12,15
 #-------------------------------
+[033] # Route 1
+Land,21
+    10,BULBASAUR,5
+    10,CATERPIE,5
+    10,DREEPY,5
+    10,EEVEE,5
+    10,FRIGIBAX,5
+    10,LARVITAR,5
+    10,NIDORANfE,5
+    10,NIDORANmA,5
+    10,PIDGEY,5
+    10,SHROOMISH,5
+    10,WEEDLE,5
+Water,10
+    20,BUIZEL,5
+    20,DRATINI,5
+    20,QUAXLY,5
+    20,SQUIRTLE,5
+    20,TYMPOLE,5
+#-------------------------------
 [034] # Ice Cave
 Cave,5
     40,SWINUB,16,18
@@ -314,5 +334,19 @@ Land,21
 Land,21
     20,CHARMANDER,5
     20,FROAKIE,5
-    20,TREECKO,5
     20,KORAIDON,70
+    20,TREECKO,5
+#-------------------------------
+[077] # Route 1
+Land,21
+    10,BULBASAUR,5
+    10,CATERPIE,5
+    10,DREEPY,5
+    10,EEVEE,5
+    10,FRIGIBAX,5
+    10,LARVITAR,5
+    10,NIDORANfE,5
+    10,NIDORANmA,5
+    10,PIDGEY,5
+    10,SHROOMISH,5
+    10,WEEDLE,5
