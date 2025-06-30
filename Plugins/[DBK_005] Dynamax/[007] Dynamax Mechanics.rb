@@ -74,6 +74,7 @@ class Game_Temp
     case rule.to_s.downcase
     when "wilddynamax" then rules["wildBattleMode"] = :dynamax
     when "nodynamax"   then rules["noDynamax"]      = var
+    when "dynamaxadventures" then rules["wildBattleMode"] = :dynamax
     else
       dynamax_add_battle_rule(rule, var)
     end
@@ -107,7 +108,7 @@ MidbattleHandlers.add(:midbattle_global, :wild_dynamax_battle,
         battle.disablePokeBalls = true
         battle.sosBattle = false if defined?(battle.sosBattle)
         battle.totemBattle = nil if defined?(battle.totemBattle)
-        foe.damageThreshold = 20
+        foe.damageThreshold = 0
       else
         battle.wildBattleMode = nil
       end
@@ -120,6 +121,31 @@ MidbattleHandlers.add(:midbattle_global, :wild_dynamax_battle,
       ch = battle.choices[idxBattler]
       if !foe.movedThisRound? && ch[0] == :UseMove
         ch[2] = foe.moves[ch[1]]
+      end
+    when "BattleEndWin"
+      if battle.wildBattleMode == :dynamax
+        $stats.wild_dynamax_battles_won += 1
+      end
+    end
+  }
+)
+
+MidbattleHandlers.add(:midbattle_global, :dynamax_adventures,
+  proc { |battle, idxBattler, idxTarget, trigger|
+    next if !battle.wildBattle? || pbInSafari?
+    next if battle.wildBattleMode != :dynamax
+    foe = battle.battlers[1]
+    next if !foe.wild?
+    logname = _INTL("{1} ({2})", foe.pbThis, foe.index)
+    case trigger
+    when "RoundStartCommand_1_foe"
+      if battle.pbCanDynamax?(foe.index)
+        PBDebug.log("[Midbattle Global] #{logname} will Dynamax")
+        foe.display_dynamax_moves
+        battle.pbDynamax(foe.index)
+        foe.effects[PBEffects::Dynamax] = -1
+      else
+        battle.wildBattleMode = nil
       end
     when "BattleEndWin"
       if battle.wildBattleMode == :dynamax
