@@ -8,6 +8,25 @@ module DynamaxAdventure
   require_relative "Plugins/DynamaxAdventures/battle"
   RENTAL_POOL = eval(File.read("Plugins/DynamaxAdventures/rental_pool.rb"))
   SPECIAL_POOL = eval(File.read("Plugins/DynamaxAdventures/special_pool.rb"))
+  EVENT_TYPES = {
+    :scientist => { sprite: "Graphics/Plugins/DynamaxAdventures/scientist.png" },
+    :healer    => { sprite: "Graphics/Plugins/DynamaxAdventures/healer.png" },
+    :shopkeeper=> { sprite: "Graphics/Plugins/DynamaxAdventures/shopkeeper.png" },
+    :berry     => { sprite: "Graphics/Plugins/DynamaxAdventures/berry.png" }
+}
+  EVENT_POSITIONS = {
+    [0, 1] => [347, 1132],
+    [0, 5] => [568, 1116],
+    [1, 2] => [320, 918],
+    [1, 3] => [116, 970],
+    [2, 4] => [308, 662],
+    [3, 4] => [150, 648],
+    [4, 9] => [336, 364],
+    [5, 7] => [584, 898],
+    [6, 8] => [639, 665],
+    [7, 8] => [790, 666],
+    [8, 9] => [584, 364]
+}
 
   class MapScene
     # Constants
@@ -32,16 +51,20 @@ module DynamaxAdventure
     end
 
     def main
-      create_viewport
-      create_map
-      assign_raid_pokemon
-      create_nodes
-      create_clouds
-
       @caught_pokemon = []
-
+      create_viewport
       rental_scene = RentalSelectionScene.new
       rental_data = rental_scene.main
+      if rental_data.nil?
+        dispose_all
+        return :cancelled
+      end
+      create_map
+      assign_raid_pokemon
+      assign_events_between_nodes
+      create_nodes
+      create_events
+      create_clouds
 
       @temp_party = rental_data.map { |data| build_pokemon(data) }
 
@@ -65,18 +88,23 @@ module DynamaxAdventure
         end
 
         # Player confirmed battle, advance
-        current_node = next_node
 
         if data
+          event_key = [current_node, next_node].sort
+          event = @path_events[event_key]
+          handle_event(event) if event
           result = BattleLauncher.start_raid(data, boss: current_node == 9, temp_party: @temp_party)
 
           # Check if the player lost the battle (blackout)
-          if $game_temp.in_battle && $game_temp.battle_end_type == 2  # 2 = player lost
+          if result[:outcome] == 2  # 2 = player lost
             pbMessage(_INTL("You were defeated... The Dynamax Adventure is over."))
             fade_out
             dispose_all
+            choose_final_catch
             return  # Exit immediately and end the adventure
           end
+
+        current_node = next_node
 
           # Handle caught Pokémon only if player won and something was caught
           handle_caught_pokemon(result[:caught_pokemon], current_node == 9) if result[:caught_pokemon]
@@ -89,6 +117,61 @@ module DynamaxAdventure
     end
 
     private
+
+    def handle_event(event)
+      case event
+      when :scientist
+        data = RENTAL_POOL.sample
+        poke = build_pokemon(data)
+        pbMessage(_INTL("A Scientist offers you a new Pokémon: {1}!", poke.name))
+        
+        choices = @temp_party.each_with_index.map { |p, i| _INTL("Swap with #{p.name}?") }
+        choices << _INTL("Do not swap")  # Option to decline swapping
+        choice = pbMessage(_INTL("Would you like to swap?"), choices, choices.length)
+        if choice < @temp_party.size
+          @temp_party[choice] = poke
+          pbMessage(_INTL("You swapped in #{poke.name}."))
+        else
+          pbMessage(_INTL("You decided not to swap."))
+        end
+
+      when :healer
+        @temp_party.each(&:heal)
+        pbMessage(_INTL("A kind woman heals your team!"))
+
+      when :shopkeeper
+        items = [:LEFTOVERS, :FOCUSSASH, :CHOICESCARF, :SITRUSBERRY].sample(4)
+        choices = items.map { |i| GameData::Item.get(i).name }
+        choices << _INTL("Do not take anything")  # Already here
+        item_choice = pbMessage(_INTL("Shopkeeper: Choose an item to give to one Pokémon."), choices, choices.length)
+        if item_choice < items.length
+          item = items[item_choice]
+          mon_choices = @temp_party.map { |p| _INTL("Give to #{p.name}") }
+          mon_choices << _INTL("Cancel")  # Add cancel option here too
+          mon_index = pbMessage(_INTL("Which Pokémon should hold the #{GameData::Item.get(item).name}?"), mon_choices, mon_choices.length)
+          if mon_index < @temp_party.size
+            @temp_party[mon_index].item = item
+            pbMessage(_INTL("#{GameData::Item.get(item).name} was given to #{@temp_party[mon_index].name}."))
+          else
+            pbMessage(_INTL("You decided not to give the item."))
+          end
+        else
+          pbMessage(_INTL("You decided not to take any items."))
+        end
+
+      when :berry
+        mon_choices = @temp_party.map { |p| _INTL("Give Sitrus Berry to #{p.name}") }
+        mon_choices << _INTL("Cancel")  # Option to decline berry
+        mon_index = pbMessage(_INTL("A pile of Berries!"), mon_choices, mon_choices.length)
+        if mon_index < @temp_party.size
+          @temp_party[mon_index].item = :SITRUSBERRY
+          pbMessage(_INTL("Sitrus Berry was given to #{@temp_party[mon_index].name}."))
+        else
+          pbMessage(_INTL("You decided not to take the berry."))
+        end
+      end
+    end
+
 
     def build_pokemon(data)
       pkmn = Pokemon.new(data[:species], 65)
@@ -128,6 +211,59 @@ module DynamaxAdventure
         @raid_pokemon_per_node[node_id] = (node_id == 9 ? boss_pokemon : rental_pool.pop)
       end
     end
+
+    def assign_events_between_nodes
+      all_connections = []
+      NODE_CONNECTIONS.each do |from, tos|
+        tos.each do |to|
+          all_connections << [from, to].sort
+        end
+      end
+
+      all_connections.uniq!
+      all_connections.shuffle!
+
+      event_types = EVENT_TYPES.keys.shuffle
+      @path_events = {}
+
+      # Always assign 2 guaranteed different events
+      guaranteed = event_types.shift(2)
+      guaranteed.each do |event|
+        break if all_connections.empty?
+        connection = all_connections.pop
+        @path_events[connection] = event
+      end
+
+      # The remaining 2 event types each have a 50% chance to spawn
+      event_types.each do |event|
+        next if all_connections.empty?
+        if rand < 0.20
+          connection = all_connections.pop
+          @path_events[connection] = event
+        end
+      end
+    end
+
+
+    def create_events
+      @event_sprites = []
+      @path_events.each do |(from, to), event_type|
+        key = [from, to].sort
+        pos = EVENT_POSITIONS[key]
+        next unless pos
+
+        sprite = Sprite.new(@viewport)
+        sprite.bitmap = Bitmap.new(EVENT_TYPES[event_type][:sprite])
+
+        # Center sprite on position
+        sprite.x = pos[0]
+        sprite.y = pos[1]
+        sprite.z = 7
+
+        @event_sprites << sprite
+      end
+    end
+
 
     def create_nodes
       @node_sprites = []
@@ -282,13 +418,36 @@ module DynamaxAdventure
       @map_sprite&.dispose
       @node_sprites&.each(&:dispose)
       @cloud_sprites&.each(&:dispose)
+      @event_sprites&.each(&:dispose)
       @viewport&.dispose
     end
   end
 
   def self.show_map
     $game_switches[67] = true
+    $game_switches[68] = true
+
     MapScene.new.main
+
+    # Always perform manual fade-in after the adventure ends
+    viewport = Viewport.new(0, 0, Graphics.width, Graphics.height)
+    viewport.z = 9999
+    sprite = Sprite.new(viewport)
+    sprite.bitmap = Bitmap.new(Graphics.width, Graphics.height)
+    sprite.bitmap.fill_rect(0, 0, Graphics.width, Graphics.height, Color.new(0, 0, 0))
+    sprite.opacity = 255
+
+    64.times do
+      sprite.opacity -= 4
+      Graphics.update
+    end
+
+    sprite.dispose
+    viewport.dispose
+
     $game_switches[67] = false
+    $game_switches[68] = false
   end
+
+
 end

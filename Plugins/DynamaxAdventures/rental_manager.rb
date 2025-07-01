@@ -16,11 +16,17 @@ module DynamaxAdventure
     end
 
     def main
-      # Initialize the first set of 4 options
       refill_options
-
       setup_graphics
+      @cancelled = false
       selection_loop
+
+      # Skip fade and return if player canceled
+      if @cancelled
+        fade_out
+        dispose
+        return nil
+      end
 
       # Fade out before transition to MapScene
       @viewport.color = Color.new(0, 0, 0, 0)
@@ -50,19 +56,35 @@ module DynamaxAdventure
       @sprites["selector"] = Sprite.new(@viewport)
       @sprites["selector"].bitmap = Bitmap.new(SELECTOR_PATH)
       @sprites["selector"].x = 236 - 10 # slightly left of the rental icons (256 - 20)
-      @sprites["selector"].y = 64
+      @sprites["selector"].y = 80
 
       @sprites["icons"] = []
-      @rental_options.each_with_index do |data, i|
-          pkmn = Pokemon.new(data[:species], 65)
-          pkmn.form = data[:form] || 0
+      @sprites["gmax_tags"] = []
 
-          icon = PokemonIconSprite.new(pkmn, @viewport)
-          icon.x = 256
-          icon.y = 64 + (i * 64)
-          icon.z = 1
-          @sprites["icons"] << icon
+      @rental_options.each_with_index do |data, i|
+        pkmn = Pokemon.new(data[:species], 65)
+        pkmn.form = data[:form] || 0
+        pkmn.gmax_factor = data[:gmax] || false
+
+        icon = PokemonIconSprite.new(pkmn, @viewport)
+        icon.x = 256
+        icon.y = 64 + (i * 64)
+        icon.z = 1
+        @sprites["icons"] << icon
+
+        # Add G-Max tag if applicable
+        if pkmn.gmax_factor
+          gmax_sprite = Sprite.new(@viewport)
+          gmax_sprite.bitmap = Bitmap.new("Graphics/Plugins/DynamaxAdventures/gmax_factor.png")
+          gmax_sprite.x = icon.x + 32
+          gmax_sprite.y = icon.y + 32
+          gmax_sprite.z = 2
+          @sprites["gmax_tags"] << gmax_sprite
+        else
+          @sprites["gmax_tags"] << nil
+        end
       end
+
       @sprites["confirm_label"] = Sprite.new(@viewport)
       @sprites["confirm_label"].bitmap = Bitmap.new(200, 32)  # Adjust size if needed
 
@@ -110,42 +132,51 @@ module DynamaxAdventure
     end
 
     def selection_loop
-    index = 0
-    loop do
+      index = 0
+      loop do
         Graphics.update
         Input.update
 
+        # Player attempts to cancel selection
+        if Input.trigger?(Input::B)
+          if pbConfirmMessage("Exit Dynamax Adventures and return to the map?")
+            @cancelled = true
+            return
+          end
+        end
+
         # If selection is complete, wait for player to confirm starting the adventure
         if @selected_pokemon.size >= TOTAL_SELECTIONS
-        @sprites["selector"].visible = false
+          @sprites["selector"].visible = false
 
-        if Input.trigger?(Input::C)
+          if Input.trigger?(Input::C)
             if pbConfirmMessage("Start Dynamax Adventures?")
-            break  # exit the loop and return the selected Pokémon
+              break  # exit the loop and return the selected Pokémon
             else
-            pbMessage("Take your time.")
+              pbMessage("Take your time.")
             end
-        end
-        next
+          end
+          next
         end
 
         @sprites["selector"].visible = true
         @sprites["selector"].y = 80 + index * 64
 
         if Input.trigger?(Input::UP)
-        index = (index - 1) % @rental_options.size
-        pbPlayCursorSE
+          index = (index - 1) % @rental_options.size
+          pbPlayCursorSE
         elsif Input.trigger?(Input::DOWN)
-        index = (index + 1) % @rental_options.size
-        pbPlayCursorSE
+          index = (index + 1) % @rental_options.size
+          pbPlayCursorSE
         elsif Input.trigger?(Input::C)
-        pbPlayDecisionSE
-        if pbConfirmMessage("Choose this Pokémon?")
+          pbPlayDecisionSE
+          if pbConfirmMessage("Choose this Pokémon?")
             add_to_selection(index)
+          end
         end
-        end
+      end
     end
-    end
+
 
     def add_to_selection(index)
     # Save selected data
@@ -165,6 +196,28 @@ module DynamaxAdventure
     # Add selected icon to the left
     pkmn = Pokemon.new(data[:species], 65)
     pkmn.form = data[:form] || 0
+    pkmn.shiny = data[:shiny] || false
+    pkmn.gmax_factor = data[:gmax] || false
+
+    # Set IVs if present
+    if data[:ivs]
+      data[:ivs].each { |stat, val| pkmn.iv[stat] = val.clamp(0, 31) }
+    end
+
+    # Set Ability
+    if data[:ability]
+      species_data = GameData::Species.get(data[:species])
+      ability_index = species_data.abilities.find_index(data[:ability])
+      pkmn.ability_index = ability_index || 0
+    end
+
+    # Set Moves
+    if data[:moves]
+      data[:moves].each do |move_id|
+        pkmn.learn_move(move_id)
+      end
+    end
+
     icon = PokemonIconSprite.new(pkmn, @viewport)
     icon.x = 64
     icon.y = 64 + ((@selected_pokemon.size - 1) * 64) + 5
@@ -173,21 +226,44 @@ module DynamaxAdventure
     end
 
     def refresh_rental_icons
-        @sprites["icons"].each { |icon| icon.dispose }
-        @sprites["icons"] = []
+      @sprites["icons"].each { |icon| icon.dispose }
+      @sprites["icons"] = []
+      if @sprites["gmax_tags"]
+        @sprites["gmax_tags"].each { |s| s&.dispose }
+        @sprites["gmax_tags"] = []
+      end
 
-        @rental_options.each_with_index do |data, i|
-            pkmn = Pokemon.new(data[:species], 65)
-            pkmn.form = data[:form] || 0
+      @rental_options.each_with_index do |data, i|
+        pkmn = Pokemon.new(data[:species], 65)
+        pkmn.form = data[:form] || 0
+        pkmn.gmax_factor = data[:gmax] || false
 
-            icon = PokemonIconSprite.new(pkmn, @viewport)
-            icon.x = 256
-            icon.y = 64 + i * 64
-            icon.z = 1
-            @sprites["icons"] << icon
+        icon = PokemonIconSprite.new(pkmn, @viewport)
+        icon.x = 256
+        icon.y = 64 + i * 64
+        icon.z = 1
+        @sprites["icons"] << icon
+
+        if pkmn.gmax_factor
+          gmax_sprite = Sprite.new(@viewport)
+          gmax_sprite.bitmap = Bitmap.new("Graphics/Plugins/DynamaxAdventures/gmax_factor.png")
+          gmax_sprite.x = icon.x + 32
+          gmax_sprite.y = icon.y + 32
+          gmax_sprite.z = 2
+          @sprites["gmax_tags"] << gmax_sprite
+        else
+          @sprites["gmax_tags"] << nil
         end
+      end
     end
 
+    def fade_out
+      @viewport.color = Color.new(0, 0, 0, 0)
+      64.times do
+        @viewport.color.alpha += 4
+        Graphics.update
+      end
+    end
 
     def dispose
       @sprites.each_value do |val|
