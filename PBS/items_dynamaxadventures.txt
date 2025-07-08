@@ -1,0 +1,5 @@
+[DYNITEORE]
+Name = Dynite Ore
+NamePlural = Dynite Ores
+Pocket = 1
+Description = A mysterious ore left behind by a Dynamax pokemon, something could happen if you give it to a collector.

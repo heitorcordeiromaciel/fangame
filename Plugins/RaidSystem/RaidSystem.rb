@@ -354,6 +354,8 @@ module TeraRaid
     setBattleRule("databoxStyle", :Long)
     setBattleRule("setSlideSprite", "still")
     setBattleRule("raidStyleCapture", true)
+    setBattleRule("backdrop","tera2")
+    setBattleRule("base","tera1")
     setBattleRule("editWildPokemon", {
       :tera_type => tera_type,
       :terastallized => true,
