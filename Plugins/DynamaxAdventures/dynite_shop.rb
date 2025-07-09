@@ -1,18 +1,19 @@
 class DyniteShopNPC
   # Prices for items in Dynite Ore
   ITEM_PRICES = {
-    :POTION      => 5,
-    :SUPERPOTION => 10,
-    :HYPERPOTION => 20,
-    :REVIVE      => 30,
+    :CHERISHBALL => 5,
+    :ABILITYCAPSULE => 100,
+    :BOTTLECAP => 150,
+    :ABILITYPATCH => 200,
+    :GOLDBOTTLECAP => 300
   }
 
-  # Pokémon for sale with their prices and properties
+  # Pokémon for exchange with their prices and properties
   POKEMON_FOR_SALE = [
     { species: :ARTICUNO_1, level: 70, shiny: false, price: 300 },
-    { species: :ZAPDOS_1,   level: 70, shiny: false,  price: 300 },
-    { species: :MOLTRES_1, level: 70, shiny: false, price: 300 },
-    # Add more here as you like
+    { species: :ZAPDOS_1,   level: 70, shiny: false, price: 300 },
+    { species: :MOLTRES_1,  level: 70, shiny: false, price: 300 },
+    # Add more here as needed
   ]
 
   def initialize
@@ -21,73 +22,73 @@ class DyniteShopNPC
   end
 
   def interact
-    pbMessage("Welcome to the Dynite Shop! Spend your Dynite Ore here.")
-
+    pbMessage("Ah, a fellow Dynite enthusiast! I trade rare treasures for Dynite Ore.")
+    
     loop do
-      main_choices = ["Buy Items", "Buy Pokémon", "Leave"]
-      main_choice = pbMessage("What would you like to do?", main_choices, main_choices.size)
+      main_choices = ["Trade for Items", "Trade for Pokémon", "Leave"]
+      main_choice = pbMessage("What are you looking to exchange today?", main_choices, main_choices.size)
       break if main_choice == 2  # Leave
 
       case main_choice
-      when 0 then buy_items
-      when 1 then buy_pokemon
+      when 0 then trade_items
+      when 1 then trade_pokemon
       end
     end
 
-    pbMessage("Thanks for visiting the Dynite Shop!")
+    pbMessage("Keep exploring! There's always more Dynite Ore out there!")
   end
 
   private
 
-  def buy_items
+  def trade_items
     loop do
       choices = @items.map { |item| "#{GameData::Item.get(item).name} - #{ITEM_PRICES[item]} Ore" }
       choices << "Back"
-      choice = pbMessage("Select an item to buy:", choices, choices.size)
+      choice = pbMessage("These are the treasures I've gathered. Anything catch your eye?", choices, choices.size)
       break if choice == choices.size - 1
 
       item = @items[choice]
       price = ITEM_PRICES[item]
 
       if $bag.has?(:DYNITEORE, price)
-        if pbConfirmMessage("Buy 1 #{GameData::Item.get(item).name} for #{price} Dynite Ore?")
+        if pbConfirmMessage("Hand over #{price} Dynite Ore for a #{GameData::Item.get(item).name}?")
           $bag.remove(:DYNITEORE, price)
           $bag.add(item, 1)
-          pbMessage("You bought a #{GameData::Item.get(item).name}!")
+          pbMessage("A fine trade! Here's your #{GameData::Item.get(item).name}.")
         end
       else
-        pbMessage("You don't have enough Dynite Ore.")
+        pbMessage("Hmm... you're short on Dynite Ore for that one.")
       end
     end
   end
 
-  def buy_pokemon
+  def trade_pokemon
     loop do
-      choices = @pokemon.map.with_index do |pkmn_data, i|
+      choices = @pokemon.map do |pkmn_data|
         name = GameData::Species.get(pkmn_data[:species]).name
         "#{name} Lv#{pkmn_data[:level]} - #{pkmn_data[:price]} Ore"
       end
       choices << "Back"
-      choice = pbMessage("Select a Pokémon to buy:", choices, choices.size)
+      choice = pbMessage("Some incredible partners I've come across... interested in one?", choices, choices.size)
       break if choice == choices.size - 1
 
       pkmn_data = @pokemon[choice]
       price = pkmn_data[:price]
 
       if $bag.has?(:DYNITEORE, price)
-        if pbConfirmMessage("Buy #{GameData::Species.get(pkmn_data[:species]).name} for #{price} Dynite Ore?")
+        if pbConfirmMessage("Exchange #{price} Dynite Ore for #{GameData::Species.get(pkmn_data[:species]).name}?")
           $bag.remove(:DYNITEORE, price)
           pkmn = create_pokemon(pkmn_data)
           if $player.party_full?
             pbAddPokemonSilent(pkmn)
-            pbMessage("Your party is full. The Pokémon was sent to your PC.")
+            pbMessage("No space? No worries — it's waiting in your PC.")
           else
             $player.party.push(pkmn)
-            pbMessage("You received a #{pkmn.name}!")
+            pbMessage("Treat #{pkmn.name} well! It’s got quite the history.")
           end
         end
       else
-        pbMessage("You don't have enough Dynite Ore.")
+        pbMessage("Afraid you don’t have enough Ore for that beauty.")
       end
     end
   end
