@@ -1,0 +1,6 @@
+Name       = Vallaran Pokemon
+Version    = 1.0
+Essentials = 21.1
+Requires   = Deluxe Battle Kit,1.2.3
+Website    = null
+Credits    = Heitor

@@ -5,7 +5,8 @@ class DyniteShopNPC
     :ABILITYCAPSULE => 100,
     :BOTTLECAP => 150,
     :ABILITYPATCH => 200,
-    :GOLDBOTTLECAP => 300
+    :GOLDBOTTLECAP => 300,
+    :EXPCANDYXL => 10
   }
 
   # Pokémon for exchange with their prices and properties

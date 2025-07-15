@@ -1,0 +1,25 @@
+[SCORCHREFLEX]
+Name = Scorch Reflex
+Type = FIRE
+Category = Special
+Power = 45
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+Priority = 1
+FunctionCode = ScorchReflex
+Flags = CanProtect,CanMirrorMove
+Description = The user bursts into flames in response to a threat. This move can be used while asleep and is stronger during sleep.
+[COLLAPSESHOT]
+Name = Collapse Shot
+Type = DRAGON
+Category = Special
+Power = 90
+Accuracy = 100
+PP = 10
+Priority = -3
+Target = NearOther
+FunctionCode = CollapseShot
+Flags = Protect, Mirror
+Description = Can only be used while asleep. The user switches out after attacking.
+
