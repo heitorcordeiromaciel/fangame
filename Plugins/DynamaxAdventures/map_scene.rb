@@ -292,11 +292,20 @@ ADVENTURE_DATA = DynamaxAdventureData.constants.map { |k| DynamaxAdventureData.c
     def build_pokemon(data)
       pkmn = Pokemon.new(data[:species], 65)
       pkmn.form = data[:form] || 0
+      pkmn.gmax_factor = data[:gmax]
+      species_data = GameData::Species.get(data[:species])
+      index = species_data.abilities.index(data[:ability])
+      if index.nil?
+        index = species_data.hidden_abilities.index(data[:ability])
+        if index
+          pkmn.ability_index = index + 2
+        end
+      else
+        pkmn.ability_index = index
+      end
       pkmn.shiny = data[:shiny] || false
       data[:ivs]&.each { |stat, val| pkmn.iv[stat] = val.clamp(0, 31) }
       spec_data = GameData::Species.get(data[:species])
-      pkmn.ability = data[:ability]
-      pkmn.gmax_factor = data[:gmax]
       pkmn.item = nil
       if data[:moves]
         data[:moves].each_with_index { |move, i| pkmn.moves[i] = Pokemon::Move.new(move) }

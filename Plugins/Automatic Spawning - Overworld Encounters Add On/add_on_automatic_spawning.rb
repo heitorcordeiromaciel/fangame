@@ -23,7 +23,7 @@
 # Settings
 #===============================================================================
 module VisibleEncounterSettings
-  AUTO_SPAWN_SPEED = 30 # default 60
+  AUTO_SPAWN_SPEED = 1 # default 60
   #You can set the speed of automatic pokemon spawning, i.e. the ability of pokemon
   # to spawn automatically even without even moving the player.
   #0   - means that pokemon only spawn while the player is moving

@@ -16,10 +16,10 @@ Type = DRAGON
 Category = Special
 Power = 90
 Accuracy = 100
-PP = 10
+TotalPP = 10
 Priority = -3
 Target = NearOther
 FunctionCode = CollapseShot
-Flags = Protect, Mirror
+Flags = CanProtect, CanMirrorMoveMirror
 Description = Can only be used while asleep. The user switches out after attacking.
 
