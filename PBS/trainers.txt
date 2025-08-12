@@ -5,6 +5,25 @@ LoseText = A very good battle, indeed!
 Pokemon = DIGLETT,10
 Pokemon = BONSLY,11
 #-------------------------------
+[TRAINER_sigrid,Sigrid]
+LoseText = You're good!
+Pokemon = DREEPY,5
+    Form = 1
+#-------------------------------
+[TRAINER_sigrid,Sigrid,1]
+LoseText = You're good!
+Pokemon = AXEW,5
+    Form = 1
+#-------------------------------
+[TRAINER_sigrid,Sigrid,2]
+LoseText = You're good!
+Pokemon = CHARMANDER,5
+    Form = 4
+#-------------------------------
+[SCIENTIST_Astrid,Astrid]
+LoseText = You're good!
+Pokemon = DREEPY,5
+#-------------------------------
 [LEADER_Brock,Brock]
 Items = FULLRESTORE,FULLRESTORE
 LoseText = Very good.

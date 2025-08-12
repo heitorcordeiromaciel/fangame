@@ -10,36 +10,36 @@ module QuestModule
   Quest1 = {
     :ID => "1",
     :Name => "Introductions",
-    :QuestGiver => "Little Boy",
-    :Stage1 => "Look for clues.",
-    :Location1 => "Lappet Town",
-    :QuestDescription => "Some wild Pokémon stole a little boy's favourite toy. Find those troublemakers and help him get it back.",
-    :RewardString => "Something shiny!"
+    :QuestGiver => "Mom",
+    :Stage1 => "Grab the mail from the mailbox.",
+    :Stage2 => "Deliver mail to mom.",
+    :Location1 => "Solvheim Town",
+    :Location2 => "Your house.",
+    :QuestDescription => "Mom asked you to get the mail for her, she's waiting for something important.",
+    :RewardString => "nil"
   }
   
   # Here's an extension of the above that includes multiple stages
   Quest2 = {
     :ID => "2",
-    :Name => "Introductions",
-    :QuestGiver => "Little Boy",
-    :Stage1 => "Look for clues.",
-    :Stage2 => "Follow the trail.",
-    :Stage3 => "Catch the troublemakers!",
-    :Location1 => "Lappet Town",
-    :Location2 => "Viridian Forest",
-    :Location3 => "Route 3",
-	:StageLabel1 => "1",
-	:StageLabel2 => "2",
-    :QuestDescription => "Some wild Pokémon stole a little boy's favourite toy. Find those troublemakers and help him get it back.",
-    :RewardString => "Something shiny!"
+    :Name => "Your big day!",
+    :QuestGiver => "Mom",
+    :Stage1 => "Get to Professor Drakon's lab.",
+    :Stage2 => "Follow Ingrid to Sigrid's home.",
+    :Stage3 => "Get your first Pokémon",
+    :Location1 => "Solvheim Town",
+    :Location2 => "Solvheim Town",
+    :Location3 => "Solvheim Town",
+    :QuestDescription => "It's your big day! finally time to get your first Pokémon and start a journey.",
+    :RewardString => "nil"
   }
   
   # Here's an example of a quest with lots of stages that also doesn't have a stage location defined for every stage
   Quest3 = {
     :ID => "3",
-    :Name => "Last-minute chores",
-    :QuestGiver => "Grandma",
-    :Stage1 => "A",
+    :Name => "The Vallaran League",
+    :QuestGiver => "Professor Drakon",
+    :Stage1 => "Beat the Virellia Town gym!",
     :Stage2 => "B",
     :Stage3 => "C",
     :Stage4 => "D",
@@ -48,27 +48,28 @@ module QuestModule
     :Stage7 => "G",
     :Stage8 => "H",
     :Stage9 => "I",
-    :Stage10 => "J",
-    :Stage11 => "K",
-    :Stage12 => "L",
-    :Location1 => "nil",
+    :Location1 => "Virellia Town",
     :Location2 => "nil",
-    :Location3 => "Dewford Town",
-    :QuestDescription => "Isn't the alphabet longer than this?",
-    :RewardString => "Chicken soup!"
+    :Location3 => "nil",
+    :Location4 => "nil",
+    :Location5 => "nil",
+    :Location6 => "nil",
+    :Location7 => "nil",
+    :Location8 => "nil",
+    :Location9 => "nil",
+    :QuestDescription => "The Vallaran League has reopened and Professor Drakon thinks you have the potential to be the very best!",
+    :RewardString => "nil"
   }
   
   # Here's an example of not defining the quest giver and reward text
   Quest4 = {
     :ID => "4",
-    :Name => "A new beginning",
-    :QuestGiver => "nil",
-    :Stage1 => "Turning over a new leaf... literally!",
-    :Stage2 => "Help your neighbours.",
-    :Location1 => "Milky Way",
-    :Location2 => "nil",
-    :QuestDescription => "You crash landed on an alien planet. There are other humans here and they look hungry...",
-    :RewardString => "nil"
+    :Name => "The Vallaran Pokédex",
+    :QuestGiver => "Professor Drakon",
+    :Stage1 => "Complete the Vallaran Pokédex",
+    :Location1 => "Vallara",
+    :QuestDescription => "Catch all Pokémon native to the Vallara region",
+    :RewardString => "???"
   }
   
   # Other random examples you can look at if you want to fill out the UI and check out the page scrolling

@@ -20,6 +20,11 @@ Name = Pokémon Trainer
 Gender = Female
 BaseMoney = 60
 #-------------------------------
+[TRAINER_sigrid]
+Name = Pokémon Trainer
+Gender = Female
+BaseMoney = 60
+#-------------------------------
 [POKEMONTRAINER_Brendan]
 Name = Pokémon Trainer
 Gender = Male
@@ -156,6 +161,11 @@ BaseMoney = 32
 [SCIENTIST]
 Name = Scientist
 Gender = Male
+BaseMoney = 48
+#-------------------------------
+[SCIENTIST_Astrid]
+Name = Scientist
+Gender = Female
 BaseMoney = 48
 #-------------------------------
 [SUPERNERD]

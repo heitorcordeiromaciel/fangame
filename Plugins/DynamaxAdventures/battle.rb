@@ -9,47 +9,51 @@ module BattleLauncher
 
     level = boss ? 70 : 65
 
+    species_data = GameData::Species.get(data[:species])
+    ability_index = nil
+
+    if species_data.abilities.include?(data[:ability])
+      ability_index = species_data.abilities.index(data[:ability])
+    elsif species_data.hidden_abilities.include?(data[:ability])
+      ability_index = species_data.hidden_abilities.index(data[:ability])
+      ability_index += 2 if ability_index
+    end
+
     base_edit_data = {
-      level: level,
-      shiny: data[:shiny] || false,
-      form: data[:form] || 0,
-      ability: data[:ability],
-      moves: data[:moves] || [],
-      ivs: data[:ivs] || {},
-      obtain_text: boss ? "Legendary Raid" : "Raid Den",
-      immunities: [:SLEEP, :FROZEN, :ITEMREMOVAL, :ESCAPE, :OHKO, :SELFKO],
-      gmax_factor: data[:gmax] == true,
-      dynamax_lvl: boss ? 10 : nil
+      :level => level,
+      :form => data[:form] || 0,
+      :ability_index => ability_index,
+      :moves => data[:moves] || [],
+      :ivs => data[:ivs] || {},
+      :obtain_text => boss ? "Legendary Raid" : "Raid Den",
+      :immunities => [:SLEEP, :FROZEN, :ITEMREMOVAL, :ESCAPE, :OHKO, :SELFKO],
+      :gmax_factor => data[:gmax] == true,
+      :dynamax_lvl => boss ? 10 : nil
     }
 
+    base_edit_data[:hp_level] = boss ? 5 : 3
+    setBattleRule("editWildPokemon", base_edit_data)
     setBattleRule("battleBGM", "Battle roaming")
     setBattleRule("3v1")
     setBattleRule("canLose")
     setBattleRule("noMoney")
     setBattleRule("noExp")
     setBattleRule("databoxStyle", :Long)
+    setBattleRule("noBag")
+    setBattleRule("raidStyleCapture", { 
+      :capture_chance => 100
+    })
     setBattleRule("setSlideSprite", "still")
-    setBattleRule("raidStyleCapture", true)
     setBattleRule("editWildPokemon", base_edit_data)
     setBattleRule("wildDynamax")
     setBattleRule("tempParty", temp_party) if temp_party
     setBattleRule("backdrop","gmaxden1")
     setBattleRule("base","gmaxden1")
     setBattleRule("cannotRun")
-    if boss
-      setBattleRule("editWildPokemon", {
-        :hp_level => 5
+    if no_catch == true
+      setBattleRule("raidStyleCapture", { 
+        :capture_chance => 0
       })
-      if no_catch
-        setBattleRule("neverCapture")
-      else
-        setBattleRule("alwaysCapture")
-      end
-    else
-      setBattleRule("editWildPokemon", {
-        :hp_level => 3
-      })
-      setBattleRule("alwaysCapture")
     end
 
 

@@ -44,16 +44,7 @@ SuperRod
 #-------------------------------
 [076] # Battle Frontier Demo
 Land,21
-    20,CHARMANDER_1,5
     20,DREEPY_1,5
-Water,2
-    20,AXEW_1,5
-OldRod
-    20,AXEW_1,5
-GoodRod
-    20,AXEW_1,5
-SuperRod
-    20,AXEW_1,5
 #-------------------------------
 [077] # Route 1
 Land,21

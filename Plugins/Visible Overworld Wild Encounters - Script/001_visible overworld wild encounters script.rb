@@ -217,7 +217,7 @@ module VisibleEncounterSettings
   # >= 100         - means only normal encounters and instant battles as usual, no overworld spawning
   
   #--------------- SPAWN POSITION ------------------
-  SPAWN_RANGE = 4 # default 4
+  SPAWN_RANGE = 8 # default 4
   # This parameter needs to be a positive integer. It is the maximum range from the player a PokeEvent will be able to spawn 
 
   RESTRICT_ENCOUNTERS_TO_PLAYER_MOVEMENT = false # default false

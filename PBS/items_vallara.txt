@@ -1,0 +1,5 @@
+[MOMLETTER]
+Name = Mom's Letter
+Pocket = 8
+Flags = KeyItem
+Description = A sealed letter bearing the crest of the Vallaran League. It looks official, but its contents remain a mystery.
