@@ -75,11 +75,14 @@ module QuestModule
   # Other random examples you can look at if you want to fill out the UI and check out the page scrolling
   Quest5 = {
     :ID => "5",
-    :Name => "All of my friends",
-    :QuestGiver => "Barry",
-    :Stage1 => "Meet your friends near Acuity Lake.",
-    :QuestDescription => "Barry told me that he saw something cool at Acuity Lake and that I should go see. I hope it's not another trick.",
-    :RewardString => "You win nothing for giving in to peer pressure."
+    :Name => "The Phantump Menace",
+    :QuestGiver => "Isilde",
+    :Stage1 => "Find the woman's purse",
+    :Stage2 => "Return to the woman",
+    :Location1 => "Solvheim Woods",
+    :Location2 => "Solvheim Woods",
+    :QuestDescription => "A Phantum in Solvheim Woods stole a woman's purse, find it and return it to her.",
+    :RewardString => "???"
   }
   
   Quest6 = {

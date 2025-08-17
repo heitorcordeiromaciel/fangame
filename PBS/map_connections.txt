@@ -24,9 +24,9 @@
 21,East,0,23,West,1
 # Route 2 (21) - Route 7 (47)
 21,East,77,47,West,0
-# Route 1 (33) - Luma Springs (22)
+# Route 1 (33) - Solvheim Town (22)
 33,West,0,22,East,0
-# Route 1 (77) - Luma Springs (22)
+# Route 1 (77) - Solvheim Town (22)
 77,North,0,22,South,34
 # Route 3 (31) - Lerucean Town (23)
 31,South,32,23,North,0

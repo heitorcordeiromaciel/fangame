@@ -59,3 +59,12 @@ Land,21
     10,PIDGEY,5
     10,SHROOMISH,5
     10,WEEDLE,5
+#-------------------------------
+[082] # Solvheim Woods
+Land,21
+    1,HERACROSS,5,7
+    27,VENONAT,2,5
+    27,PARAS,2,5
+    5,CUTIEFLY,4,6
+    15,TAILLOW,3,5
+    25,BIDOOF,2,4

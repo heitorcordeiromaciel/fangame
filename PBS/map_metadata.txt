@@ -102,7 +102,8 @@ MapPosition = 0,14,8
 BattleBack = field
 MapSize = 1,11
 #-------------------------------
-[022]   # Luma Springs
+[022]   # Solvheim Town
+Name = Solvheim Town
 Outdoor = true
 ShowArea = true
 Bicycle = true
@@ -158,10 +159,10 @@ BattleBack = field
 MapSize = 2,1101
 #-------------------------------
 [033]   # Route 1
+Name = Route 1
 Outdoor = true
 ShowArea = true
 Bicycle = true
-BattleBack = 
 WildBattleBGM = Battle wild
 TrainerBattleBGM = Battle trainer
 WildVictoryBGM = Battle victory wild
@@ -421,6 +422,7 @@ Bicycle = true
 WildBattleBGM = Battle wild
 #-------------------------------
 [077]   # Route 1
+Name = Route 1
 Outdoor = true
 Bicycle = true
 WildBattleBGM = Battle wild
@@ -428,3 +430,11 @@ TrainerBattleBGM = Battle trainer
 WildVictoryBGM = Battle victory wild
 TrainerVictoryBGM = Battle victory trainer
 WildCaptureME = Battle capture success
+#-------------------------------
+[082]   # Solvheim Woods
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 0,6,12
+BattleBack = forest
+Environment = Forest
