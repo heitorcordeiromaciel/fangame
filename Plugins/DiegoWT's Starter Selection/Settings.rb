@@ -17,9 +17,9 @@ module StarterSelSettings
   STARTERBG = 1
 
 # Form of each Starter species:
-  STARTER1FORM = 1 # First Starter
+  STARTER1FORM = 0 # First Starter
   STARTER2FORM = 1 # Second Starter
-  STARTER3FORM = 4 # Third Starter
+  STARTER3FORM = 0 # Third Starter
 
 # Shininess of each Starter species, 0 is random, 1 locks to not shiny, 2 locks to shiny:
   STARTER1SHINY = 0 # First Starter
