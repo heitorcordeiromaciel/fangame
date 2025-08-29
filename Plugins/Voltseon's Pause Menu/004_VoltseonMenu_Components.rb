@@ -225,6 +225,7 @@ class VPM_NewQuestHud < Component
 
   def update
     super
+    return if !@sprites["overlay"] || @sprites["overlay"].disposed?
     @counter += 1
     if @counter > Graphics.frame_rate / 2
       @sprites["overlay"].y += 1 if @counter % (Graphics.frame_rate / 8) == 0
@@ -233,6 +234,7 @@ class VPM_NewQuestHud < Component
     end
     @counter = 0 if @counter >= Graphics.frame_rate
   end
+  
 
   def refresh
     quest_count = $PokemonGlobal.quests.active_quests.count { |quest| quest.respond_to?(:new) && quest.new }
