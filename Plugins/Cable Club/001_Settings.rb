@@ -1,6 +1,6 @@
 module CableClub
-  HOST = "127.0.0.1"
-  PORT = 9999
+  HOST = "201.91.93.50"
+  PORT = 9099
   
   FOLDER_FOR_BATTLE_PRESETS = "OnlinePresets"
   

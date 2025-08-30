@@ -24,7 +24,7 @@ Flags = CanProtect,CanMirrorMove
 Description = Can only be used while asleep. The user switches out after attacking.
 [CORROSIVEBITE]
 Name = Corrosive Bite
-Type = Poison
+Type = POISON
 Category = Physical
 Power = 80
 Accuracy = 100
