@@ -33,3 +33,14 @@ Target = NearOther
 FunctionCode = PoisonTarget
 Flags = CanProtect,CanMirrorMove,Biting
 Description = The user bites down on the target, injecting corrosive toxins. This may also leave the target poisoned.
+[DRAGONWING]
+Name = Dragon Wing
+Type = DRAGON
+Category = Special
+Power = 80
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = UseTargetDefenseInsteadOfTargetSpDef
+Flags = CanProtect,CanMirrorMove
+Description = The target is struck by a shock wave from the user's mighty wings. This attack does physical damage.

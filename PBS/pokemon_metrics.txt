@@ -6506,11 +6506,11 @@ ShadowSprite = 1,6,-6
 #-------------------------------
 [HISSIORITE]
 BackSprite = 0,39
-FrontSprite = 0,16
+FrontSprite = 0,8
 ShadowSize = 2
 DmaxBackSprite = 0,0
 DmaxFrontSprite = -4,37
-ShadowSprite = 2,6,0
+ShadowSprite = 2,6,5
 #-------------------------------
 [COBARETT]
 BackSprite = -3,27
@@ -6591,3 +6591,33 @@ FrontSprite = 0,17
 DmaxBackSprite = 0,0
 DmaxFrontSprite = 0,23
 ShadowSprite = 2,-8,0
+#-------------------------------
+[FIROMENIS]
+BackSprite = 4,42
+FrontSprite = -5,9
+DmaxBackSprite = 0,0
+DmaxFrontSprite = 0,0
+ShadowSprite = 0,0,9
+#-------------------------------
+[MERLICUN]
+BackSprite = 7,17
+FrontSprite = -3,7
+DmaxBackSprite = 0,0
+DmaxFrontSprite = 0,0
+ShadowSprite = 0,0,0
+#-------------------------------
+[FRAXURE,1]
+BackSprite = 0,30
+FrontSprite = 3,5
+DmaxBackSprite = 0,0
+DmaxFrontSprite = 0,36
+ShadowSprite = 1,4,5
+AnimationSpeed = 1,2
+#-------------------------------
+[HAXORUS,1]
+BackSprite = -7,45
+FrontSprite = -3,8
+DmaxBackSprite = 0,0
+DmaxFrontSprite = 0,14
+ShadowSprite = 2,6,5
+AnimationSpeed = 2,1

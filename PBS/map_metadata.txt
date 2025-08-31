@@ -3,97 +3,97 @@
 [001]   # Intro
 Name = Intro
 #-------------------------------
-[002]   # Lappet Town
+[002]
 Name = Lappet Town
 Outdoor = true
 ShowArea = true
 MapPosition = 0,13,12
 BattleBack = field
 #-------------------------------
-[003]   # Player's house
+[003]
 Name = \PN's house
 HealingSpot = 2,8,8
 MapPosition = 0,13,12
 #-------------------------------
-[004]   # Pokémon Lab
+[004]
 Name = Pokémon Lab
 MapPosition = 0,13,12
 #-------------------------------
-[005]   # Route 1
+[005]
 Name = Route 1
 Outdoor = true
 ShowArea = true
 MapPosition = 0,13,11
 BattleBack = field
 #-------------------------------
-[006]   # Kurt's house
+[006]
 Name = Route 1
 MapPosition = 0,13,11
 #-------------------------------
-[007]   # Cedolan City
+[007]
 Name = Cedolan City
 Outdoor = true
 ShowArea = true
 MapPosition = 0,13,10
 MapSize = 2,11
 #-------------------------------
-[008]   # Daisy's house
+[008]
 Name = Lappet Town
 MapPosition = 0,13,12
 #-------------------------------
-[009]   # Cedolan City Poké Center
+[009]
 Name = Cedolan City
 HealingSpot = 8,17,11
 MapPosition = 0,14,10
 #-------------------------------
-[010]   # Cedolan Gym
+[010]
 Name = Cedolan City
 MapPosition = 0,13,10
 BattleBack = indoor3
 Environment = Rock
 Flags = DisableBoxLink,PowerSpot
 #-------------------------------
-[011]   # Pokémon Institute
+[011]
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[012]   # Cedolan City Condo
+[012]
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[013]   # Game Corner
+[013]
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[014]   # Cedolan Dept. 1F
+[014]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[015]   # Cedolan Dept. 2F
+[015]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[016]   # Cedolan Dept. 3F
+[016]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[017]   # Cedolan Dept. 4F
+[017]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[018]   # Cedolan Dept. 5F
+[018]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[019]   # Cedolan Dept. Rooftop
+[019]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[020]   # Cedolan Dept. Elevator
+[020]
 Name = Cedolan City
 MapPosition = 0,13,10
 #-------------------------------
-[021]   # Route 2
+[021]
 Name = Route 2
 Outdoor = true
 ShowArea = true
@@ -107,31 +107,32 @@ Name = Solvheim Town
 Outdoor = true
 ShowArea = true
 Bicycle = true
+MapPosition = 0,6,9
 #-------------------------------
-[023]   # Lerucean Town
+[023]
 Name = Lerucean Town
 Outdoor = true
 ShowArea = true
 MapPosition = 0,15,8
 #-------------------------------
-[024]   # Lerucean Town Poké Center
+[024]
 Name = Lerucean Town
 HealingSpot = 23,11,15
 MapPosition = 0,15,8
 #-------------------------------
-[025]   # Lerucean Town Mart
+[025]
 Name = Lerucean Town
 MapPosition = 0,15,8
 #-------------------------------
-[026]   # Pokémon Fan Club
+[026]
 Name = Lerucean Town
 MapPosition = 0,15,8
 #-------------------------------
-[027]   # Pokémon Day Care
+[027]
 Name = Lerucean Town
 MapPosition = 0,15,8
 #-------------------------------
-[028]   # Natural Park
+[028]
 Name = Natural Park
 Outdoor = true
 ShowArea = true
@@ -139,13 +140,13 @@ MapPosition = 0,16,8
 BattleBack = field
 Flags = MossRock,BugContest
 #-------------------------------
-[029]   # Natural Park Entrance
+[029]
 Name = Natural Park
 Bicycle = true
 MapPosition = 0,16,8
 Flags = BugContestReception
 #-------------------------------
-[030]   # Natural Park Pavillion
+[030]
 Name = Natural Park
 MapPosition = 0,16,8
 Flags = BugContestReception
@@ -158,7 +159,7 @@ MapPosition = 0,14,6
 BattleBack = field
 MapSize = 2,1101
 #-------------------------------
-[033]   # Route 1
+[033]   # Demo Route
 Name = Route 1
 Outdoor = true
 ShowArea = true
@@ -199,7 +200,7 @@ Name = Ingido Plateau
 MapPosition = 0,13,6
 Flags = DisableBoxLink
 #-------------------------------
-[039]   # Route 4
+[039]
 Name = Route 4
 Outdoor = true
 ShowArea = true
@@ -207,14 +208,14 @@ MapPosition = 0,11,6
 BattleBack = field
 MapSize = 2,11
 #-------------------------------
-[040]   # Route 4 Cycling Road
+[040]
 Name = Route 4
 Outdoor = true
 ShowArea = true
 BicycleAlways = true
 MapPosition = 0,11,6
 #-------------------------------
-[041]   # Route 5
+[041]
 Name = Route 5
 Outdoor = true
 ShowArea = true
@@ -222,7 +223,7 @@ BicycleAlways = true
 MapPosition = 0,11,7
 MapSize = 1,111
 #-------------------------------
-[044]   # Route 6
+[044]
 Name = Route 6
 Outdoor = true
 ShowArea = true
@@ -230,19 +231,19 @@ MapPosition = 0,11,10
 BattleBack = field
 MapSize = 2,11
 #-------------------------------
-[045]   # Route 6 Cycling Road
+[045]
 Name = Route 6
 Outdoor = true
 ShowArea = true
 BicycleAlways = true
 MapPosition = 0,11,10
 #-------------------------------
-[046]   # Route 4 Cycling Road gate
+[046]
 Name = Route 4
 Bicycle = true
 MapPosition = 0,12,6
 #-------------------------------
-[047]   # Route 7
+[047]
 Name = Route 7
 Outdoor = true
 ShowArea = true
@@ -252,7 +253,7 @@ BattleBack = rocky
 MapSize = 2,11
 Environment = Rock
 #-------------------------------
-[049]   # Rock Cave 1F
+[049]
 Name = Route 7
 Bicycle = true
 MapPosition = 0,16,10
@@ -260,7 +261,7 @@ BattleBack = cave1
 Environment = Cave
 Flags = Magnetic,DistortionWorld
 #-------------------------------
-[050]   # Rock Cave B1F
+[050]
 Name = Route 7
 Bicycle = true
 MapPosition = 0,16,10
@@ -269,7 +270,7 @@ BattleBack = cave3
 Environment = Cave
 Flags = Magnetic,DistortionWorld
 #-------------------------------
-[051]   # Dungeon
+[051]
 Name = Route 7
 Bicycle = true
 MapPosition = 0,16,10
@@ -368,7 +369,7 @@ SafariMap = true
 BattleBack = forest
 Environment = Forest
 #-------------------------------
-[069]   # Route 8
+[069]
 Name = Route 8
 Outdoor = true
 ShowArea = true
@@ -376,17 +377,17 @@ MapPosition = 0,13,13
 DiveMap = 70
 BattleBack = field
 #-------------------------------
-[070]   # Route 8 underwater
+[070]
 Name = Route 8
 MapPosition = 0,13,13
 BattleBack = underwater
 Environment = Underwater
 #-------------------------------
-[071]   # Route 8 harbor
+[071]
 Name = Route 8
 MapPosition = 0,13,13
 #-------------------------------
-[072]   # Berth Island
+[072]
 Name = Berth Island
 Outdoor = true
 ShowArea = true
@@ -403,12 +404,12 @@ MapPosition = 0,22,16
 BattleBack = field
 Flags = DistortionWorld
 #-------------------------------
-[074]   # Route 6 Cycling Road gate
+[074]
 Name = Route 6
 Bicycle = true
 MapPosition = 0,12,10
 #-------------------------------
-[075]   # Tiall Region
+[075]
 Name = Tiall Region
 Outdoor = true
 MapPosition = 1,13,16
@@ -421,7 +422,7 @@ ShowArea = true
 Bicycle = true
 WildBattleBGM = Battle wild
 #-------------------------------
-[077]   # Route 1
+[077]   # Demo Route
 Name = Route 1
 Outdoor = true
 Bicycle = true
@@ -431,10 +432,16 @@ WildVictoryBGM = Battle victory wild
 TrainerVictoryBGM = Battle victory trainer
 WildCaptureME = Battle capture success
 #-------------------------------
+[079]   # Player's house
+#-------------------------------
 [082]   # Solvheim Woods
+Name = Solvheim Woods
 Outdoor = true
 ShowArea = true
 Bicycle = true
-MapPosition = 0,6,12
+MapPosition = 0,6,11
 BattleBack = forest
 Environment = Forest
+#-------------------------------
+[083]   # Route 1
+MapPosition = 0,6,14
