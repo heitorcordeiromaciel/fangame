@@ -91,60 +91,10 @@ Pokedex = Dwelling in the abyssal depths where no light reaches, Haxorus’s viv
 Generation = 5
 Flags = InheritFormWithEverStone
 #-------------------------------
-[ARON,2]
-FormName = Silver
-Color = Gray
-#-------------------------------
-[LAIRON,2]
-FormName = Silver
-Color = Gray
-#-------------------------------
-[AGGRON,2]
-FormName = Silver
-Color = Gray
-#-------------------------------
-[ARON,3]
-FormName = Bronze
-Color = Brown
-#-------------------------------
-[LAIRON,3]
-FormName = Bronze
-Color = Brown
-#-------------------------------
-[AGGRON,3]
-FormName = Bronze
-Color = Brown
-#-------------------------------
-[ARON,4]
-FormName = Jade
-Color = Green
-#-------------------------------
-[LAIRON,4]
-FormName = Jade
-Color = Green
-#-------------------------------
-[AGGRON,4]
-FormName = Jade
-Color = Green
-#-------------------------------
-[ARON,5]
-FormName = Copper
-Color = Orange
-#-------------------------------
-[LAIRON,5]
-FormName = Copper
-Color = Orange
-#-------------------------------
-[AGGRON,5]
-FormName = Copper
-Color = Orange
-#-------------------------------
 [SHINX,1]
 FormName = Vallaran
 Types = ELECTRIC,ICE
 BaseStats = 45,65,34,45,40,34
-GenderRatio = Female50Percent
-GrowthRate = Parabolic
 BaseExp = 53
 EVs = ATTACK,1
 CatchRate = 235
@@ -163,15 +113,13 @@ Shape = Quadruped
 Category = Flash
 Pokedex = All of its fur dazzles if danger is sensed. It flees while the foe is momentarily blinded.
 Generation = 4
-Flags = HasGenderedSprites
+Flags = HasGenderedSprites,InheritFormWithEverStone
 Evolutions = LUXIO,Level,15
 #-------------------------------
 [LUXIO,1]
 FormName = Vallaran
 Types = ELECTRIC,ICE
 BaseStats = 60,85,49,60,60,49
-GenderRatio = Female50Percent
-GrowthRate = Parabolic
 BaseExp = 127
 EVs = ATTACK,2
 CatchRate = 120
@@ -189,15 +137,13 @@ Shape = Quadruped
 Category = Spark
 Pokedex = Its claws loose electricity with enough amperage to cause fainting. They live in small groups.
 Generation = 4
-Flags = HasGenderedSprites
+Flags = HasGenderedSprites,InheritFormWithEverStone
 Evolutions = LUXRAY,Level,30
 #-------------------------------
 [LUXRAY,1]
 FormName = Vallaran
 Types = ELECTRIC,ICE
 BaseStats = 80,120,79,70,95,79
-GenderRatio = Female50Percent
-GrowthRate = Parabolic
 BaseExp = 262
 EVs = ATTACK,3
 CatchRate = 45
@@ -215,4 +161,4 @@ Shape = Quadruped
 Category = Gleam Eyes
 Pokedex = It has eyes that can see through anything. It spots and captures prey hiding behind objects.
 Generation = 4
-Flags = HasGenderedSprites
+Flags = HasGenderedSprites,InheritFormWithEverStone
