@@ -1,3 +1,4 @@
+#-------------------------------
 [SCORCHREFLEX]
 Name = Scorch Reflex
 Type = FIRE
@@ -10,6 +11,7 @@ Priority = 1
 FunctionCode = ScorchReflex
 Flags = CanProtect,CanMirrorMove
 Description = The user bursts into flames in response to a threat. This move can be used while asleep and is stronger during sleep.
+#-------------------------------
 [COLLAPSESHOT]
 Name = Collapse Shot
 Type = DRAGON
@@ -22,6 +24,7 @@ Target = NearOther
 FunctionCode = CollapseShot
 Flags = CanProtect,CanMirrorMove
 Description = Can only be used while asleep. The user switches out after attacking.
+#-------------------------------
 [CORROSIVEBITE]
 Name = Corrosive Bite
 Type = POISON
@@ -31,8 +34,9 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = PoisonTarget
-Flags = CanProtect,CanMirrorMove,Biting
+Flags = CanProtect,CanMirrorMove,Biting,Contact
 Description = The user bites down on the target, injecting corrosive toxins. This may also leave the target poisoned.
+#-------------------------------
 [DRAGONWING]
 Name = Dragon Wing
 Type = DRAGON
@@ -44,3 +48,52 @@ Target = NearOther
 FunctionCode = UseTargetDefenseInsteadOfTargetSpDef
 Flags = CanProtect,CanMirrorMove
 Description = The target is struck by a shock wave from the user's mighty wings. This attack does physical damage.
+#-------------------------------
+[IRONBREAKER]
+Name = Iron Breaker
+Type = STEEL
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = IgnoreTargetDefSpDefEvaStatStages
+Flags = CanProtect,CanMirrorMove,Contact
+Description = Aggron slams its iron armor with crushing force, breaking through any defense.
+#-------------------------------
+[COPPERCRASH]
+Name = Copper Crash
+Type = STEEL
+Category = Physical
+Power = 150
+Accuracy = 85
+TotalPP = 5
+Target = NearOther
+FunctionCode = RecoilThirdOfDamageDealtParalyzeTarget
+Flags = CanProtect,CanMirrorMove,Contact
+Description = Aggron recklessly hurls its copper-clad body at the foe, striking with dazzling speed.
+#-------------------------------
+[AMETHYSTSHARD]
+Name = Amethyst Shard
+Type = ROCK
+Category = Physical
+Power = 80
+Accuracy = 100
+TotalPP = 10
+Target = AllNearFoes
+FunctionCode = LowerTargetSpDef1
+Flags = CanProtect,CanMirrorMove
+Description = Aggron hurls a jagged amethyst shard at the foe, shattering defenses with piercing energy.
+#-------------------------------
+[JADEAEGIS]
+Name = Jade Aegis
+Type = STEEL
+Category = Status
+Accuracy = 0
+TotalPP = 10
+Target = User
+Priority = 4
+FunctionCode = JadeArmor
+Flags = CanProtect,CanMirrorMove
+Description = Aggron shields itself with its jade armor, reflecting blows with serene endurance.
+Flags = ZPower_EVASION_1

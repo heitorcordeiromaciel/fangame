@@ -1,0 +1,150 @@
+#-------------------------------
+[ARON,2]
+FormName = Copper
+BaseStats = 50,70,90,35,40,40
+EVs = ATTACK,1
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = LIGHTMETAL
+Color = Orange
+Category = Copper Armor
+Pokedex = A Pokémon that is clad in copper armor. A new suit of armor is made when it evolves. The old, discarded armor is salvaged as metal for making copper products.
+Generation = 3
+Evolutions = LAIRON,Level,32
+#-------------------------------
+[LAIRON,2]
+FormName = Copper
+BaseStats = 60,90,120,50,50,50
+EVs = ATTACK,2
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = LIGHTMETAL
+Color = Orange
+Category = Copper Armor
+Pokedex = When two Lairon meet in the wild, they fight for territory by bashing into each other with their copper bodies. The sound of their collision carries for miles.
+Generation = 3
+Evolutions = AGGRON,Level,42
+#-------------------------------
+[AGGRON,2]
+FormName = Copper
+BaseStats = 70,110,150,75,60,65
+EVs = ATTACK,3
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = LIGHTMETAL
+TutorMoves = COPPERCRASH,AERIALACE,ANCIENTPOWER,AQUATAIL,ATTRACT,AVALANCHE,BLIZZARD,BLOCK,BODYPRESS,BODYSLAM,BRICKBREAK,BRUTALSWING,BULLDOZE,CAPTIVATE,CONFIDE,COUNTER,CRUNCH,CUT,DARKPULSE,DEFENSECURL,DIG,DOUBLEEDGE,DOUBLETEAM,DRAGONCLAW,DRAGONPULSE,DRAGONTAIL,DYNAMICPUNCH,EARTHPOWER,EARTHQUAKE,ENDEAVOR,ENDURE,FACADE,FIREBLAST,FIREPUNCH,FLAMETHROWER,FLASHCANNON,FLING,FOCUSBLAST,FOCUSPUNCH,FRUSTRATION,FURYCUTTER,GIGAIMPACT,HEADBUTT,HEAVYSLAM,HIDDENPOWER,HIGHHORSEPOWER,HONECLAWS,HYDROPUMP,HYPERBEAM,ICEBEAM,ICEPUNCH,ICYWIND,INCINERATE,IRONDEFENSE,IRONHEAD,IRONTAIL,LOWKICK,MAGNETRISE,MEGAKICK,MEGAPUNCH,METEORBEAM,MIMIC,MUDSLAP,NATURALGIFT,OUTRAGE,PAYBACK,POWERUPPUNCH,PROTECT,RAINDANCE,REST,RETURN,REVERSAL,ROAR,ROCKBLAST,ROCKCLIMB,ROCKPOLISH,ROCKSLIDE,ROCKSMASH,ROCKTOMB,ROLLOUT,ROUND,SANDSTORM,SANDTOMB,SCARYFACE,SCREECH,SECRETPOWER,SEISMICTOSS,SHADOWCLAW,SHOCKWAVE,SLEEPTALK,SMACKDOWN,SMARTSTRIKE,SNORE,SOLARBEAM,SPITE,STEALTHROCK,STEELBEAM,STEELROLLER,STOMPINGTANTRUM,STONEEDGE,STRENGTH,SUBSTITUTE,SUNNYDAY,SUPERPOWER,SURF,SWAGGER,TAUNT,THUNDER,THUNDERBOLT,THUNDERPUNCH,THUNDERWAVE,UPROAR,WATERPULSE,WHIRLPOOL
+Color = Orange
+Category = Copper Armor
+Pokedex = Its copper horns grow longer a little at a time. They are used to determine the Aggron's age. The gouges in its armor are worn with pride as mementos from battles.
+Generation = 3
+#-------------------------------
+[AGGRON,12]
+FormName = Mega Aggron
+MegaMove = COPPERCRASH
+Types = STEEL
+BaseStats = 75,140,180,95,60,80
+Abilities = RECKLESS
+HiddenAbilities = RECKLESS
+Height = 2.2
+Weight = 395.0
+Generation = 6
+UnmegaForm = 2
+#-------------------------------
+[ARON,3]
+FormName = Jade
+Types = STEEL,ROCK
+BaseStats = 50,70,40,30,40,100
+EVs = SPECIAL_DEFENSE,1
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = OVERCOAT
+Color = Green
+Category = Jade Armor
+Pokedex = A Pokémon that is clad in Jade armor. A new suit of armor is made when it evolves. The old, discarded armor is salvaged as metal for making jewelry.
+Generation = 3
+Evolutions = LAIRON,Level,32
+#-------------------------------
+[LAIRON,3]
+FormName = Jade
+Types = STEEL,ROCK
+BaseStats = 60,90,50,40,50,140
+EVs = SPECIAL_DEFENSE,2
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = OVERCOAT
+Color = Green
+Category = Jade Armor
+Pokedex = When two Lairon meet in the wild, they fight for territory by bashing into each other with their Jade bodies. The sound of their collision carries for miles.
+Generation = 3
+Evolutions = AGGRON,Level,42
+#-------------------------------
+[AGGRON,3]
+FormName = Jade
+Types = STEEL,ROCK
+BaseStats = 70,110,60,50,60,180
+EVs = SPECIAL_DEFENSE,3
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = OVERCOAT
+TutorMoves = JADEAEGIS,AERIALACE,ANCIENTPOWER,AQUATAIL,ATTRACT,AVALANCHE,BLIZZARD,BLOCK,BODYPRESS,BODYSLAM,BRICKBREAK,BRUTALSWING,BULLDOZE,CAPTIVATE,CONFIDE,COUNTER,CRUNCH,CUT,DARKPULSE,DEFENSECURL,DIG,DOUBLEEDGE,DOUBLETEAM,DRAGONCLAW,DRAGONPULSE,DRAGONTAIL,DYNAMICPUNCH,EARTHPOWER,EARTHQUAKE,ENDEAVOR,ENDURE,FACADE,FIREBLAST,FIREPUNCH,FLAMETHROWER,FLASHCANNON,FLING,FOCUSBLAST,FOCUSPUNCH,FRUSTRATION,FURYCUTTER,GIGAIMPACT,HEADBUTT,HEAVYSLAM,HIDDENPOWER,HIGHHORSEPOWER,HONECLAWS,HYDROPUMP,HYPERBEAM,ICEBEAM,ICEPUNCH,ICYWIND,INCINERATE,IRONDEFENSE,IRONHEAD,IRONTAIL,LOWKICK,MAGNETRISE,MEGAKICK,MEGAPUNCH,METEORBEAM,MIMIC,MUDSLAP,NATURALGIFT,OUTRAGE,PAYBACK,POWERUPPUNCH,PROTECT,RAINDANCE,REST,RETURN,REVERSAL,ROAR,ROCKBLAST,ROCKCLIMB,ROCKPOLISH,ROCKSLIDE,ROCKSMASH,ROCKTOMB,ROLLOUT,ROUND,SANDSTORM,SANDTOMB,SCARYFACE,SCREECH,SECRETPOWER,SEISMICTOSS,SHADOWCLAW,SHOCKWAVE,SLEEPTALK,SMACKDOWN,SMARTSTRIKE,SNORE,SOLARBEAM,SPITE,STEALTHROCK,STEELBEAM,STEELROLLER,STOMPINGTANTRUM,STONEEDGE,STRENGTH,SUBSTITUTE,SUNNYDAY,SUPERPOWER,SURF,SWAGGER,TAUNT,THUNDER,THUNDERBOLT,THUNDERPUNCH,THUNDERWAVE,UPROAR,WATERPULSE,WHIRLPOOL
+Color = Green
+Category = Jade Armor
+Pokedex = Its Jade horns grow longer a little at a time. They are used to determine the Aggron's age. The gouges in its armor are worn with pride as mementos from battles.
+Generation = 3
+#-------------------------------
+[AGGRON,13]
+FormName = Mega Aggron
+MegaMove = JADEAEGIS
+Types = STEEL
+BaseStats = 70,140,80,50,60,230
+Abilities = SOLIDROCK
+HiddenAbilities = SOLIDROCK
+Height = 2.2
+Weight = 395.0
+Generation = 6
+UnmegaForm = 3
+#-------------------------------
+[ARON,4]
+FormName = Amethyst
+Types = STEEL,ROCK
+BaseStats = 50,70,70,30,40,70
+EVs = HP,1
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = CLEARBODY
+Color = Purple
+Category = Amethyst Armor
+Pokedex = A Pokémon that is clad in Amethyst armor. A new suit of armor is made when it evolves. The old, discarded armor is salvaged as metal for making jewelry.
+Generation = 3
+Evolutions = LAIRON,Level,32
+#-------------------------------
+[LAIRON,4]
+FormName = Amethyst
+Types = STEEL,ROCK
+BaseStats = 60,90,90,40,50,90
+EVs = DEFENSE,1,SPECIAL_DEFENSE,1
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = CLEARBODY
+Color = Purple
+Category = Amethyst Armor
+Pokedex = When two Lairon meet in the wild, they fight for territory by bashing into each other with their Amethyst bodies. The sound of their collision carries for miles.
+Generation = 3
+Evolutions = AGGRON,Level,42
+#-------------------------------
+[AGGRON,4]
+FormName = Amethyst
+Types = STEEL,ROCK
+BaseStats = 70,110,120,50,60,120
+EVs = DEFENSE,1,SPECIAL_DEFENSE,1,HP,1
+Abilities = STURDY,ROCKHEAD
+HiddenAbilities = CLEARBODY
+TutorMoves = AMETHYSTSHARD,AERIALACE,ANCIENTPOWER,AQUATAIL,ATTRACT,AVALANCHE,BLIZZARD,BLOCK,BODYPRESS,BODYSLAM,BRICKBREAK,BRUTALSWING,BULLDOZE,CAPTIVATE,CONFIDE,COUNTER,CRUNCH,CUT,DARKPULSE,DEFENSECURL,DIG,DOUBLEEDGE,DOUBLETEAM,DRAGONCLAW,DRAGONPULSE,DRAGONTAIL,DYNAMICPUNCH,EARTHPOWER,EARTHQUAKE,ENDEAVOR,ENDURE,FACADE,FIREBLAST,FIREPUNCH,FLAMETHROWER,FLASHCANNON,FLING,FOCUSBLAST,FOCUSPUNCH,FRUSTRATION,FURYCUTTER,GIGAIMPACT,HEADBUTT,HEAVYSLAM,HIDDENPOWER,HIGHHORSEPOWER,HONECLAWS,HYDROPUMP,HYPERBEAM,ICEBEAM,ICEPUNCH,ICYWIND,INCINERATE,IRONDEFENSE,IRONHEAD,IRONTAIL,LOWKICK,MAGNETRISE,MEGAKICK,MEGAPUNCH,METEORBEAM,MIMIC,MUDSLAP,NATURALGIFT,OUTRAGE,PAYBACK,POWERUPPUNCH,PROTECT,RAINDANCE,REST,RETURN,REVERSAL,ROAR,ROCKBLAST,ROCKCLIMB,ROCKPOLISH,ROCKSLIDE,ROCKSMASH,ROCKTOMB,ROLLOUT,ROUND,SANDSTORM,SANDTOMB,SCARYFACE,SCREECH,SECRETPOWER,SEISMICTOSS,SHADOWCLAW,SHOCKWAVE,SLEEPTALK,SMACKDOWN,SMARTSTRIKE,SNORE,SOLARBEAM,SPITE,STEALTHROCK,STEELBEAM,STEELROLLER,STOMPINGTANTRUM,STONEEDGE,STRENGTH,SUBSTITUTE,SUNNYDAY,SUPERPOWER,SURF,SWAGGER,TAUNT,THUNDER,THUNDERBOLT,THUNDERPUNCH,THUNDERWAVE,UPROAR,WATERPULSE,WHIRLPOOL
+Color = Purple
+Category = Amethyst Armor
+Pokedex = Its Amethyst horns grow longer a little at a time. They are used to determine the Aggron's age. The gouges in its armor are worn with pride as mementos from battles.
+Generation = 4
+#-------------------------------
+[AGGRON,14]
+FormName = Mega Aggron
+MegaMove = AMETHYSTSHARD
+Types = STEEL
+BaseStats = 70,140,155,50,60,155
+Abilities = FILTER
+HiddenAbilities = FILTER
+Height = 2.2
+Weight = 395.0
+Generation = 6
+UnmegaForm = 4
