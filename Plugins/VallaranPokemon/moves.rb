@@ -22,17 +22,8 @@ class Battle::Move::ScorchReflex < Battle::Move
   end
 end
 
-class Battle::Move::JadeArmor < Battle::Move::ProtectMove
-  def initialize(battle, move)
-    super
-  end
-
-  def pbEffectAgainstTarget(user, target)
-    super
-
-    unless pbMoveFailed?(user, target)
-      user.pbRaiseStatStage(:DEFENSE, 1, user)
-      @battle.pbDisplay(_INTL("{1}'s defense rose due to Jade Armor!", user.pbThis))
-    end
+class Battle::Move::JadeAegis < Battle::Move
+  def pbGetAttackStats(user, target)
+    return user.spdef, user.stages[:SPECIAL_DEFENSE] + Battle::Battler::STAT_STAGE_MAXIMUM
   end
 end
