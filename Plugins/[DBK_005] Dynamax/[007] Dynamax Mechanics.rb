@@ -96,104 +96,35 @@ MidbattleHandlers.add(:midbattle_global, :wild_dynamax_battle,
     next if battle.wildBattleMode != :dynamax
     foe = battle.battlers[1]
     next if !foe.wild?
-    $game_temp.raid_revives ||= []
-
-    scene = battle.scene
+    logname = _INTL("{1} ({2})", foe.pbThis, foe.index)
     case trigger
     when "RoundStartCommand_1_foe"
       if battle.pbCanDynamax?(foe.index)
-        PBDebug.log("[Midbattle Global] #{foe.pbThis} will Dynamax")
-        foe.display_base_moves
+        PBDebug.log("[Midbattle Global] #{logname} will Dynamax")
+        foe.display_dynamax_moves
         battle.pbDynamax(foe.index)
         foe.effects[PBEffects::Dynamax] = -1
+        battle.disablePokeBalls = true
+        battle.sosBattle = false if defined?(battle.sosBattle)
+        battle.totemBattle = nil if defined?(battle.totemBattle)
+        foe.damageThreshold = 20
       else
         battle.wildBattleMode = nil
       end
-
-    when "BattlerFainted_player"
-      $game_temp.adventure_faint_occurred = true unless $game_temp.adventure_faint_occurred
-      battler = battle.battlers[idxBattler]
-      party_idx = battler.pokemonIndex
-      battle_idx = battler.index
-
-      already_queued = $game_temp.raid_revives.any? { |r| r[0] == party_idx }
-      $game_temp.raid_revives << [party_idx, battle_idx, 2] unless already_queued
-
-      $game_temp.raid_lives -= 1
-      case $game_temp.raid_lives
-      when 3
-        scene.pbStartSpeech(1)
-        scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-        battle.pbDisplayPaused(_INTL("The storm is growing stronger..."))
-      when 2
-        scene.pbStartSpeech(1)
-        scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-        battle.pbDisplayPaused(_INTL("The storm is raging violently..."))
-      when 1
-        scene.pbStartSpeech(1)
-        scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-        battle.pbDisplayPaused(_INTL("The storm is almost unbearable..."))
-      when 0
-        scene.pbStartSpeech(1)
-        scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-        battle.pbDisplayPaused(_INTL("The storm is too strong to withstand..."))
-        battle.pbDisplayPaused(_INTL("You were blown out of the den!"))
-        scene.pbForceEndSpeech
-        battle.decision = 2
-        next
+    when "BattlerReachedHPCap_foe"
+      PBDebug.log("[Midbattle Global] #{logname} damage cap reached")
+      foe.unDynamax
+      battle.noBag = false
+      battle.disablePokeBalls = false
+      battle.pbDisplayPaused(_INTL("{1}'s Dynamax energy faded!\nIt may now be captured!", foe.pbThis))
+      ch = battle.choices[idxBattler]
+      if !foe.movedThisRound? && ch[0] == :UseMove
+        ch[2] = foe.moves[ch[1]]
       end
-
-    when "RoundStartCommand_player"
-      new_revives = []
-      $game_temp.raid_revives.each do |party_idx, battle_idx, turns_left|
-        if turns_left > 0
-          new_revives << [party_idx, battle_idx, turns_left - 1]
-        else
-          pkmn = $player.party[party_idx]
-          next unless pkmn && pkmn.fainted?
-
-          pkmn.heal
-          battle.pbDisplay(_INTL("{1} recovered and returned to battle!", pkmn.name))
-
-          battle.pbRecallAndReplace(battle_idx, party_idx)
-        end
+    when "BattleEndWin"
+      if battle.wildBattleMode == :dynamax
+        $stats.wild_dynamax_battles_won += 1
       end
-      $game_temp.raid_revives = new_revives
-      
-    when "RoundStartCommand_11_foe"
-      scene.pbStartSpeech(1)
-      scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-      battle.pbDisplayPaused("The storm is too strong to withstand...")
-      battle.pbDisplayPaused("You were blown out of the den!")
-      scene.pbForceEndSpeech
-      battle.decision = 2
-      next
-
-    when "RoundStartCommand_4_foe", "RoundStartCommand_7_foe", "RoundStartCommand_10_foe"
-      boss = battle.battlers[1]
-      boss_name = boss.pokemon.name rescue "The foe"
-      battle.eachBattler do |b|
-        next if b.fainted?
-        GameData::Stat.each_battle do |s|
-          b.stages[s.id] = 0
-        end
-      end
-      battle.scene.pbStartSpeech(1)
-      battle.scene.pbShowSpeakerWindows("Max Lair", "choice 1")
-      battle.pbDisplayPaused(_INTL("{1} let out a terrible roar!", boss_name))
-      battle.pbDisplayPaused(_INTL("All stat changes were reset!"))
-      battle.scene.pbForceEndSpeech
-
-    when "BattleEnd"
-      if $game_temp.raid_revives
-        $game_temp.raid_revives.each do |party_idx, _, _|
-          pkmn = $player.party[party_idx]
-          next unless pkmn&.fainted?
-          pkmn.heal
-        end
-        $game_temp.raid_revives.clear
-      end
-
     end
   }
 )
@@ -245,6 +176,7 @@ MidbattleHandlers.add(:midbattle_triggers, "disableDynamax",
 ################################################################################
 
 class Battle
+  attr_reader   :dynamax_bands
   attr_accessor :dynamax
   
   #-----------------------------------------------------------------------------

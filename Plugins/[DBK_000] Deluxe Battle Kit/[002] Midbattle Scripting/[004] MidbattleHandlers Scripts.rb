@@ -284,4 +284,3 @@ MidbattleHandlers.add(:midbattle_global, :low_hp_music,
     end
   }
 )
-
