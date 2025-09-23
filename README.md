@@ -1,144 +1,113 @@
-# Pokémon Obsidian – Raid System To-Do List
-> Last updated: June 26, 2025  
-> Covers both **Tera Raids** and future **Max Raids**.
+# Pokémon Obsidian – Demo To-Do List
+> Last updated: September 23, 2025  
+> Covers **Jordmunn Cave demo** and its systems.  
 
 ---
 
-## 1. Raid Den System (Core Structure)
-System that manages raid den spawns, data persistence, and initiation.
+## 1. Jordmunn Village (Hub Area)  
+Central hub that evolves as the player explores the cave.  
 
-### ✅ Done
-- [x] Each den has a 50% chance to spawn a raid daily
-- [x] Spawn persists until the battle is started
-- [x] All raid data stored in `$PokemonGlobal.raid_dens`
-- [x] Den is cleared when the battle **starts**, not when it ends
-- [x] Den data auto-generates once per map load (`Scene_Map` alias)
-- [x] Interaction via `RaidSystem.start_raid_from_den(:DenX)`
+### ✅ Done  
+- [ ] Map base layout  
+- [ ] Cave entrance connected to overworld  
 
-### 🛠️ To Do
-- [ ] Add a debug command to **force refresh** all dens
-- [ ] Add **visual feedback** for active/inactive dens
-- [ ] Add a **daily reset timer** or manual reset for debug
+### 🛠️ To Do  
+- [ ] Add **bench system** (acts as heal/save point)  
+- [ ] Add NPC rescue system (rescued NPCs move here)  
+- [ ] Add starter NPC (elder/guide) with hints  
+- [ ] Environmental polish (snow, fog, firepit, Nordic vibe)  
 
 ---
 
-## 2. Raid Pokémon Generation
-Dynamic and fair raid Pokémon generation based on star rating and BST.
+## 2. Holheimr Cave Structure  
+Large interconnected cave with vertical and horizontal exploration layers.  
 
-### ✅ Done
-- [x] Star rating chosen via weighted probabilities (1–5 stars)
-- [x] Pokémon selected from BST-based pools
-- [x] Filters: excludes legendaries, mythicals, UBs, and alt forms
-- [x] Pools are cached for performance
-- [x] Handles basic Pokémon setup (species, level, moves, etc.)
+### 🛠️ To Do  
 
-### 🛠️ To Do
-- [ ] Add support for **event raids** (e.g. special boosted Pokémon)
-- [ ] Add special rules like **Hidden Abilities** for higher stars
-- [ ] Allow raid Pokémon overrides in map metadata
+#### **Layer 1 – Gleymdvegur Cave (Forgotten Crossroads equivalent)**  
+- **Main hub:** central tunnels  
+- **Horizontal zones:**  
+  - **Grønnsti** – “Green Path,” mossy forested tunnels with bug/grass Pokémon  
+  - **Krystallfjell** – “Crystal Peak,” sparkling mineral tunnels with pushable boulders and gem collectibles  
 
----
+#### **Layer 2 – Könnvatn Tunnels (Royal Waterways equivalent)**  
+- **Main hub:** watery central tunnels  
+- **Horizontal zone:**  
+  - **Blátjörn** – “Blue Lake,” underground lake with islands, fishing/surfing sections, optional treasures  
 
-## 3. Tera Raid Battle Rules
-Special mechanics for Tera raids.
+#### **Layer 3 – Forntar Djúpr (Ancient Basin equivalent)**  
+- Open basin, high ceilings, roots and stalactites  
+- Place **first mini-boss** (Tera Boss)  
+- Optional puzzles and hidden crafting materials  
 
-### ✅ Done
-- [x] Random valid Tera Type assigned
-- [x] Stored via `editWildPokemon`
-- [x] Boss starts **Terastallized**
-- [x] Prevents breaking Tera from HP threshold
-- [x] Status immunities: :SLEEP, :FROZEN, :OHKO, :ATTRACT, etc.
+#### **Layer 4 – Tómr Hald (Void equivalent)**  
+- Eerie, minimal light, dark/psychic Pokémon  
+- Optional **second mini-boss** (Mega or Max Boss)  
+- Optional side puzzles, rare crafting materials, lore NPC  
 
-### 🛠️ To Do
-- [x] Visual display for **Tera Type icon**
-- [x] Add Tera Type icon in battle/status bar
-- [ ] Prevent player Terastallizing in raids
-- [x] Add Tera crystal **break animation**
+- **End goal:** Dynamax Adventures entrance blocked until all 3 bosses are defeated  
 
 ---
 
-## 4. Midbattle Raid Mechanics
-Replicating Gen 8/9 boss mechanics.
+## 3. Crafting & Progression  
+Core mechanic for exploration.  
 
-### 🛠️ To Do
-- [ ] **Shield Activation** below 50% HP
-  - Reduces damage (e.g. 25% damage cap)
-  - Optional: Breakable only with super-effective hits
-- [ ] **Stat Reset** when shield goes up
-- [ ] Add animations/messages for shield activation
-- [ ] Optional: Second shield phase for 5★ raids
+### 🛠️ To Do  
+- [ ] Define 5–6 materials (Ore, Ember, Frost Shard, etc.)  
+- [ ] Add recipes for cave progression items (Rope Bridge, Torch, Key, etc.)  
+- [ ] Add recipes for optional/lore items  
+- [ ] Place **craftsman NPC** to expand recipes once rescued  
 
 ---
 
-## 5. Raid Turn Timer
-Implements loss after turn limit is reached.
+## 4. NPC Rescue System  
+Hollow Knight-inspired mechanic: NPCs trapped in the cave return to Jordmunn.  
 
-### 🛠️ To Do
-- [ ] Track number of turns
-- [ ] End battle with loss after 10 turns
-- [ ] Show UI (`Turn: 7/10`) during battle
-- [ ] Optional: Stricter turn caps at higher star levels
-
----
-
-## 6. Raid Loot & Rewards
-Post-battle rewards system based on star level.
-
-### 🛠️ To Do
-- [ ] Build loot tables for each star level (1–5★)
-- [ ] Assign rarity percentages per item (Rare Candy, Bottle Cap, etc.)
-- [ ] Display loot gain after battle via messages
-- [ ] Add rare items (Tera Shards, Patches, Capsules)
-- [ ] Optional: Chance to capture raid boss after battle
+### 🛠️ To Do  
+- [ ] Add 5–7 NPC archetypes (merchant, tutor, craftsman, historian, ally trainer, etc.)  
+- [ ] Script “rescue” event → NPC disappears → appears in village  
+- [ ] Add village dialogue that evolves as more NPCs are rescued  
 
 ---
 
-## 7. Den UI / Visual Interface
-Replace text-based interface with proper UI scene.
+## 5. Boss Encounters  
+Run via **Deluxe Battle Kit Raids plugin**.  
 
-### 🛠️ To Do
-- [x] Create `Scene_RaidDen` and UI scene
-- [x] Show:
-  - Pokémon silhouette/sprite
-  - Star rating (⭐️ icons)
-  - Tera type icon
-  - Raid type (Tera / Max)
-  - Start/Back buttons
-- [ ] Optional: Show suggested level / difficulty warnings
+### 🛠️ To Do  
+- [ ] Design 3 bosses:  
+  - **Tera Boss** – first mini-boss (midbattle script: re-Terastallize phase, shield activation)  
+  - **Max Boss** – second mini-boss (Dynamax, field-wide attack midbattle, shield activation)  
+  - **Mega Warden** – final mini-boss (Mega transformation midbattle, healing/buff phase, shield activation)  
+- [ ] Add intro animations and flavor text for bosses  
+- [ ] Optional midbattle scripts to add cryptic Nordic/HK vibes  
 
 ---
 
-## 8. Max Raid System (Future)
-Structure for Dynamax boss raids.
+## 6. Dynamax Adventures Entrance  
+End goal of the demo.  
 
-### 🛠️ To Do
-- [ ] Add `start_max_raid_from_den(:DenX)` method
-- [ ] Dynamax via `:dynamax => true` in `editWildPokemon`
-- [ ] Only boss Dynamaxes, player cannot
-- [ ] Add Max Move support or equivalent effects
-- [ ] Reuse shields, stat resets, and timer system
-
----
-
-## 9. Debugging & Testing Tools
-Dev tools to help with rapid testing.
-
-### 🛠️ To Do
-- [ ] Add `RaidSystem.debug_force_spawn_all`
-- [ ] Add `RaidSystem.debug_start_random_tera_raid`
-- [ ] Add debug keybinds or dev menu options
-- [ ] Console printouts of current raid data
+### 🛠️ To Do  
+- [ ] Blocked door visible from Tómr Hald (hints at what lies beyond)  
+- [ ] Door opens only after defeating all 3 bosses  
+- [ ] Add “epic” door unlock animation (tiles vanishing, effects)  
+- [ ] Placeholder adventure system (cutscene tease if not implemented yet)  
 
 ---
 
-## 10. Visual Polish & Bonus Features
-Optional but immersive extras.
+## 7. Lore & Atmosphere  
+Nordic + Hollow Knight DNA.  
 
-### 🛠️ To Do
-- [ ] Add NPC **ally trainers** for solo play
-- [ ] Add raid **intro animation** (zoom, effects, etc.)
-- [ ] Add glow/shader for Terastallized Pokémon
-- [ ] Add **loss cutscene** if all players faint or timer ends
-- [ ] Future: Framework for **multiplayer raids**
+### 🛠️ To Do  
+- [ ] Add ruins/lore tablets hinting at legendary Pokémon  
+- [ ] Give cave and village somber music/atmosphere  
+- [ ] Add subtle NPC lines tying rescued NPCs into lore  
+- [ ] Optional: hidden lore rooms with crafted access  
 
 ---
+
+## 8. Debugging & Tools  
+
+### 🛠️ To Do  
+- [ ] Add dev keybind to warp to any cave floor  
+- [ ] Add item to spawn all crafting mats for testing  
+- [ ] Console/log events for NPC rescues  

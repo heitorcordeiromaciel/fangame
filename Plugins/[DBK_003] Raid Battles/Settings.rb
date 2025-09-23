@@ -20,7 +20,7 @@ module Settings
   #-----------------------------------------------------------------------------
   # Pastebin URL for online raid distributions. Enter your URL in the string.
   #-----------------------------------------------------------------------------
-  LIVE_RAID_EVENT_URL = ""
+  LIVE_RAID_EVENT_URL = "https://pastebin.com/raw/niyRaXFE"
   
   #-----------------------------------------------------------------------------
   # Base values for Raid Battles.
