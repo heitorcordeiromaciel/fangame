@@ -299,6 +299,7 @@ Pokedex = They eat rocks and often get into a scrap over them. The shock of Grav
 Generation = 7
 Flags = InheritFormWithEverStone
 WildItemUncommon = CELLBATTERY
+Evolutions = GOLEM,level,42
 RaidRanks = 2,3
 #-------------------------------
 [GOLEM,1]

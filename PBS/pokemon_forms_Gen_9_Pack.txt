@@ -242,6 +242,11 @@ Generation = 8
 Flags = InheritFormWithEverStone
 RaidRanks = 3,4,5
 #-------------------------------
+[RUFFLET,1]
+FormName = Hisuian
+Evolutions = BRAVIARY,Level,54
+RaidRanks = 1,2,3
+#-------------------------------
 [BRAVIARY,1]
 FormName = Hisuian
 Types = PSYCHIC,FLYING
@@ -285,6 +290,11 @@ Category = Shell Bunker
 Pokedex = Able to freely control the hardness of its metallic shell. It loathes solitude and is extremely clingy—it will fume and run riot if those dearest to it ever leave its side.
 Generation = 8
 RaidRanks = 5
+#-------------------------------
+[BERGMITE,1]
+FormName = Hisuian
+Evolutions = AVALUGG,Level,37
+RaidRanks = 1,2,3
 #-------------------------------
 [AVALUGG,1]
 FormName = Hisuian

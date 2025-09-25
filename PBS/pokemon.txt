@@ -3404,7 +3404,7 @@ Category = Mantis
 Pokedex = Its blindingly fast speed adds to the sharpness of its twin forearm scythes. The scythes can slice through thick logs in one wicked stroke.
 Generation = 1
 Flags = HasGenderedSprites
-Evolutions = SCIZOR,TradeItem,METALCOAT
+Evolutions = SCIZOR,TradeItem,METALCOAT,KLEAVOR,item,BLACKAUGURITE
 RaidRanks = 3,4
 #-------------------------------
 [JYNX]
