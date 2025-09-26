@@ -2,9 +2,13 @@
 # * Box Ranch System - Configuration
 #===============================================================================
 
+class Game_Temp
+  attr_accessor :no_autosave
+end
+
 module BoxRanchConfig
   # Ranch Map ID - Change this to your ranch map's ID
-  MAP_ID = 22
+  MAP_ID = 9
   
   # Event naming for compatibility with other plugins
   # Set to true to add "Reflection" to event names for reflection compatibility

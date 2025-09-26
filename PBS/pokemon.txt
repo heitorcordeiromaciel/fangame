@@ -270,6 +270,7 @@ Pokedex = Its voracious appetite compels it to devour leaves bigger than itself 
 Generation = 1
 Evolutions = METAPOD,Level,7
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [METAPOD]
 Name = Metapod
@@ -296,6 +297,8 @@ Pokedex = Its shell is as hard as an iron slab. A Metapod does not move very muc
 Generation = 1
 Evolutions = BUTTERFREE,Level,10
 RaidRanks = 1,2
+SpeciesSOS = CATERPIE,BUTTERFREE
+CallRateSOS = 15
 #-------------------------------
 [BUTTERFREE]
 Name = Butterfree
@@ -351,6 +354,7 @@ Pokedex = A Weedle has an extremely acute sense of smell. It distinguishes its f
 Generation = 1
 Evolutions = KAKUNA,Level,7
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [KAKUNA]
 Name = Kakuna
@@ -377,6 +381,8 @@ Pokedex = It remains virtually immobile while it clings to a tree. However, on t
 Generation = 1
 Evolutions = BEEDRILL,Level,10
 RaidRanks = 1,2
+SpeciesSOS = WEEDLE,BEEDRILL
+CallRateSOS = 15
 #-------------------------------
 [BEEDRILL]
 Name = Beedrill
@@ -432,6 +438,8 @@ Pokedex = It has an extremely sharp sense of direction. It can unerringly return
 Generation = 1
 Evolutions = PIDGEOTTO,Level,18
 RaidRanks = 1,2
+SpeciesSOS = PIDGEY,PIDGEOTTO
+CallRateSOS = 9
 #-------------------------------
 [PIDGEOTTO]
 Name = Pidgeotto
@@ -459,6 +467,7 @@ Pokedex = This Pokémon flies around, patrolling its large territory. If its liv
 Generation = 1
 Evolutions = PIDGEOT,Level,36
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [PIDGEOT]
 Name = Pidgeot
@@ -515,6 +524,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = CHILANBERRY
 Evolutions = RATICATE,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [RATICATE]
 Name = Raticate
@@ -543,6 +553,7 @@ Generation = 1
 Flags = HasGenderedSprites
 WildItemUncommon = CHILANBERRY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SPEAROW]
 Name = Spearow
@@ -572,6 +583,7 @@ Generation = 1
 WildItemUncommon = SHARPBEAK
 Evolutions = FEAROW,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FEAROW]
 Name = Fearow
@@ -599,6 +611,7 @@ Pokedex = Its long neck and elongated beak are ideal for catching prey in soil o
 Generation = 1
 WildItemUncommon = SHARPBEAK
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [EKANS]
 Name = Ekans
@@ -627,6 +640,7 @@ Pokedex = An Ekans curls itself up in a spiral while it rests. This position all
 Generation = 1
 Evolutions = ARBOK,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ARBOK]
 Name = Arbok
@@ -653,6 +667,7 @@ Category = Cobra
 Pokedex = This Pokémon has a terrifically strong constricting power. It can even flatten steel oil drums. Once it wraps its body around its foe, escaping is impossible.
 Generation = 1
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PIKACHU]
 Name = Pikachu
@@ -682,6 +697,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = LIGHTBALL
 Evolutions = RAICHU,Item,THUNDERSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [RAICHU]
 Name = Raichu
@@ -738,6 +754,7 @@ Generation = 1
 WildItemUncommon = GRIPCLAW
 Evolutions = SANDSLASH,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SANDSLASH]
 Name = Sandslash
@@ -794,6 +811,8 @@ Pokedex = Its highly toxic barbs are thought to have developed as protection for
 Generation = 1
 Evolutions = NIDORINA,Level,16
 RaidRanks = 1,2
+SpeciesSOS = NIDORANfE,NIDORANmA
+CallRateSOS = 9
 #-------------------------------
 [NIDORINA]
 Name = Nidorina
@@ -821,6 +840,8 @@ Pokedex = When it is with its friends or family, its barbs are tucked away to pr
 Generation = 1
 Evolutions = NIDOQUEEN,Item,MOONSTONE
 RaidRanks = 2,3
+SpeciesSOS = NIDORINA,NIDORINO
+CallRateSOS = 6
 #-------------------------------
 [NIDOQUEEN]
 Name = Nidoqueen
@@ -876,6 +897,8 @@ Pokedex = The male Nidoran has developed muscles that freely move its ears in an
 Generation = 1
 Evolutions = NIDORINO,Level,16
 RaidRanks = 1,2
+SpeciesSOS = NIDORANmA,NIDORANfE
+CallRateSOS = 9
 #-------------------------------
 [NIDORINO]
 Name = Nidorino
@@ -903,6 +926,8 @@ Pokedex = Its horn is harder than a diamond. If it senses a hostile presence, al
 Generation = 1
 Evolutions = NIDOKING,Item,MOONSTONE
 RaidRanks = 2,3
+SpeciesSOS = NIDORINO,NIDORINA
+CallRateSOS = 6
 #-------------------------------
 [NIDOKING]
 Name = Nidoking
@@ -957,6 +982,7 @@ Generation = 1
 WildItemUncommon = MOONSTONE
 Evolutions = CLEFABLE,Item,MOONSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [CLEFABLE]
 Name = Clefable
@@ -1013,6 +1039,7 @@ Generation = 1
 WildItemUncommon = CHARCOAL
 Evolutions = NINETALES,Item,FIRESTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [NINETALES]
 Name = Ninetales
@@ -1068,6 +1095,7 @@ Generation = 1
 WildItemUncommon = MOONSTONE
 Evolutions = WIGGLYTUFF,Item,MOONSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [WIGGLYTUFF]
 Name = Wigglytuff
@@ -1124,6 +1152,7 @@ Generation = 1
 Flags = HasGenderedSprites
 Evolutions = GOLBAT,Level,22
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [GOLBAT]
 Name = Golbat
@@ -1152,6 +1181,8 @@ Generation = 1
 Flags = HasGenderedSprites
 Evolutions = CROBAT,Happiness,
 RaidRanks = 2,3
+ConditionalSOS = CROBAT,Cave,
+CallRateSOS = 9
 #-------------------------------
 [ODDISH]
 Name = Oddish
@@ -1181,6 +1212,7 @@ Generation = 1
 WildItemUncommon = ABSORBBULB
 Evolutions = GLOOM,Level,21
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GLOOM]
 Name = Gloom
@@ -1210,6 +1242,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = ABSORBBULB
 Evolutions = VILEPLUME,Item,LEAFSTONE,BELLOSSOM,Item,SUNSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [VILEPLUME]
 Name = Vileplume
@@ -1268,6 +1301,7 @@ WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 Evolutions = PARASECT,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PARASECT]
 Name = Parasect
@@ -1296,6 +1330,7 @@ Generation = 1
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [VENONAT]
 Name = Venonat
@@ -1324,6 +1359,7 @@ Pokedex = Its coat of thin, stiff hair that covers its entire body is said to ha
 Generation = 1
 Evolutions = VENOMOTH,Level,31
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [VENOMOTH]
 Name = Venomoth
@@ -1351,6 +1387,7 @@ Pokedex = Venomoth are nocturnal--they only are active at night. Their favorite 
 Generation = 1
 WildItemUncommon = SHEDSHELL
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DIGLETT]
 Name = Diglett
@@ -1380,6 +1417,7 @@ Generation = 1
 WildItemUncommon = SOFTSAND
 Evolutions = DUGTRIO,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DUGTRIO]
 Name = Dugtrio
@@ -1407,6 +1445,7 @@ Pokedex = Because the triplets originally split from one body, they think exactl
 Generation = 1
 WildItemUncommon = SOFTSAND
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MEOWTH]
 Name = Meowth
@@ -1436,6 +1475,7 @@ Generation = 1
 WildItemUncommon = QUICKCLAW
 Evolutions = PERSIAN,Level,28,PERRSERKER,None,
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PERSIAN]
 Name = Persian
@@ -1463,6 +1503,7 @@ Pokedex = A Persian's six bold whiskers sense air movements to determine what is
 Generation = 1
 WildItemUncommon = QUICKCLAW
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PSYDUCK]
 Name = Psyduck
@@ -1491,6 +1532,7 @@ Pokedex = When its headache intensifies, it starts using strange powers. However
 Generation = 1
 Evolutions = GOLDUCK,Level,33
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [GOLDUCK]
 Name = Golduck
@@ -1517,6 +1559,7 @@ Category = Duck
 Pokedex = A Golduck is an adept swimmer. It sometimes joins competitive swimmers in training. It uses psychic powers when its forehead shimmers with light.
 Generation = 1
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MANKEY]
 Name = Mankey
@@ -1545,6 +1588,7 @@ Pokedex = When it starts shaking and its nasal breathing turns rough, it's a sur
 Generation = 1
 Evolutions = PRIMEAPE,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PRIMEAPE]
 Name = Primeape
@@ -1571,6 +1615,7 @@ Category = Pig Monkey
 Pokedex = When it becomes furious, its blood circulation becomes more robust, and its muscles are made stronger. But it also becomes much less intelligent.
 Generation = 1
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GROWLITHE]
 Name = Growlithe
@@ -1599,6 +1644,7 @@ Pokedex = Its superb sense of smell ensures that this Pokémon won't forget any 
 Generation = 1
 Evolutions = ARCANINE,Item,FIRESTONE
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [ARCANINE]
 Name = Arcanine
@@ -1653,6 +1699,7 @@ Pokedex = It is possible to see this Pokémon's spiral innards right through its
 Generation = 1
 Evolutions = POLIWHIRL,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [POLIWHIRL]
 Name = Poliwhirl
@@ -1681,6 +1728,7 @@ Generation = 1
 WildItemUncommon = KINGSROCK
 Evolutions = POLIWRATH,Item,WATERSTONE,POLITOED,TradeItem,KINGSROCK
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [POLIWRATH]
 Name = Poliwrath
@@ -1737,6 +1785,7 @@ Generation = 1
 WildItemUncommon = TWISTEDSPOON
 Evolutions = KADABRA,Level,16
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KADABRA]
 Name = Kadabra
@@ -1766,6 +1815,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = TWISTEDSPOON
 Evolutions = ALAKAZAM,Trade,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [ALAKAZAM]
 Name = Alakazam
@@ -1823,6 +1873,7 @@ Generation = 1
 WildItemUncommon = FOCUSBAND
 Evolutions = MACHOKE,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MACHOKE]
 Name = Machoke
@@ -1851,6 +1902,7 @@ Generation = 1
 WildItemUncommon = FOCUSBAND
 Evolutions = MACHAMP,Trade,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [MACHAMP]
 Name = Machamp
@@ -1906,6 +1958,7 @@ Pokedex = A Bellsprout's thin and flexible body lets it bend and sway to avoid a
 Generation = 1
 Evolutions = WEEPINBELL,Level,21
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WEEPINBELL]
 Name = Weepinbell
@@ -1933,6 +1986,7 @@ Pokedex = At night, a Weepinbell hangs on to a tree branch with its hooked rear 
 Generation = 1
 Evolutions = VICTREEBEL,Item,LEAFSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [VICTREEBEL]
 Name = Victreebel
@@ -1988,6 +2042,7 @@ Generation = 1
 WildItemUncommon = POISONBARB
 Evolutions = TENTACRUEL,Level,30
 RaidRanks = 1,2,3
+CallRateSOS = 15
 #-------------------------------
 [TENTACRUEL]
 Name = Tentacruel
@@ -2015,6 +2070,7 @@ Pokedex = It lives in complex rock formations on the ocean floor and traps prey 
 Generation = 1
 WildItemUncommon = POISONBARB
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [GEODUDE]
 Name = Geodude
@@ -2044,6 +2100,7 @@ Generation = 1
 WildItemUncommon = EVERSTONE
 Evolutions = GRAVELER,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GRAVELER]
 Name = Graveler
@@ -2072,6 +2129,7 @@ Generation = 1
 WildItemUncommon = EVERSTONE
 Evolutions = GOLEM,Trade,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GOLEM]
 Name = Golem
@@ -2127,6 +2185,7 @@ Pokedex = A Ponyta is very weak at birth. It can barely stand up. Its legs becom
 Generation = 1
 Evolutions = RAPIDASH,Level,40
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [RAPIDASH]
 Name = Rapidash
@@ -2153,6 +2212,7 @@ Category = Fire Horse
 Pokedex = It usually canters casually in the fields and plains. But once a Rapidash turns serious, its fiery manes flare and blaze as it gallops its way up to 150 mph.
 Generation = 1
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SLOWPOKE]
 Name = Slowpoke
@@ -2182,6 +2242,8 @@ Generation = 1
 WildItemUncommon = LAGGINGTAIL
 Evolutions = SLOWBRO,Level,37,SLOWKING,TradeItem,KINGSROCK
 RaidRanks = 1,2,3
+ConditionalSOS = SHELLDER,Water,,SLOWBRO,Land,,SLOWKING,Land,
+CallRateSOS = 9
 #-------------------------------
 [SLOWBRO]
 Name = Slowbro
@@ -2209,6 +2271,7 @@ Pokedex = Its tail has a Shellder firmly attached with a bite. As a result, the 
 Generation = 1
 WildItemUncommon = KINGSROCK
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [MAGNEMITE]
 Name = Magnemite
@@ -2237,6 +2300,8 @@ Generation = 1
 WildItemUncommon = METALCOAT
 Evolutions = MAGNETON,Level,30
 RaidRanks = 1,2
+ConditionalSOS = NOSEPASS,Cave,
+CallRateSOS = 9
 #-------------------------------
 [MAGNETON]
 Name = Magneton
@@ -2265,6 +2330,8 @@ Generation = 1
 WildItemUncommon = METALCOAT
 Evolutions = MAGNEZONE,Item,THUNDERSTONE,MAGNEZONE,LocationFlag,Magnetic
 RaidRanks = 3,4
+ConditionalSOS = NOSEPASS,Cave,
+CallRateSOS = 6
 #-------------------------------
 [FARFETCHD]
 Name = Farfetch'd
@@ -2294,6 +2361,7 @@ Generation = 1
 WildItemUncommon = LEEK
 Evolutions = SIRFETCHD,None,
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [DODUO]
 Name = Doduo
@@ -2324,6 +2392,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = SHARPBEAK
 Evolutions = DODRIO,Level,31
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DODRIO]
 Name = Dodrio
@@ -2352,6 +2421,7 @@ Generation = 1
 Flags = HasGenderedSprites
 WildItemUncommon = SHARPBEAK
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SEEL]
 Name = Seel
@@ -2380,6 +2450,7 @@ Pokedex = Seel hunt for prey in frigid, ice-covered seas. When it needs to breat
 Generation = 1
 Evolutions = DEWGONG,Level,34
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DEWGONG]
 Name = Dewgong
@@ -2406,6 +2477,7 @@ Category = Sea Lion
 Pokedex = It loves to snooze on bitterly cold ice. The sight of this Pokémon sleeping on a glacier was mistakenly thought to be a mermaid by a mariner long ago.
 Generation = 1
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GRIMER]
 Name = Grimer
@@ -2435,6 +2507,7 @@ Generation = 1
 WildItemUncommon = BLACKSLUDGE
 Evolutions = MUK,Level,38
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [MUK]
 Name = Muk
@@ -2462,6 +2535,7 @@ Pokedex = It prefers warm and humid habitats. In the summertime, the toxic subst
 Generation = 1
 WildItemCommon = BLACKSLUDGE
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SHELLDER]
 Name = Shellder
@@ -2492,6 +2566,7 @@ WildItemCommon = PEARL
 WildItemUncommon = BIGPEARL
 Evolutions = CLOYSTER,Item,WATERSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CLOYSTER]
 Name = Cloyster
@@ -2547,6 +2622,7 @@ Pokedex = When exposed to a strong wind, a Gastly's gaseous body quickly dwindle
 Generation = 1
 Evolutions = HAUNTER,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HAUNTER]
 Name = Haunter
@@ -2573,6 +2649,8 @@ Pokedex = If a Haunter beckons you while it is floating in darkness, don't appro
 Generation = 1
 Evolutions = GENGAR,Trade,
 RaidRanks = 2,3
+SpeciesSOS = HAUNTER,GENGAR
+CallRateSOS = 6
 #-------------------------------
 [GENGAR]
 Name = Gengar
@@ -2626,6 +2704,8 @@ Pokedex = There is a magnet in its brain that prevents an Onix from losing direc
 Generation = 1
 Evolutions = STEELIX,TradeItem,METALCOAT
 RaidRanks = 2,3
+SpeciesSOS = GEODUDE,ONIX
+CallRateSOS = 9
 #-------------------------------
 [DROWZEE]
 Name = Drowzee
@@ -2654,6 +2734,7 @@ Pokedex = If your nose becomes itchy while you are sleeping, it's a sure sign th
 Generation = 1
 Evolutions = HYPNO,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HYPNO]
 Name = Hypno
@@ -2681,6 +2762,7 @@ Pokedex = The arcing movement and glitter of the pendulum in a Hypno's hand lull
 Generation = 1
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [KRABBY]
 Name = Krabby
@@ -2709,6 +2791,7 @@ Pokedex = Krabby live in holes dug into beaches. On sandy shores with little in 
 Generation = 1
 Evolutions = KINGLER,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KINGLER]
 Name = Kingler
@@ -2735,6 +2818,7 @@ Category = Pincer
 Pokedex = It waves its huge, oversized claw in the air to communicate with others. But since the claw is so heavy, this Pokémon quickly tires.
 Generation = 1
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [VOLTORB]
 Name = Voltorb
@@ -2762,6 +2846,7 @@ Pokedex = It bears an uncanny and unexplained resemblance to a Poké Ball. Becau
 Generation = 1
 Evolutions = ELECTRODE,Level,30
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [ELECTRODE]
 Name = Electrode
@@ -2817,6 +2902,7 @@ Generation = 1
 WildItemUncommon = PSYCHICSEED
 Evolutions = EXEGGUTOR,Item,LEAFSTONE
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [EXEGGUTOR]
 Name = Exeggutor
@@ -2872,6 +2958,9 @@ Generation = 1
 WildItemUncommon = THICKCLUB
 Evolutions = MAROWAK,Level,28
 RaidRanks = 1,2
+SpeciesSOS = CUBONE,KANGASKHAN
+ConditionalSOS = MANDIBUZZ,Land,
+CallRateSOS = 15
 #-------------------------------
 [MAROWAK]
 Name = Marowak
@@ -2899,6 +2988,7 @@ Pokedex = A Marowak is the evolved form of a Cubone that has grown tough by over
 Generation = 1
 WildItemUncommon = THICKCLUB
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [HITMONLEE]
 Name = Hitmonlee
@@ -2925,6 +3015,8 @@ Category = Kicking
 Pokedex = Its legs freely stretch and contract. Using these springlike limbs, it bowls over foes with devastating kicks. After battle, it rubs down its tired legs.
 Generation = 1
 RaidRanks = 3,4,5
+SpeciesSOS = HITMONLEE,HITMONCHAN,HITMONTOP
+CallRateSOS = 3
 #-------------------------------
 [HITMONCHAN]
 Name = Hitmonchan
@@ -2951,6 +3043,8 @@ Category = Punching
 Pokedex = A Hitmonchan is said to possess the spirit of a boxer who aimed to become the world champion. Having an indomitable spirit means that it will never give up.
 Generation = 1
 RaidRanks = 3,4,5
+SpeciesSOS = HITMONCHAN,HITMONLEE,HITMONTOP
+CallRateSOS = 3
 #-------------------------------
 [LICKITUNG]
 Name = Lickitung
@@ -2980,6 +3074,7 @@ Generation = 1
 WildItemUncommon = LAGGINGTAIL
 Evolutions = LICKILICKY,HasMove,ROLLOUT
 RaidRanks = 2,3
+CallRateSOS = 3
 #-------------------------------
 [KOFFING]
 Name = Koffing
@@ -3009,6 +3104,7 @@ Generation = 1
 WildItemUncommon = SMOKEBALL
 Evolutions = WEEZING,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WEEZING]
 Name = Weezing
@@ -3036,6 +3132,7 @@ Pokedex = By diluting its toxic gases with a special process, the highest grade 
 Generation = 1
 WildItemUncommon = SMOKEBALL
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [RHYHORN]
 Name = Rhyhorn
@@ -3065,6 +3162,7 @@ Generation = 1
 Flags = HasGenderedSprites
 Evolutions = RHYDON,Level,42
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [RHYDON]
 Name = Rhydon
@@ -3093,6 +3191,7 @@ Generation = 1
 Flags = HasGenderedSprites
 Evolutions = RHYPERIOR,TradeItem,PROTECTOR
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CHANSEY]
 Name = Chansey
@@ -3122,6 +3221,8 @@ Generation = 1
 WildItemCommon = LUCKYPUNCH
 Evolutions = BLISSEY,Happiness,
 RaidRanks = 3,4
+SpeciesSOS = CHANSEY,BLISSEY
+CallRateSOS = 9
 #-------------------------------
 [TANGELA]
 Name = Tangela
@@ -3150,6 +3251,7 @@ Pokedex = Its vines snap off easily and painlessly if they are grabbed, allowing
 Generation = 1
 Evolutions = TANGROWTH,HasMove,ANCIENTPOWER
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [KANGASKHAN]
 Name = Kangaskhan
@@ -3177,6 +3279,7 @@ Category = Parent
 Pokedex = If you come across a young Kangaskhan playing by itself, never try to catch it. The baby's parent is sure to be in the area, and it will become violently enraged.
 Generation = 1
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [HORSEA]
 Name = Horsea
@@ -3206,6 +3309,8 @@ Generation = 1
 WildItemUncommon = DRAGONSCALE
 Evolutions = SEADRA,Level,32
 RaidRanks = 1,2
+SpeciesSOS = HORSEA,SEADRA
+CallRateSOS = 9
 #-------------------------------
 [SEADRA]
 Name = Seadra
@@ -3234,6 +3339,7 @@ Generation = 1
 WildItemUncommon = DRAGONSCALE
 Evolutions = KINGDRA,TradeItem,DRAGONSCALE
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GOLDEEN]
 Name = Goldeen
@@ -3264,6 +3370,8 @@ Flags = HasGenderedSprites
 WildItemUncommon = MYSTICWATER
 Evolutions = SEAKING,Level,33
 RaidRanks = 1,2
+SpeciesSOS = GOLDEEN,SEAKING
+CallRateSOS = 9
 #-------------------------------
 [SEAKING]
 Name = Seaking
@@ -3292,6 +3400,7 @@ Generation = 1
 Flags = HasGenderedSprites
 WildItemUncommon = MYSTICWATER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [STARYU]
 Name = Staryu
@@ -3321,6 +3430,8 @@ WildItemCommon = STARDUST
 WildItemUncommon = STARPIECE
 Evolutions = STARMIE,Item,WATERSTONE
 RaidRanks = 1,2
+SpeciesSOS = STARYU,STARMIE
+CallRateSOS = 9
 #-------------------------------
 [STARMIE]
 Name = Starmie
@@ -3404,8 +3515,9 @@ Category = Mantis
 Pokedex = Its blindingly fast speed adds to the sharpness of its twin forearm scythes. The scythes can slice through thick logs in one wicked stroke.
 Generation = 1
 Flags = HasGenderedSprites
-Evolutions = SCIZOR,TradeItem,METALCOAT,KLEAVOR,item,BLACKAUGURITE
+Evolutions = SCIZOR,TradeItem,METALCOAT,KLEAVOR,Item,BLACKAUGURITE
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [JYNX]
 Name = Jynx
@@ -3460,6 +3572,7 @@ Generation = 1
 WildItemUncommon = ELECTIRIZER
 Evolutions = ELECTIVIRE,TradeItem,ELECTIRIZER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MAGMAR]
 Name = Magmar
@@ -3488,6 +3601,7 @@ Generation = 1
 WildItemUncommon = MAGMARIZER
 Evolutions = MAGMORTAR,TradeItem,MAGMARIZER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PINSIR]
 Name = Pinsir
@@ -3515,6 +3629,7 @@ Category = Stag Beetle
 Pokedex = Their pincers are strong enough to shatter thick logs. Because they dislike cold, Pinsir burrow and sleep under the ground on chilly nights.
 Generation = 1
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [TAUROS]
 Name = Tauros
@@ -3541,6 +3656,8 @@ Category = Wild Bull
 Pokedex = It is not satisfied unless it is rampaging at all times. If there is no opponent for Tauros to battle, it will charge at thick trees and knock them down to calm itself.
 Generation = 1
 RaidRanks = 4,5
+SpeciesSOS = TAUROS,MILTANK
+CallRateSOS = 3
 #-------------------------------
 [MAGIKARP]
 Name = Magikarp
@@ -3569,6 +3686,8 @@ Generation = 1
 Flags = HasGenderedSprites
 Evolutions = GYARADOS,Level,20
 RaidRanks = 1,2
+SpeciesSOS = MAGIKARP,GYARADOS
+CallRateSOS = 9
 #-------------------------------
 [GYARADOS]
 Name = Gyarados
@@ -3596,6 +3715,7 @@ Pokedex = It is an extremely vicious and violent Pokémon. When humans begin to 
 Generation = 1
 Flags = HasGenderedSprites
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [LAPRAS]
 Name = Lapras
@@ -3626,6 +3746,7 @@ WildItemCommon = MYSTICWATER
 WildItemUncommon = MYSTICWATER
 WildItemRare = MYSTICWATER
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [DITTO]
 Name = Ditto
@@ -3653,6 +3774,7 @@ Generation = 1
 WildItemCommon = QUICKPOWDER
 WildItemUncommon = METALPOWDER
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [EEVEE]
 Name = Eevee
@@ -3681,6 +3803,8 @@ Pokedex = An Eevee has an unstable genetic makeup that suddenly mutates due to i
 Generation = 1
 Evolutions = VAPOREON,Item,WATERSTONE,JOLTEON,Item,THUNDERSTONE,FLAREON,Item,FIRESTONE,LEAFEON,Item,LEAFSTONE,LEAFEON,LocationFlag,MossRock,GLACEON,Item,ICESTONE,GLACEON,LocationFlag,IceRock,SYLVEON,HappinessMoveType,FAIRY,ESPEON,HappinessDay,,UMBREON,HappinessNight,
 RaidRanks = 1,2
+ConditionalSOS = ESPEON,LandDay,,UMBREON,LandNight,
+CallRateSOS = 9
 #-------------------------------
 [VAPOREON]
 Name = Vaporeon
@@ -4061,6 +4185,8 @@ Generation = 1
 WildItemUncommon = DRAGONSCALE
 Evolutions = DRAGONAIR,Level,30
 RaidRanks = 1,2
+SpeciesSOS = DRATINI,DRAGONAIR
+CallRateSOS = 9
 #-------------------------------
 [DRAGONAIR]
 Name = Dragonair
@@ -4089,6 +4215,7 @@ Generation = 1
 WildItemUncommon = DRAGONSCALE
 Evolutions = DRAGONITE,Level,55
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DRAGONITE]
 Name = Dragonite
@@ -4444,6 +4571,7 @@ Pokedex = They take turns standing guard when it is time to sleep. The sentry aw
 Generation = 2
 Evolutions = FURRET,Level,15
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FURRET]
 Name = Furret
@@ -4470,6 +4598,7 @@ Category = Long Body
 Pokedex = A Furret has a very slim build. When under attack, it can squirm through narrow spaces and get away. In spite of its short limbs, it is very nimble and fleet.
 Generation = 2
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [HOOTHOOT]
 Name = Hoothoot
@@ -4498,6 +4627,8 @@ Pokedex = It has an internal organ that senses the earth's rotation. Using this 
 Generation = 2
 Evolutions = NOCTOWL,Level,20
 RaidRanks = 1,2
+SpeciesSOS = HOOTHOOT,NOCTOWL
+CallRateSOS = 9
 #-------------------------------
 [NOCTOWL]
 Name = Noctowl
@@ -4524,6 +4655,7 @@ Category = Owl
 Pokedex = It unfailingly catches prey in darkness. Noctowl owe their success to superior vision that allows them to see in minimal light, and to their supple and silent wings.
 Generation = 2
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [LEDYBA]
 Name = Ledyba
@@ -4553,6 +4685,7 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = LEDIAN,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LEDIAN]
 Name = Ledian
@@ -4580,6 +4713,7 @@ Pokedex = It is said that in lands with clean air, where the stars fill the sky,
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [SPINARAK]
 Name = Spinarak
@@ -4608,6 +4742,7 @@ Pokedex = The web it spins can be considered its second nervous system. It is sa
 Generation = 2
 Evolutions = ARIADOS,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ARIADOS]
 Name = Ariados
@@ -4634,6 +4769,7 @@ Category = Long Leg
 Pokedex = Its feet are tipped with tiny hooked claws that enable it to scuttle on ceilings and vertical walls. It constricts its foe with thin and strong silk webbing.
 Generation = 2
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [CROBAT]
 Name = Crobat
@@ -4689,6 +4825,8 @@ Generation = 2
 WildItemUncommon = DEEPSEASCALE
 Evolutions = LANTURN,Level,27
 RaidRanks = 1,2
+SpeciesSOS = CHINCHOU,LANTURN
+CallRateSOS = 9
 #-------------------------------
 [LANTURN]
 Name = Lanturn
@@ -4716,6 +4854,7 @@ Pokedex = The light-emitting orbs on its back are very bright. They are formed f
 Generation = 2
 WildItemUncommon = DEEPSEASCALE
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PICHU]
 Name = Pichu
@@ -4744,6 +4883,9 @@ Pokedex = It is still inept at retaining electricity. When it is startled, it di
 Generation = 2
 Evolutions = PIKACHU,Happiness,
 RaidRanks = 1,2
+Flags = SOSForm_0
+SpeciesSOS = PICHU,PIKACHU,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [CLEFFA]
 Name = Cleffa
@@ -4773,6 +4915,8 @@ Generation = 2
 WildItemUncommon = MOONSTONE
 Evolutions = CLEFAIRY,Happiness,
 RaidRanks = 1,2
+SpeciesSOS = CLEFFA,CLEFAIRY,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [IGGLYBUFF]
 Name = Igglybuff
@@ -4801,6 +4945,8 @@ Pokedex = Its soft and pliable body is very bouncy. When it sings continuously w
 Generation = 2
 Evolutions = JIGGLYPUFF,Happiness,
 RaidRanks = 1,2
+SpeciesSOS = IGGLYBUFF,JIGGLYPUFF,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [TOGEPI]
 Name = Togepi
@@ -4829,6 +4975,8 @@ Pokedex = As its energy, it uses the feelings of compassion and pleasure exuded 
 Generation = 2
 Evolutions = TOGETIC,Happiness,
 RaidRanks = 1,2
+SpeciesSOS = TOGEPI,TOGETIC,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [TOGETIC]
 Name = Togetic
@@ -4884,6 +5032,8 @@ Pokedex = It runs up short trees that grow on the savanna to peck at new shoots.
 Generation = 2
 Evolutions = XATU,Level,25
 RaidRanks = 1,2
+SpeciesSOS = NATU,XATU
+CallRateSOS = 9
 #-------------------------------
 [XATU]
 Name = Xatu
@@ -4911,6 +5061,7 @@ Pokedex = It has the enigmatic power of foreseeing the future. Some people in di
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MAREEP]
 Name = Mareep
@@ -4939,6 +5090,7 @@ Pokedex = Its fluffy wool rubs together and builds a static charge. The more ene
 Generation = 2
 Evolutions = FLAAFFY,Level,15
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FLAAFFY]
 Name = Flaaffy
@@ -4966,6 +5118,7 @@ Pokedex = Its fleece quality changes to generate strong static electricity with 
 Generation = 2
 Evolutions = AMPHAROS,Level,30
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [AMPHAROS]
 Name = Ampharos
@@ -5047,6 +5200,7 @@ Pokedex = Its body is covered with water-repellent fur. Because of the fur, it c
 Generation = 2
 Evolutions = AZUMARILL,Level,18
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [AZUMARILL]
 Name = Azumarill
@@ -5157,6 +5311,7 @@ Pokedex = This Pokémon drifts and floats with the wind. If it senses the approa
 Generation = 2
 Evolutions = SKIPLOOM,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SKIPLOOM]
 Name = Skiploom
@@ -5184,6 +5339,7 @@ Pokedex = It blossoms when the temperature rises above 64 degrees F. Because its
 Generation = 2
 Evolutions = JUMPLUFF,Level,27
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [JUMPLUFF]
 Name = Jumpluff
@@ -5239,6 +5395,8 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = AMBIPOM,HasMove,DOUBLEHIT
 RaidRanks = 1,2,3
+SpeciesSOS = AIPOM,AMBIPOM
+CallRateSOS = 9
 #-------------------------------
 [SUNKERN]
 Name = Sunkern
@@ -5267,6 +5425,7 @@ Pokedex = Sunkern try to minimize movement to conserve the nutrients they have s
 Generation = 2
 Evolutions = SUNFLORA,Item,SUNSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SUNFLORA]
 Name = Sunflora
@@ -5322,6 +5481,8 @@ Generation = 2
 WildItemUncommon = WIDELENS
 Evolutions = YANMEGA,HasMove,ANCIENTPOWER
 RaidRanks = 2,3
+SpeciesSOS = YANMA,YANMEGA
+CallRateSOS = 9
 #-------------------------------
 [WOOPER]
 Name = Wooper
@@ -5351,6 +5512,8 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = QUAGSIRE,Level,20
 RaidRanks = 1,2
+SpeciesSOS = WOOPER,QUAGSIRE
+CallRateSOS = 9
 #-------------------------------
 [QUAGSIRE]
 Name = Quagsire
@@ -5459,6 +5622,7 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = HONCHKROW,Item,DUSKSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SLOWKING]
 Name = Slowking
@@ -5486,6 +5650,7 @@ Pokedex = It undertakes research every day to solve the mysteries of the world. 
 Generation = 2
 WildItemUncommon = KINGSROCK
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [MISDREAVUS]
 Name = Misdreavus
@@ -5513,6 +5678,7 @@ Pokedex = A Misdreavus frightens people with a creepy, sobbing cry. It apparentl
 Generation = 2
 Evolutions = MISMAGIUS,Item,DUSKSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [UNOWN]
 Name = Unown
@@ -5539,6 +5705,7 @@ Category = Symbol
 Pokedex = This Pokémon is shaped like ancient text characters. Although research is ongoing, it is a mystery as to which came first, the ancient writings or the various Unown.
 Generation = 2
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [WOBBUFFET]
 Name = Wobbuffet
@@ -5594,6 +5761,7 @@ Pokedex = A Girafarig is an herbivore--it eats grass and tree shoots. While it i
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [PINECO]
 Name = Pineco
@@ -5622,6 +5790,7 @@ Pokedex = A Pineco hangs from a tree branch and waits for prey. While eating, if
 Generation = 2
 Evolutions = FORRETRESS,Level,31
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FORRETRESS]
 Name = Forretress
@@ -5648,6 +5817,7 @@ Category = Bagworm
 Pokedex = It keeps itself inside its steel shell. The shell is opened when it is catching prey, but it is so quick that the shell's inside cannot be seen.
 Generation = 2
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DUNSPARCE]
 Name = Dunsparce
@@ -5675,6 +5845,7 @@ Category = Land Snake
 Pokedex = Its drill-tipped tail is used to burrow into the ground backwards. This Pokémon is known to make its nest in complex shapes deep under the ground.
 Generation = 2
 RaidRanks = 2,3
+CallRateSOS = 3
 #-------------------------------
 [GLIGAR]
 Name = Gligar
@@ -5704,6 +5875,7 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = GLISCOR,NightHoldItem,RAZORFANG
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [STEELIX]
 Name = Steelix
@@ -5760,6 +5932,7 @@ Pokedex = By baring its fangs and making a scary face, it sends smaller Pokémon
 Generation = 2
 Evolutions = GRANBULL,Level,23
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GRANBULL]
 Name = Granbull
@@ -5786,6 +5959,7 @@ Category = Fairy
 Pokedex = It has a particularly well-developed lower jaw. The huge fangs are heavy, causing it to tilt its head. Unless it is startled, it will not try to bite.
 Generation = 2
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [QWILFISH]
 Name = Qwilfish
@@ -5814,6 +5988,7 @@ Pokedex = A Qwilfish uses the pressure of water it swallows to shoot toxic quill
 Generation = 2
 WildItemUncommon = POISONBARB
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SCIZOR]
 Name = Scizor
@@ -5871,6 +6046,7 @@ WildItemCommon = BERRYJUICE
 WildItemUncommon = BERRYJUICE
 WildItemRare = BERRYJUICE
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [HERACROSS]
 Name = Heracross
@@ -5899,6 +6075,7 @@ Pokedex = They gather in forests seeking the sweet sap of trees. It is completel
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [SNEASEL]
 Name = Sneasel
@@ -5929,6 +6106,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = QUICKCLAW
 Evolutions = WEAVILE,NightHoldItem,RAZORCLAW
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [TEDDIURSA]
 Name = Teddiursa
@@ -5957,6 +6135,8 @@ Pokedex = It licks its palms that are sweetened by being soaked in honey. A Tedd
 Generation = 2
 Evolutions = URSARING,Level,30
 RaidRanks = 1,2
+SpeciesSOS = TEDDIURSA,URSARING
+CallRateSOS = 9
 #-------------------------------
 [URSARING]
 Name = Ursaring
@@ -6012,6 +6192,7 @@ Pokedex = It is a species of Pokémon that lives in volcanic areas. If its body 
 Generation = 2
 Evolutions = MAGCARGO,Level,38
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MAGCARGO]
 Name = Magcargo
@@ -6038,6 +6219,7 @@ Category = Lava
 Pokedex = The shell on its back is made of hardened magma. Tens of thousands of years spent living in volcanic craters have turned Magcargo's bodies into magma.
 Generation = 2
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SWINUB]
 Name = Swinub
@@ -6066,6 +6248,7 @@ Pokedex = It roots for food by rubbing its snout against the ground. Its favorit
 Generation = 2
 Evolutions = PILOSWINE,Level,33
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PILOSWINE]
 Name = Piloswine
@@ -6094,6 +6277,7 @@ Generation = 2
 Flags = HasGenderedSprites
 Evolutions = MAMOSWINE,HasMove,ANCIENTPOWER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CORSOLA]
 Name = Corsola
@@ -6123,6 +6307,8 @@ Generation = 2
 WildItemUncommon = LUMINOUSMOSS
 Evolutions = CURSOLA,None,
 RaidRanks = 2,3
+SpeciesSOS = CORSOLA,MAREANIE
+CallRateSOS = 9
 #-------------------------------
 [REMORAID]
 Name = Remoraid
@@ -6151,6 +6337,8 @@ Pokedex = A Remoraid uses its abdominal muscles to forcefully expel swallowed wa
 Generation = 2
 Evolutions = OCTILLERY,Level,25
 RaidRanks = 1,2
+SpeciesSOS = REMORAID,OCTILLERY
+CallRateSOS = 3
 #-------------------------------
 [OCTILLERY]
 Name = Octillery
@@ -6205,6 +6393,7 @@ Category = Delivery
 Pokedex = It carries food bundled up in its tail. There was a famous explorer who managed to scale Mt. Everest thanks to a Delibird sharing its food.
 Generation = 2
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [MANTINE]
 Name = Mantine
@@ -6260,6 +6449,7 @@ Pokedex = A Pokémon that has a body and wings of steel. People in the past used
 Generation = 2
 WildItemUncommon = METALCOAT
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [HOUNDOUR]
 Name = Houndour
@@ -6288,6 +6478,7 @@ Pokedex = Houndour communicate with each other using a variety of cries to corne
 Generation = 2
 Evolutions = HOUNDOOM,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HOUNDOOM]
 Name = Houndoom
@@ -6315,6 +6506,7 @@ Pokedex = In a Houndoom pack, the one with its horns raked sharply back serves a
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [KINGDRA]
 Name = Kingdra
@@ -6370,6 +6562,7 @@ Pokedex = Phanpy's big ears serve as broad fans. When it becomes hot, it flaps t
 Generation = 2
 Evolutions = DONPHAN,Level,25
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [DONPHAN]
 Name = Donphan
@@ -6451,6 +6644,7 @@ Category = Big Horn
 Pokedex = Stantler's magnificent antlers were once traded at high prices as works of art. As a result, this Pokémon was hunted close to extinction.
 Generation = 2
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SMEARGLE]
 Name = Smeargle
@@ -6475,6 +6669,7 @@ Habitat = Urban
 Category = Painter
 Pokedex = A Smeargle marks its territory using a fluid that leaks out from the tip of its tail. About 5,000 different marks left by this Pokémon have been found.
 Generation = 2
+CallRateSOS = 9
 #-------------------------------
 [TYROGUE]
 Name = Tyrogue
@@ -6503,6 +6698,8 @@ Pokedex = Tyrogue become stressed out if they do not get to train every day. Whe
 Generation = 2
 Evolutions = HITMONLEE,AttackGreater,20,HITMONCHAN,DefenseGreater,20,HITMONTOP,AtkDefEqual,20
 RaidRanks = 1,2
+SpeciesSOS = TYROGUE,HITMONCHAN,HITMONLEE,HITMONTOP,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [HITMONTOP]
 Name = Hitmontop
@@ -6529,6 +6726,8 @@ Category = Handstand
 Pokedex = Its technique of kicking while spinning is a remarkable mix of both offense and defense. Hitmontop travel faster spinning than they do walking.
 Generation = 2
 RaidRanks = 3,4,5
+SpeciesSOS = HITMONTOP,HITMONLEE,HITMONCHAN
+CallRateSOS = 3
 #-------------------------------
 [SMOOCHUM]
 Name = Smoochum
@@ -6557,6 +6756,8 @@ Pokedex = It actively runs about, but also falls often. Whenever it falls, it wi
 Generation = 2
 Evolutions = JYNX,Level,30
 RaidRanks = 1,2
+SpeciesSOS = SMOOCHUM,JYNX,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [ELEKID]
 Name = Elekid
@@ -6586,6 +6787,8 @@ Generation = 2
 WildItemUncommon = ELECTIRIZER
 Evolutions = ELECTABUZZ,Level,30
 RaidRanks = 1,2
+SpeciesSOS = ELEKID,ELECTABUZZ,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [MAGBY]
 Name = Magby
@@ -6615,6 +6818,8 @@ Generation = 2
 WildItemUncommon = MAGMARIZER
 Evolutions = MAGMAR,Level,30
 RaidRanks = 1,2
+SpeciesSOS = MAGBY,MAGMAR,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [MILTANK]
 Name = Miltank
@@ -6645,6 +6850,8 @@ WildItemCommon = MOOMOOMILK
 WildItemUncommon = MOOMOOMILK
 WildItemRare = MOOMOOMILK
 RaidRanks = 3,4,5
+SpeciesSOS = MILTANK,TAUROS
+CallRateSOS = 3
 #-------------------------------
 [BLISSEY]
 Name = Blissey
@@ -6783,6 +6990,7 @@ Pokedex = A Larvitar is born deep under the ground. It must eat its way through 
 Generation = 2
 Evolutions = PUPITAR,Level,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PUPITAR]
 Name = Pupitar
@@ -6809,6 +7017,7 @@ Pokedex = A Pupitar creates a gas inside its body that it ejects under compressi
 Generation = 2
 Evolutions = TYRANITAR,Level,55
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [TYRANITAR]
 Name = Tyranitar
@@ -7195,6 +7404,7 @@ Pokedex = It savagely threatens foes with bared fangs. It chases after fleeing t
 Generation = 3
 Evolutions = MIGHTYENA,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MIGHTYENA]
 Name = Mightyena
@@ -7221,6 +7431,7 @@ Category = Bite
 Pokedex = In the wild, Mightyena live in a pack. They never defy their leader's orders. They defeat foes with perfectly coordinated teamwork.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ZIGZAGOON]
 Name = Zigzagoon
@@ -7251,6 +7462,7 @@ WildItemCommon = POTION
 WildItemUncommon = REVIVE
 Evolutions = LINOONE,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LINOONE]
 Name = Linoone
@@ -7280,6 +7492,7 @@ WildItemCommon = POTION
 WildItemUncommon = MAXREVIVE
 Evolutions = OBSTAGOON,None,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [WURMPLE]
 Name = Wurmple
@@ -7309,6 +7522,7 @@ WildItemCommon = PECHABERRY
 WildItemUncommon = BRIGHTPOWDER
 Evolutions = SILCOON,Silcoon,7,CASCOON,Cascoon,7
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [SILCOON]
 Name = Silcoon
@@ -7335,6 +7549,8 @@ Pokedex = It prepares for evolution using the energy it stored while it was a Wu
 Generation = 3
 Evolutions = BEAUTIFLY,Level,10
 RaidRanks = 1,2
+SpeciesSOS = WURMPLE,BEAUTIFLY
+CallRateSOS = 15
 #-------------------------------
 [BEAUTIFLY]
 Name = Beautifly
@@ -7389,6 +7605,8 @@ Pokedex = To avoid detection by its enemies, it hides motionlessly beneath large
 Generation = 3
 Evolutions = DUSTOX,Level,10
 RaidRanks = 1,2
+SpeciesSOS = WURMPLE,DUSTOX
+CallRateSOS = 15
 #-------------------------------
 [DUSTOX]
 Name = Dustox
@@ -7446,6 +7664,7 @@ Generation = 3
 WildItemUncommon = MENTALHERB
 Evolutions = LOMBRE,Level,14
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LOMBRE]
 Name = Lombre
@@ -7474,6 +7693,7 @@ Generation = 3
 WildItemUncommon = MENTALHERB
 Evolutions = LUDICOLO,Item,WATERSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [LUDICOLO]
 Name = Ludicolo
@@ -7531,6 +7751,7 @@ Generation = 3
 WildItemUncommon = POWERHERB
 Evolutions = NUZLEAF,Level,14
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [NUZLEAF]
 Name = Nuzleaf
@@ -7560,6 +7781,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = POWERHERB
 Evolutions = SHIFTRY,Item,LEAFSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [SHIFTRY]
 Name = Shiftry
@@ -7588,6 +7810,8 @@ Generation = 3
 Flags = HasGenderedSprites
 WildItemUncommon = POWERHERB
 RaidRanks = 3,4,5
+SpeciesSOS = SEEDOT,NUZLEAF
+CallRateSOS = 15
 #-------------------------------
 [TAILLOW]
 Name = Taillow
@@ -7616,6 +7840,7 @@ Pokedex = Although it is small, it is very courageous. It will take on a larger 
 Generation = 3
 Evolutions = SWELLOW,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SWELLOW]
 Name = Swellow
@@ -7642,6 +7867,7 @@ Category = Swallow
 Pokedex = A Swellow dives upon prey from far above. It never misses its targets. It takes to the skies in search of lands with a warm climate.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [WINGULL]
 Name = Wingull
@@ -7671,6 +7897,7 @@ Generation = 3
 WildItemCommon = PRETTYFEATHER
 Evolutions = PELIPPER,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PELIPPER]
 Name = Pelipper
@@ -7698,6 +7925,7 @@ Pokedex = It skims the tops of waves as it flies. When it spots prey, it uses it
 Generation = 3
 WildItemCommon = PRETTYFEATHER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [RALTS]
 Name = Ralts
@@ -7726,6 +7954,7 @@ Pokedex = A Ralts has the power to sense the emotions of people and Pokémon wit
 Generation = 3
 Evolutions = KIRLIA,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KIRLIA]
 Name = Kirlia
@@ -7753,6 +7982,7 @@ Pokedex = A Kirlia has the psychic power to create a rip in the dimensions and s
 Generation = 3
 Evolutions = GARDEVOIR,Level,30,GALLADE,ItemMale,DAWNSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GARDEVOIR]
 Name = Gardevoir
@@ -7808,6 +8038,7 @@ Generation = 3
 WildItemCommon = HONEY
 Evolutions = MASQUERAIN,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MASQUERAIN]
 Name = Masquerain
@@ -7835,6 +8066,7 @@ Pokedex = It intimidates foes with the large eyelike patterns on its antennae. B
 Generation = 3
 WildItemUncommon = SILVERPOWDER
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SHROOMISH]
 Name = Shroomish
@@ -7865,6 +8097,7 @@ WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 Evolutions = BRELOOM,Level,23
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BRELOOM]
 Name = Breloom
@@ -7893,6 +8126,7 @@ Generation = 3
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SLAKOTH]
 Name = Slakoth
@@ -7920,6 +8154,7 @@ Pokedex = It sleeps virtually all day and night long. It doesn't change its nest
 Generation = 3
 Evolutions = VIGOROTH,Level,18
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [VIGOROTH]
 Name = Vigoroth
@@ -7946,6 +8181,7 @@ Pokedex = It can't keep still because its blood boils with energy. It runs throu
 Generation = 3
 Evolutions = SLAKING,Level,36
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SLAKING]
 Name = Slaking
@@ -8000,6 +8236,7 @@ Generation = 3
 WildItemUncommon = SOFTSAND
 Evolutions = NINJASK,Ninjask,20,SHEDINJA,Shedinja,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [NINJASK]
 Name = Ninjask
@@ -8026,6 +8263,8 @@ Category = Ninja
 Pokedex = Because it darts about vigorously at high speed, it is very difficult to see. Hearing its distinctive cries for too long induces a headache.
 Generation = 3
 RaidRanks = 3,4
+SpeciesSOS = NINJASK,SHEDINJA
+CallRateSOS = 6
 #-------------------------------
 [SHEDINJA]
 Name = Shedinja
@@ -8078,6 +8317,7 @@ Pokedex = Its cries equal a jet plane in volume. It inhales through its ear cana
 Generation = 3
 Evolutions = LOUDRED,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LOUDRED]
 Name = Loudred
@@ -8105,6 +8345,7 @@ Pokedex = It positions the round speakers on its head to assail foes with ultras
 Generation = 3
 Evolutions = EXPLOUD,Level,40
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [EXPLOUD]
 Name = Exploud
@@ -8160,6 +8401,7 @@ Generation = 3
 WildItemUncommon = BLACKBELT
 Evolutions = HARIYAMA,Level,24
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [HARIYAMA]
 Name = Hariyama
@@ -8187,6 +8429,7 @@ Pokedex = It has the habit of challenging others without hesitation to tests of 
 Generation = 3
 WildItemUncommon = KINGSROCK
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [AZURILL]
 Name = Azurill
@@ -8216,6 +8459,8 @@ Pokedex = Its tail, which is packed with nutrition, is very bouncy like a rubber
 Generation = 3
 Evolutions = MARILL,Happiness,
 RaidRanks = 1,2
+SpeciesSOS = AZURILL,MARILL,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [NOSEPASS]
 Name = Nosepass
@@ -8245,6 +8490,7 @@ Generation = 3
 WildItemUncommon = MAGNET
 Evolutions = PROBOPASS,LocationFlag,Magnetic,PROBOPASS,Item,THUNDERSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SKITTY]
 Name = Skitty
@@ -8273,6 +8519,7 @@ Pokedex = A Skitty's adorably cute behavior makes it highly popular. In battle, 
 Generation = 3
 Evolutions = DELCATTY,Item,MOONSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DELCATTY]
 Name = Delcatty
@@ -8299,6 +8546,7 @@ Category = Prim
 Pokedex = Rather than keeping a permanent lair, it habitually seeks comfortable spots and sleeps there. It is nocturnal and becomes active at dusk.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SABLEYE]
 Name = Sableye
@@ -8327,6 +8575,7 @@ Pokedex = It digs branching holes in caves using its sharp claws in search of fo
 Generation = 3
 WildItemUncommon = WIDELENS
 RaidRanks = 2,3
+RivalSpecies = CARBINK
 #-------------------------------
 [MAWILE]
 Name = Mawile
@@ -8355,6 +8604,7 @@ Pokedex = Its giant jaws are actually steel horns that transformed. It fools foe
 Generation = 3
 WildItemUncommon = IRONBALL
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [ARON]
 Name = Aron
@@ -8384,6 +8634,7 @@ Generation = 3
 WildItemUncommon = HARDSTONE
 Evolutions = LAIRON,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LAIRON]
 Name = Lairon
@@ -8412,6 +8663,7 @@ Generation = 3
 WildItemUncommon = HARDSTONE
 Evolutions = AGGRON,Level,42
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [AGGRON]
 Name = Aggron
@@ -8468,6 +8720,7 @@ Generation = 3
 Flags = HasGenderedSprites
 Evolutions = MEDICHAM,Level,37
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MEDICHAM]
 Name = Medicham
@@ -8495,6 +8748,7 @@ Pokedex = Through crushingly harsh yoga training, it gained the power to foretel
 Generation = 3
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ELECTRIKE]
 Name = Electrike
@@ -8523,6 +8777,7 @@ Pokedex = It generates electricity using friction from the atmosphere. In season
 Generation = 3
 Evolutions = MANECTRIC,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MANECTRIC]
 Name = Manectric
@@ -8549,6 +8804,7 @@ Category = Discharge
 Pokedex = Because lightning falls in their vicinities, Manectric were thought to have been born from lightning. In battle, they create thunderclouds.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PLUSLE]
 Name = Plusle
@@ -8577,6 +8833,8 @@ Pokedex = It has the trait of cheering on its fellow Pokémon. By shorting out t
 Generation = 3
 WildItemUncommon = CELLBATTERY
 RaidRanks = 2,3
+SpeciesSOS = PLUSLE,MINUN
+CallRateSOS = 15
 #-------------------------------
 [MINUN]
 Name = Minun
@@ -8605,6 +8863,8 @@ Pokedex = At a meeting of Pokémon academics, it was announced that simultaneous
 Generation = 3
 WildItemUncommon = CELLBATTERY
 RaidRanks = 2,3
+SpeciesSOS = MINUN,PLUSLE
+CallRateSOS = 15
 #-------------------------------
 [VOLBEAT]
 Name = Volbeat
@@ -8634,6 +8894,8 @@ Pokedex = With their taillights lit, Volbeat fly in a swarm, drawing geometric d
 Generation = 3
 WildItemUncommon = BRIGHTPOWDER
 RaidRanks = 2,3
+SpeciesSOS = VOLBEAT,ILLUMISE
+CallRateSOS = 9
 #-------------------------------
 [ILLUMISE]
 Name = Illumise
@@ -8663,6 +8925,8 @@ Pokedex = A nocturnal Pokémon that becomes active upon nightfall. It leads a Vo
 Generation = 3
 WildItemUncommon = BRIGHTPOWDER
 RaidRanks = 2,3
+SpeciesSOS = ILLUMISE,VOLBEAT
+CallRateSOS = 9
 #-------------------------------
 [ROSELIA]
 Name = Roselia
@@ -8693,6 +8957,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = POISONBARB
 Evolutions = ROSERADE,Item,SHINYSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [GULPIN]
 Name = Gulpin
@@ -8724,6 +8989,7 @@ WildItemCommon = ORANBERRY
 WildItemUncommon = SITRUSBERRY
 Evolutions = SWALOT,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SWALOT]
 Name = Swalot
@@ -8753,6 +9019,7 @@ Flags = HasGenderedSprites
 WildItemCommon = ORANBERRY
 WildItemUncommon = SITRUSBERRY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CARVANHA]
 Name = Carvanha
@@ -8782,6 +9049,8 @@ Generation = 3
 WildItemUncommon = DEEPSEATOOTH
 Evolutions = SHARPEDO,Level,30
 RaidRanks = 1,2
+SpeciesSOS = CARVANHA,SHARPEDO
+CallRateSOS = 9
 #-------------------------------
 [SHARPEDO]
 Name = Sharpedo
@@ -8809,6 +9078,7 @@ Pokedex = The vicious and sly gangster of the sea. Its skin is specially texture
 Generation = 3
 WildItemUncommon = DEEPSEATOOTH
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [WAILMER]
 Name = Wailmer
@@ -8837,6 +9107,8 @@ Pokedex = While this Pokémon usually lives in the sea, it can survive on land, 
 Generation = 3
 Evolutions = WAILORD,Level,40
 RaidRanks = 2,3
+ConditionalSOS = WAILORD,GoodRod,,WAILORD,SuperRod,
+CallRateSOS = 9
 #-------------------------------
 [WAILORD]
 Name = Wailord
@@ -8863,6 +9135,7 @@ Category = Float Whale
 Pokedex = It breathes through nostrils that it raises above the sea. By inhaling to its maximum capacity, a Wailord can dive close to 10,000 feet beneath the waves.
 Generation = 3
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [NUMEL]
 Name = Numel
@@ -8892,6 +9165,7 @@ Generation = 3
 Flags = HasGenderedSprites
 Evolutions = CAMERUPT,Level,33
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CAMERUPT]
 Name = Camerupt
@@ -8919,6 +9193,7 @@ Pokedex = A Pokémon that lives in the crater of a volcano. Every 10 years, the 
 Generation = 3
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [TORKOAL]
 Name = Torkoal
@@ -8948,6 +9223,7 @@ Generation = 3
 WildItemUncommon = CHARCOAL
 Evolutions = TORMINE,Level,40
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SPOINK]
 Name = Spoink
@@ -8976,6 +9252,7 @@ Pokedex = A Pokémon that manipulates psychic power at will. It doesn't stop bou
 Generation = 3
 Evolutions = GRUMPIG,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GRUMPIG]
 Name = Grumpig
@@ -9002,6 +9279,7 @@ Category = Manipulate
 Pokedex = It stores power in the black pearls on its forehead. When it uses psychic power, it performs an odd dance step. Its style of dancing became hugely popular overseas.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SPINDA]
 Name = Spinda
@@ -9029,6 +9307,7 @@ Category = Spot Panda
 Pokedex = It is distinguished by a pattern of spots that is always different. Its unsteady, tottering walk has the effect of fouling its foe's aim.
 Generation = 3
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [TRAPINCH]
 Name = Trapinch
@@ -9058,6 +9337,7 @@ Generation = 3
 WildItemUncommon = SOFTSAND
 Evolutions = VIBRAVA,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [VIBRAVA]
 Name = Vibrava
@@ -9084,6 +9364,7 @@ Pokedex = It looses ultrasonic waves by rubbing its wings together. Since a Vibr
 Generation = 3
 Evolutions = FLYGON,Level,45
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [FLYGON]
 Name = Flygon
@@ -9138,6 +9419,7 @@ Generation = 3
 WildItemUncommon = STICKYBARB
 Evolutions = CACTURNE,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CACTURNE]
 Name = Cacturne
@@ -9166,6 +9448,7 @@ Generation = 3
 Flags = HasGenderedSprites
 WildItemUncommon = STICKYBARB
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SWABLU]
 Name = Swablu
@@ -9194,6 +9477,7 @@ Pokedex = A Pokémon that has wings like cottony clouds. After enduring winter, 
 Generation = 3
 Evolutions = ALTARIA,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ALTARIA]
 Name = Altaria
@@ -9220,6 +9504,7 @@ Category = Humming
 Pokedex = It hums in a beautiful soprano voice. It flies among white clouds in the blue sky. It launches intensely hot fireballs from its mouth.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ZANGOOSE]
 Name = Zangoose
@@ -9248,6 +9533,9 @@ Pokedex = When it battles, it stands on its hind legs and attacks with its sharp
 Generation = 3
 WildItemUncommon = QUICKCLAW
 RaidRanks = 3,4
+RivalSpecies = SEVIPER
+SpeciesSOS = ZANGOOSE,SEVIPER
+CallRateSOS = 9
 #-------------------------------
 [SEVIPER]
 Name = Seviper
@@ -9276,6 +9564,9 @@ Pokedex = Seviper and Zangoose are eternal rivals. It counters a Zangoose's dazz
 Generation = 3
 WildItemUncommon = SHEDSHELL
 RaidRanks = 3,4
+RivalSpecies = ZANGOOSE
+SpeciesSOS = SEVIPER,ZANGOOSE
+CallRateSOS = 9
 #-------------------------------
 [LUNATONE]
 Name = Lunatone
@@ -9303,6 +9594,8 @@ Generation = 3
 WildItemCommon = STARDUST
 WildItemUncommon = MOONSTONE
 RaidRanks = 3,4
+ConditionalSOS = SOLROCK,LandDay,,SOLROCK,CaveDay,
+CallRateSOS = 9
 #-------------------------------
 [SOLROCK]
 Name = Solrock
@@ -9330,6 +9623,8 @@ Generation = 3
 WildItemCommon = STARDUST
 WildItemUncommon = SUNSTONE
 RaidRanks = 3,4
+ConditionalSOS = LUNATONE,LandNight,,LUNATONE,CaveNight,
+CallRateSOS = 9
 #-------------------------------
 [BARBOACH]
 Name = Barboach
@@ -9358,6 +9653,8 @@ Pokedex = Its body is covered with a slimy film. The film acts as a barrier to p
 Generation = 3
 Evolutions = WHISCASH,Level,30
 RaidRanks = 1,2
+SpeciesSOS = BARBOACH,WHISCASH
+CallRateSOS = 9
 #-------------------------------
 [WHISCASH]
 Name = Whiscash
@@ -9384,6 +9681,7 @@ Category = Whiskers
 Pokedex = Mysteriously, it can foretell earthquakes. In the daytime, it sleeps in mud at the bottom of a pond. When it awakens, it continually feeds throughout the night.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CORPHISH]
 Name = Corphish
@@ -9412,6 +9710,8 @@ Pokedex = Once it grips prey with its large pincers, it will never let go, no ma
 Generation = 3
 Evolutions = CRAWDAUNT,Level,30
 RaidRanks = 1,2
+SpeciesSOS = CORPHISH,CRAWDAUNT
+CallRateSOS = 9
 #-------------------------------
 [CRAWDAUNT]
 Name = Crawdaunt
@@ -9438,6 +9738,7 @@ Category = Rogue
 Pokedex = A brutish Pokémon that loves to battle. A veteran Crawdaunt that has prevailed in hundreds of battles has giant pincers marked with countless scars.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BALTOY]
 Name = Baltoy
@@ -9465,6 +9766,7 @@ Generation = 3
 WildItemUncommon = LIGHTCLAY
 Evolutions = CLAYDOL,Level,36
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [CLAYDOL]
 Name = Claydol
@@ -9491,6 +9793,7 @@ Pokedex = A Claydol sleeps while hovering in midair. Its arms are separate from 
 Generation = 3
 WildItemUncommon = LIGHTCLAY
 RaidRanks = 3,4
+CallRateSOS = 15
 #-------------------------------
 [LILEEP]
 Name = Lileep
@@ -9629,6 +9932,7 @@ Pokedex = Feebas live in ponds that are heavily infested with weeds. Because of 
 Generation = 3
 Evolutions = MILOTIC,TradeItem,PRISMSCALE,MILOTIC,Beauty,170
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MILOTIC]
 Name = Milotic
@@ -9713,6 +10017,7 @@ Category = Color Swap
 Pokedex = A Pokémon that has the ability to alter its body colors to match its surroundings. A Kecleon reverts to its original colors if it is startled.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [SHUPPET]
 Name = Shuppet
@@ -9742,6 +10047,7 @@ Generation = 3
 WildItemUncommon = SPELLTAG
 Evolutions = BANETTE,Level,37
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BANETTE]
 Name = Banette
@@ -9769,6 +10075,7 @@ Pokedex = An abandoned plush doll became this Pokémon. They are said to live in
 Generation = 3
 WildItemUncommon = SPELLTAG
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DUSKULL]
 Name = Duskull
@@ -9798,6 +10105,7 @@ Generation = 3
 WildItemUncommon = SPELLTAG
 Evolutions = DUSCLOPS,Level,37
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DUSCLOPS]
 Name = Dusclops
@@ -9826,6 +10134,7 @@ Generation = 3
 WildItemUncommon = SPELLTAG
 Evolutions = DUSKNOIR,TradeItem,REAPERCLOTH
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [TROPIUS]
 Name = Tropius
@@ -9853,6 +10162,7 @@ Category = Fruit
 Pokedex = It flies by flapping its broad leaves. The bunch of fruit that grows around its neck is deliciously sweet. In the spring, it scatters pollen from its neck.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [CHIMECHO]
 Name = Chimecho
@@ -9880,6 +10190,7 @@ Pokedex = They fly about very actively when the hot season arrives. They communi
 Generation = 3
 WildItemUncommon = CLEANSETAG
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [ABSOL]
 Name = Absol
@@ -9907,6 +10218,7 @@ Category = Disaster
 Pokedex = It sharply senses even subtle changes in the sky and the land to predict natural disasters. It is a long-lived Pokémon that has a life-span of 100 years.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [WYNAUT]
 Name = Wynaut
@@ -9964,6 +10276,7 @@ Generation = 3
 WildItemUncommon = SNOWBALL
 Evolutions = GLALIE,Level,42,FROSLASS,ItemFemale,DAWNSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GLALIE]
 Name = Glalie
@@ -9990,6 +10303,7 @@ Category = Face
 Pokedex = A Glalie has the power to instantaneously freeze moisture in the atmosphere. A dazzling cloud of diamondlike ice crystals forms around its body.
 Generation = 3
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [SPHEAL]
 Name = Spheal
@@ -10018,6 +10332,7 @@ Pokedex = It is completely covered with plushy fur. As a result, it never feels 
 Generation = 3
 Evolutions = SEALEO,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SEALEO]
 Name = Sealeo
@@ -10045,6 +10360,7 @@ Pokedex = Sealeo live in herds on ice floes. Using its powerful flippers, it sha
 Generation = 3
 Evolutions = WALREIN,Level,44
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [WALREIN]
 Name = Walrein
@@ -10101,6 +10417,8 @@ WildItemCommon = PEARL
 WildItemUncommon = BIGPEARL
 Evolutions = HUNTAIL,TradeItem,DEEPSEATOOTH,GOREBYSS,TradeItem,DEEPSEASCALE
 RaidRanks = 1,2
+ConditionalSOS = HUNTAIL,WaterNight,,GOREBYSS,WaterDay,
+CallRateSOS = 15
 #-------------------------------
 [HUNTAIL]
 Name = Huntail
@@ -10184,6 +10502,7 @@ Generation = 3
 Flags = HasGenderedSprites
 WildItemUncommon = DEEPSEASCALE
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [LUVDISC]
 Name = Luvdisc
@@ -10212,6 +10531,7 @@ Pokedex = Luvdisc make the branches of Corsola their nests. There is a custom fr
 Generation = 3
 WildItemCommon = HEARTSCALE
 RaidRanks = 1,2
+CallRateSOS = 6
 #-------------------------------
 [BAGON]
 Name = Bagon
@@ -10241,6 +10561,7 @@ Generation = 3
 WildItemUncommon = DRAGONFANG
 Evolutions = SHELGON,Level,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SHELGON]
 Name = Shelgon
@@ -10269,6 +10590,7 @@ Generation = 3
 WildItemUncommon = DRAGONFANG
 Evolutions = SALAMENCE,Level,50
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SALAMENCE]
 Name = Salamence
@@ -10324,6 +10646,7 @@ Generation = 3
 WildItemUncommon = METALCOAT
 Evolutions = METANG,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [METANG]
 Name = Metang
@@ -10352,6 +10675,7 @@ Generation = 3
 WildItemUncommon = METALCOAT
 Evolutions = METAGROSS,Level,45
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [METAGROSS]
 Name = Metagross
@@ -10908,6 +11232,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = STARAVIA,Level,14
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [STARAVIA]
 Name = Staravia
@@ -10935,6 +11260,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = STARAPTOR,Level,34
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [STARAPTOR]
 Name = Staraptor
@@ -10989,6 +11315,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = BIBAREL,Level,15
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BIBAREL]
 Name = Bibarel
@@ -11015,6 +11342,7 @@ Pokedex = It makes its nest by damming streams with bark and mud. It is known as
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [KRICKETOT]
 Name = Kricketot
@@ -11043,6 +11371,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = METRONOME
 Evolutions = KRICKETUNE,Level,10
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [KRICKETUNE]
 Name = Kricketune
@@ -11070,6 +11399,7 @@ Generation = 4
 Flags = HasGenderedSprites
 WildItemUncommon = METRONOME
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SHINX]
 Name = Shinx
@@ -11098,6 +11428,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = LUXIO,Level,15
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LUXIO]
 Name = Luxio
@@ -11125,6 +11456,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = LUXRAY,Level,30
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [LUXRAY]
 Name = Luxray
@@ -11180,6 +11512,8 @@ Generation = 4
 WildItemUncommon = POISONBARB
 Evolutions = ROSELIA,HappinessDay,
 RaidRanks = 1,2
+SpeciesSOS = BUDEW,ROSELIA,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [ROSERADE]
 Name = Roserade
@@ -11339,6 +11673,8 @@ Generation = 4
 Flags = InheritFormFromMother
 Evolutions = WORMADAM,LevelFemale,20,MOTHIM,LevelMale,20
 RaidRanks = 1,2
+SpeciesSOS = BURMY,WORMADAM,MOTHIM
+CallRateSOS = 15
 #-------------------------------
 [WORMADAM]
 Name = Wormadam
@@ -11422,6 +11758,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = HONEY
 Evolutions = VESPIQUEN,LevelFemale,21
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [VESPIQUEN]
 Name = Vespiquen
@@ -11448,6 +11785,8 @@ Pokedex = Its abdomen is a honeycomb for grubs. It raises its grubs on honey col
 Generation = 4
 WildItemUncommon = POISONBARB
 RaidRanks = 3,4
+SpeciesSOS = COMBEE
+CallRateSOS = 15
 #-------------------------------
 [PACHIRISU]
 Name = Pachirisu
@@ -11475,6 +11814,7 @@ Pokedex = It makes fur balls that crackle with static electricity. It stores the
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [BUIZEL]
 Name = Buizel
@@ -11503,6 +11843,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = FLOATZEL,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FLOATZEL]
 Name = Floatzel
@@ -11529,6 +11870,7 @@ Pokedex = It floats using its well-developed flotation sac. It assists in the re
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CHERUBI]
 Name = Cherubi
@@ -11556,6 +11898,7 @@ Generation = 4
 WildItemUncommon = MIRACLESEED
 Evolutions = CHERRIM,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CHERRIM]
 Name = Cherrim
@@ -11582,6 +11925,7 @@ Pokedex = Its folded petals are pretty tough. Bird Pokémon can peck at them all
 Generation = 4
 WildItemUncommon = MIRACLESEED
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SHELLOS]
 Name = Shellos
@@ -11611,6 +11955,7 @@ Generation = 4
 Flags = InheritFormFromMother
 Evolutions = GASTRODON,Level,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GASTRODON]
 Name = Gastrodon
@@ -11638,6 +11983,7 @@ Pokedex = Its search for food sometimes leads it onto land, where it leaves behi
 Generation = 4
 Flags = InheritFormFromMother
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [AMBIPOM]
 Name = Ambipom
@@ -11691,6 +12037,7 @@ Pokedex = A Pokémon formed by the spirits of people and Pokémon. It loves damp
 Generation = 4
 Evolutions = DRIFBLIM,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DRIFBLIM]
 Name = Drifblim
@@ -11716,6 +12063,7 @@ Category = Blimp
 Pokedex = It's drowzy in daytime, but flies off in the evening in big groups. No one knows where they go.
 Generation = 4
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BUNEARY]
 Name = Buneary
@@ -11743,6 +12091,8 @@ Pokedex = It slams foes by sharply uncoiling its rolled ears. It stings enough t
 Generation = 4
 Evolutions = LOPUNNY,Happiness,
 RaidRanks = 1,2
+ConditionalSOS = LOPUNNY,LandDay,
+CallRateSOS = 9
 #-------------------------------
 [LOPUNNY]
 Name = Lopunny
@@ -11768,6 +12118,7 @@ Category = Rabbit
 Pokedex = An extremely cautious Pokémon. It cloaks its body with its fluffy ear fur when it senses danger.
 Generation = 4
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MISMAGIUS]
 Name = Mismagius
@@ -11817,6 +12168,8 @@ Category = Big Boss
 Pokedex = Becoming active at night, it is known to swarm with numerous Murkrow in tow.
 Generation = 4
 RaidRanks = 3,4
+SpeciesSOS = MURKROW
+CallRateSOS = 15
 #-------------------------------
 [GLAMEOW]
 Name = Glameow
@@ -11844,6 +12197,7 @@ Pokedex = It claws if displeased and purrs when affectionate. Its fickleness is 
 Generation = 4
 Evolutions = PURUGLY,Level,38
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PURUGLY]
 Name = Purugly
@@ -11869,6 +12223,7 @@ Category = Tiger Cat
 Pokedex = It is a brazen brute that barges its way into another Pokémon's nest and claims it as its own.
 Generation = 4
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CHINGLING]
 Name = Chingling
@@ -11897,6 +12252,8 @@ Generation = 4
 WildItemUncommon = CLEANSETAG
 Evolutions = CHIMECHO,HappinessNight,
 RaidRanks = 1,2
+SpeciesSOS = CHINGLING,CHIMECHO,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [STUNKY]
 Name = Stunky
@@ -11924,6 +12281,7 @@ Pokedex = It protects itself by spraying a noxious fluid from its rear. The sten
 Generation = 4
 Evolutions = SKUNTANK,Level,34
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SKUNTANK]
 Name = Skuntank
@@ -11949,6 +12307,7 @@ Category = Skunk
 Pokedex = It sprays a vile-smelling fluid from the tip of its tail to attack. Its range is over 160 feet.
 Generation = 4
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BRONZOR]
 Name = Bronzor
@@ -11976,6 +12335,7 @@ Generation = 4
 WildItemUncommon = METALCOAT
 Evolutions = BRONZONG,Level,33
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BRONZONG]
 Name = Bronzong
@@ -12002,6 +12362,7 @@ Pokedex = One caused a news sensation when it was dug up at a construction site 
 Generation = 4
 WildItemUncommon = METALCOAT
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [BONSLY]
 Name = Bonsly
@@ -12030,6 +12391,8 @@ Pokedex = It looks as if it is always crying. It is actually adjusting its body'
 Generation = 4
 Evolutions = SUDOWOODO,HasMove,MIMIC
 RaidRanks = 1,2
+SpeciesSOS = BONSLY,SUDOWOODO,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [MIMEJR]
 Name = Mime Jr.
@@ -12058,6 +12421,8 @@ Pokedex = It habitually mimics foes. Once mimicked, the foe cannot take its eyes
 Generation = 4
 Evolutions = MRMIME,HasMove,MIMIC
 RaidRanks = 1,2
+SpeciesSOS = MIMEJR,MRMIME,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [HAPPINY]
 Name = Happiny
@@ -12114,6 +12479,7 @@ Pokedex = It can learn and speak human words. If they gather, they all learn the
 Generation = 4
 WildItemUncommon = METRONOME
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SPIRITOMB]
 Name = Spiritomb
@@ -12168,6 +12534,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = GABITE,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GABITE]
 Name = Gabite
@@ -12252,6 +12619,8 @@ WildItemUncommon = LEFTOVERS
 WildItemRare = LEFTOVERS
 Evolutions = SNORLAX,Happiness,
 RaidRanks = 2,3
+SpeciesSOS = MUNCHLAX,SNORLAX,HAPPINY
+CallRateSOS = 6
 #-------------------------------
 [RIOLU]
 Name = Riolu
@@ -12279,6 +12648,8 @@ Pokedex = The aura that emanates from its body intensifies to alert others if it
 Generation = 4
 Evolutions = LUCARIO,HappinessDay,
 RaidRanks = 1,2
+SpeciesSOS = RIOLU,LUCARIO,HAPPINY
+CallRateSOS = 15
 #-------------------------------
 [LUCARIO]
 Name = Lucario
@@ -12332,6 +12703,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = HIPPOWDON,Level,34
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [HIPPOWDON]
 Name = Hippowdon
@@ -12358,6 +12730,7 @@ Pokedex = It blasts internally stored sand from ports on its body to create a to
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SKORUPI]
 Name = Skorupi
@@ -12386,6 +12759,7 @@ Generation = 4
 WildItemUncommon = POISONBARB
 Evolutions = DRAPION,Level,40
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DRAPION]
 Name = Drapion
@@ -12412,6 +12786,7 @@ Pokedex = It has the power in its clawed arms to make scrap of a car. The tips o
 Generation = 4
 WildItemUncommon = POISONBARB
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CROAGUNK]
 Name = Croagunk
@@ -12441,6 +12816,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = BLACKSLUDGE
 Evolutions = TOXICROAK,Level,37
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [TOXICROAK]
 Name = Toxicroak
@@ -12468,6 +12844,7 @@ Generation = 4
 Flags = HasGenderedSprites
 WildItemUncommon = BLACKSLUDGE
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CARNIVINE]
 Name = Carnivine
@@ -12493,6 +12870,7 @@ Category = Bug Catcher
 Pokedex = It attracts prey with its sweet-smelling saliva, then chomps down. It takes a whole day to eat prey.
 Generation = 4
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [FINNEON]
 Name = Finneon
@@ -12521,6 +12899,8 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = LUMINEON,Level,31
 RaidRanks = 1,2
+SpeciesSOS = FINNEON,LUMINEON
+CallRateSOS = 9
 #-------------------------------
 [LUMINEON]
 Name = Lumineon
@@ -12547,6 +12927,7 @@ Pokedex = It lives on the deep-sea floor. It attracts prey by flashing the patte
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MANTYKE]
 Name = Mantyke
@@ -12575,6 +12956,8 @@ Pokedex = A friendly Pokémon that captures the subtle flows of seawater using i
 Generation = 4
 Evolutions = MANTINE,HasInParty,REMORAID
 RaidRanks = 1,2
+SpeciesSOS = MANTYKE,REMORAID
+CallRateSOS = 15
 #-------------------------------
 [SNOVER]
 Name = Snover
@@ -12604,6 +12987,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = NEVERMELTICE
 Evolutions = ABOMASNOW,Level,40
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [ABOMASNOW]
 Name = Abomasnow
@@ -12631,6 +13015,7 @@ Generation = 4
 Flags = HasGenderedSprites
 WildItemUncommon = NEVERMELTICE
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [WEAVILE]
 Name = Weavile
@@ -13764,6 +14149,7 @@ Pokedex = Extremely cautious, they take shifts to maintain a constant watch of t
 Generation = 5
 Evolutions = WATCHOG,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WATCHOG]
 Name = Watchog
@@ -13789,6 +14175,7 @@ Category = Lookout
 Pokedex = They make the patterns on their bodies shine in order to threaten predators. Keen eyesight lets them see in the dark.
 Generation = 5
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [LILLIPUP]
 Name = Lillipup
@@ -13816,6 +14203,7 @@ Pokedex = The long hair around its face provides an amazing radar that lets it s
 Generation = 5
 Evolutions = HERDIER,Level,16
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HERDIER]
 Name = Herdier
@@ -13842,6 +14230,7 @@ Pokedex = It loyally follows its Trainer's orders. For ages, they have helped Tr
 Generation = 5
 Evolutions = STOUTLAND,Level,32
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [STOUTLAND]
 Name = Stoutland
@@ -13894,6 +14283,7 @@ Pokedex = Its cute act is a ruse. When victims let down their guard, they find t
 Generation = 5
 Evolutions = LIEPARD,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LIEPARD]
 Name = Liepard
@@ -13919,6 +14309,7 @@ Category = Cruel
 Pokedex = Stealthily, it sneaks up on its target, striking from behind before its victim has a chance to react.
 Generation = 5
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PANSAGE]
 Name = Pansage
@@ -13946,6 +14337,8 @@ Pokedex = It shares the leaf on its head with weary-looking Pokémon. These leav
 Generation = 5
 Evolutions = SIMISAGE,Item,LEAFSTONE
 RaidRanks = 1,2
+SpeciesSOS = PANSAGE,PANSEAR,PANPOUR
+CallRateSOS = 9
 #-------------------------------
 [SIMISAGE]
 Name = Simisage
@@ -13971,6 +14364,8 @@ Category = Thorn Monkey
 Pokedex = Ill tempered, it fights by swinging its barbed tail around wildly. The leaf growing on its head is very bitter.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = SIMISAGE,SIMISEAR,SIMIPOUR
+CallRateSOS = 6
 #-------------------------------
 [PANSEAR]
 Name = Pansear
@@ -13998,6 +14393,8 @@ Pokedex = This Pokémon lives in caves in volcanoes. The fire within the tuft on
 Generation = 5
 Evolutions = SIMISEAR,Item,FIRESTONE
 RaidRanks = 1,2
+SpeciesSOS = PANSEAR,PANSAGE,PANPOUR
+CallRateSOS = 9
 #-------------------------------
 [SIMISEAR]
 Name = Simisear
@@ -14023,6 +14420,8 @@ Category = Ember
 Pokedex = A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = SIMISEAR,SIMISAGE,SIMIPOUR
+CallRateSOS = 6
 #-------------------------------
 [PANPOUR]
 Name = Panpour
@@ -14050,6 +14449,8 @@ Pokedex = It does not thrive in dry environments. It keeps itself damp by shooti
 Generation = 5
 Evolutions = SIMIPOUR,Item,WATERSTONE
 RaidRanks = 1,2
+SpeciesSOS = PANPOUR,PANSAGE,PANSEAR
+CallRateSOS = 9
 #-------------------------------
 [SIMIPOUR]
 Name = Simipour
@@ -14075,6 +14476,8 @@ Category = Geyser
 Pokedex = The high-pressure water expelled from its tail is so powerful, it can destroy a concrete wall.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = SIMIPOUR,SIMISAGE,SIMISEAR
+CallRateSOS = 6
 #-------------------------------
 [MUNNA]
 Name = Munna
@@ -14102,6 +14505,7 @@ Pokedex = It eats the dreams of people and Pokémon. When it eats a pleasant dre
 Generation = 5
 Evolutions = MUSHARNA,Item,MOONSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MUSHARNA]
 Name = Musharna
@@ -14154,6 +14558,7 @@ Pokedex = These Pokémon live in cities. They are accustomed to people. Flocks o
 Generation = 5
 Evolutions = TRANQUILL,Level,21
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [TRANQUILL]
 Name = Tranquill
@@ -14180,6 +14585,7 @@ Pokedex = Many people believe that, deep in the forest where Tranquill live, the
 Generation = 5
 Evolutions = UNFEZANT,Level,32
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [UNFEZANT]
 Name = Unfezant
@@ -14233,6 +14639,7 @@ Pokedex = When thunderclouds cover the sky, it will appear. It can catch lightni
 Generation = 5
 Evolutions = ZEBSTRIKA,Level,27
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ZEBSTRIKA]
 Name = Zebstrika
@@ -14258,6 +14665,7 @@ Category = Thunderbolt
 Pokedex = This ill-tempered Pokémon is dangerous because when it's angry, it shoots lightning from its mane in all directions.
 Generation = 5
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ROGGENROLA]
 Name = Roggenrola
@@ -14287,6 +14695,7 @@ WildItemCommon = EVERSTONE
 WildItemUncommon = HARDSTONE
 Evolutions = BOLDORE,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BOLDORE]
 Name = Boldore
@@ -14315,6 +14724,7 @@ WildItemCommon = EVERSTONE
 WildItemUncommon = HARDSTONE
 Evolutions = GIGALITH,Trade,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GIGALITH]
 Name = Gigalith
@@ -14369,6 +14779,7 @@ Pokedex = Suction from its nostrils enables it to stick to cave walls during sle
 Generation = 5
 Evolutions = SWOOBAT,Happiness,
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SWOOBAT]
 Name = Swoobat
@@ -14394,6 +14805,7 @@ Category = Courting
 Pokedex = Anyone who comes into contact with the ultrasonic waves emitted by a courting male experiences a positive mood shift.
 Generation = 5
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DRILBUR]
 Name = Drilbur
@@ -14421,6 +14833,7 @@ Pokedex = It makes its way swiftly through the soil by putting both claws togeth
 Generation = 5
 Evolutions = EXCADRILL,Level,31
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [EXCADRILL]
 Name = Excadrill
@@ -14446,6 +14859,7 @@ Category = Subterrene
 Pokedex = More than 300 feet below the surface, they build mazelike nests. Their activity can be destructive to subway tunnels.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [AUDINO]
 Name = Audino
@@ -14501,6 +14915,7 @@ Pokedex = These Pokémon appear at building sites and help out with construction
 Generation = 5
 Evolutions = GURDURR,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GURDURR]
 Name = Gurdurr
@@ -14527,6 +14942,7 @@ Pokedex = They strengthen their bodies by carrying steel beams. They show off th
 Generation = 5
 Evolutions = CONKELDURR,Trade,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [CONKELDURR]
 Name = Conkeldurr
@@ -14579,6 +14995,7 @@ Pokedex = By vibrating its cheeks, it emits sound waves imperceptible to humans.
 Generation = 5
 Evolutions = PALPITOAD,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PALPITOAD]
 Name = Palpitoad
@@ -14605,6 +15022,7 @@ Pokedex = It lives in the water and on land. It uses its long, sticky tongue to 
 Generation = 5
 Evolutions = SEISMITOAD,Level,36
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [SEISMITOAD]
 Name = Seismitoad
@@ -14656,6 +15074,8 @@ Pokedex = When they encounter foes bigger than themselves, they try to throw the
 Generation = 5
 WildItemUncommon = BLACKBELT
 RaidRanks = 3,4,5
+SpeciesSOS = THROH,SAWK
+CallRateSOS = 6
 #-------------------------------
 [SAWK]
 Name = Sawk
@@ -14682,6 +15102,8 @@ Pokedex = Tying their belts gets them pumped and makes their punches more destru
 Generation = 5
 WildItemUncommon = BLACKBELT
 RaidRanks = 3,4,5
+SpeciesSOS = SAWK,THROH
+CallRateSOS = 6
 #-------------------------------
 [SEWADDLE]
 Name = Sewaddle
@@ -14710,6 +15132,7 @@ Generation = 5
 WildItemUncommon = MENTALHERB
 Evolutions = SWADLOON,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SWADLOON]
 Name = Swadloon
@@ -14737,6 +15160,7 @@ Generation = 5
 WildItemUncommon = MENTALHERB
 Evolutions = LEAVANNY,Happiness,
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [LEAVANNY]
 Name = Leavanny
@@ -14791,6 +15215,7 @@ Generation = 5
 WildItemUncommon = POISONBARB
 Evolutions = WHIRLIPEDE,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WHIRLIPEDE]
 Name = Whirlipede
@@ -14818,6 +15243,7 @@ Generation = 5
 WildItemUncommon = POISONBARB
 Evolutions = SCOLIPEDE,Level,30
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [SCOLIPEDE]
 Name = Scolipede
@@ -14872,6 +15298,7 @@ Generation = 5
 WildItemUncommon = ABSORBBULB
 Evolutions = WHIMSICOTT,Item,SUNSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WHIMSICOTT]
 Name = Whimsicott
@@ -14926,6 +15353,7 @@ Generation = 5
 WildItemUncommon = ABSORBBULB
 Evolutions = LILLIGANT,Item,SUNSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LILLIGANT]
 Name = Lilligant
@@ -14981,6 +15409,7 @@ Generation = 5
 Flags = InheritFormFromMother
 WildItemUncommon = DEEPSEATOOTH
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [SANDILE]
 Name = Sandile
@@ -15009,6 +15438,7 @@ Generation = 5
 WildItemUncommon = BLACKGLASSES
 Evolutions = KROKOROK,Level,29
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KROKOROK]
 Name = Krokorok
@@ -15036,6 +15466,7 @@ Generation = 5
 WildItemUncommon = BLACKGLASSES
 Evolutions = KROOKODILE,Level,40
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [KROOKODILE]
 Name = Krookodile
@@ -15089,6 +15520,7 @@ Pokedex = Darumaka's droppings are hot, so people used to put them in their clot
 Generation = 5
 Evolutions = DARMANITAN,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DARMANITAN]
 Name = Darmanitan
@@ -15115,6 +15547,7 @@ Category = Blazing
 Pokedex = When weakened in battle, it transforms into a stone statue. Then it sharpens its mind and fights on mentally.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [MARACTUS]
 Name = Maractus
@@ -15142,6 +15575,7 @@ Pokedex = Arid regions are their habitat. They move rhythmically, making a sound
 Generation = 5
 WildItemUncommon = MIRACLESEED
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [DWEBBLE]
 Name = Dwebble
@@ -15170,6 +15604,7 @@ Generation = 5
 WildItemUncommon = HARDSTONE
 Evolutions = CRUSTLE,Level,34
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CRUSTLE]
 Name = Crustle
@@ -15196,6 +15631,7 @@ Pokedex = It possesses legs of enormous strength, enabling it to carry heavy sla
 Generation = 5
 WildItemUncommon = HARDSTONE
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SCRAGGY]
 Name = Scraggy
@@ -15224,6 +15660,7 @@ Generation = 5
 WildItemUncommon = SHEDSHELL
 Evolutions = SCRAFTY,Level,39
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SCRAFTY]
 Name = Scrafty
@@ -15250,6 +15687,7 @@ Pokedex = It can smash concrete blocks with its kicking attacks. The one with th
 Generation = 5
 WildItemUncommon = SHEDSHELL
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SIGILYPH]
 Name = Sigilyph
@@ -15303,6 +15741,7 @@ Generation = 5
 WildItemUncommon = SPELLTAG
 Evolutions = COFAGRIGUS,Level,34,RUNERIGUS,None,
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [COFAGRIGUS]
 Name = Cofagrigus
@@ -15328,6 +15767,7 @@ Pokedex = They pretend to be elaborate coffins to teach lessons to grave robbers
 Generation = 5
 WildItemUncommon = SPELLTAG
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [TIRTOUGA]
 Name = Tirtouga
@@ -15458,6 +15898,8 @@ Generation = 5
 WildItemUncommon = SILKSCARF
 Evolutions = GARBODOR,Level,36
 RaidRanks = 1,2
+SpeciesSOS = TRUBBISH,GARBODOR
+CallRateSOS = 9
 #-------------------------------
 [GARBODOR]
 Name = Garbodor
@@ -15485,6 +15927,7 @@ Generation = 5
 WildItemCommon = SILKSCARF
 WildItemUncommon = BLACKSLUDGE
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [ZORUA]
 Name = Zorua
@@ -15511,6 +15954,7 @@ Pokedex = To protect themselves from danger, they hide their true identities by 
 Generation = 5
 Evolutions = ZOROARK,Level,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ZOROARK]
 Name = Zoroark
@@ -15535,6 +15979,7 @@ Category = Illusion Fox
 Pokedex = Each has the ability to fool a large group of people simultaneously. They protect their lair with illusory scenery.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [MINCCINO]
 Name = Minccino
@@ -15562,6 +16007,7 @@ Pokedex = These Pokémon prefer a tidy habitat. They are always sweeping and dus
 Generation = 5
 Evolutions = CINCCINO,Item,SHINYSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CINCCINO]
 Name = Cinccino
@@ -15614,6 +16060,7 @@ Pokedex = They intently observe both Trainers and Pokémon. Apparently, they are
 Generation = 5
 Evolutions = GOTHORITA,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GOTHORITA]
 Name = Gothorita
@@ -15640,6 +16087,7 @@ Pokedex = Starlight is the source of their power. At night, they mark star posit
 Generation = 5
 Evolutions = GOTHITELLE,Level,41
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GOTHITELLE]
 Name = Gothitelle
@@ -15692,6 +16140,7 @@ Pokedex = Because their bodies are enveloped in a special liquid, they can survi
 Generation = 5
 Evolutions = DUOSION,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DUOSION]
 Name = Duosion
@@ -15718,6 +16167,7 @@ Pokedex = When their brains, now divided in two, are thinking the same thoughts,
 Generation = 5
 Evolutions = REUNICLUS,Level,41
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [REUNICLUS]
 Name = Reuniclus
@@ -15770,6 +16220,7 @@ Pokedex = When attacked, it uses its feathers to splash water, escaping under co
 Generation = 5
 Evolutions = SWANNA,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SWANNA]
 Name = Swanna
@@ -15795,6 +16246,7 @@ Category = White Bird
 Pokedex = It administers sharp, powerful pecks with its bill. It whips its long neck to deliver forceful repeated strikes.
 Generation = 5
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [VANILLITE]
 Name = Vanillite
@@ -15823,6 +16275,7 @@ Generation = 5
 WildItemUncommon = NEVERMELTICE
 Evolutions = VANILLISH,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [VANILLISH]
 Name = Vanillish
@@ -15850,6 +16303,7 @@ Generation = 5
 WildItemUncommon = NEVERMELTICE
 Evolutions = VANILLUXE,Level,47
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [VANILLUXE]
 Name = Vanilluxe
@@ -15904,6 +16358,8 @@ Pokedex = The turning of the seasons changes the color and scent of this Pokémo
 Generation = 5
 Evolutions = SAWSBUCK,Level,34
 RaidRanks = 1,2
+SpeciesSOS = DEERLING,SAWSBUCK
+CallRateSOS = 9
 #-------------------------------
 [SAWSBUCK]
 Name = Sawsbuck
@@ -15930,6 +16386,8 @@ Category = Season
 Pokedex = The plants growing on its horns change according to the season. The leaders of the herd possess magnificent horns.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = DEERLING
+CallRateSOS = 15
 #-------------------------------
 [EMOLGA]
 Name = Emolga
@@ -15956,6 +16414,7 @@ Category = Sky Squirrel
 Pokedex = They live on treetops and glide using the inside of a cape-like membrane while discharging electricity.
 Generation = 5
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [KARRABLAST]
 Name = Karrablast
@@ -15983,6 +16442,8 @@ Pokedex = When they feel threatened, they spit an acidic liquid to drive attacke
 Generation = 5
 Evolutions = ESCAVALIER,TradeSpecies,SHELMET
 RaidRanks = 1,2
+SpeciesSOS = KARRABLAST,SHELMET
+CallRateSOS = 9
 #-------------------------------
 [ESCAVALIER]
 Name = Escavalier
@@ -16037,6 +16498,7 @@ WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 Evolutions = AMOONGUSS,Level,39
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [AMOONGUSS]
 Name = Amoonguss
@@ -16092,6 +16554,7 @@ Generation = 5
 Flags = HasGenderedSprites
 Evolutions = JELLICENT,Level,40
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [JELLICENT]
 Name = Jellicent
@@ -16118,6 +16581,7 @@ Pokedex = They propel themselves by expelling absorbed seawater from their bodie
 Generation = 5
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [ALOMOMOLA]
 Name = Alomomola
@@ -16144,6 +16608,7 @@ Category = Caring
 Pokedex = Floating in the open sea is how they live. When they find a wounded Pokémon, they embrace it and bring it to shore.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [JOLTIK]
 Name = Joltik
@@ -16171,6 +16636,8 @@ Pokedex = They attach themselves to large-bodied Pokémon and absorb static elec
 Generation = 5
 Evolutions = GALVANTULA,Level,36
 RaidRanks = 1,2
+SpeciesSOS = JOLTIK,GALVANTULA
+CallRateSOS = 9
 #-------------------------------
 [GALVANTULA]
 Name = Galvantula
@@ -16196,6 +16663,7 @@ Category = EleSpider
 Pokedex = They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FERROSEED]
 Name = Ferroseed
@@ -16223,6 +16691,7 @@ Generation = 5
 WildItemUncommon = STICKYBARB
 Evolutions = FERROTHORN,Level,40
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [FERROTHORN]
 Name = Ferrothorn
@@ -16249,6 +16718,7 @@ Pokedex = They attach themselves to cave ceilings, firing steel spikes at target
 Generation = 5
 WildItemUncommon = STICKYBARB
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [KLINK]
 Name = Klink
@@ -16275,6 +16745,7 @@ Pokedex = Interlocking two bodies and spinning around generates the energy they 
 Generation = 5
 Evolutions = KLANG,Level,38
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KLANG]
 Name = Klang
@@ -16301,6 +16772,7 @@ Pokedex = Spinning minigears are rotated at high speed and repeatedly fired away
 Generation = 5
 Evolutions = KLINKLANG,Level,49
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [KLINKLANG]
 Name = Klinklang
@@ -16351,6 +16823,8 @@ Pokedex = These Pokémon move in schools. They have an electricity-generating or
 Generation = 5
 Evolutions = EELEKTRIK,Level,39
 RaidRanks = 1,2
+SpeciesSOS = TYNAMO,EELEKTRIK
+CallRateSOS = 15
 #-------------------------------
 [EELEKTRIK]
 Name = Eelektrik
@@ -16376,6 +16850,7 @@ Pokedex = These Pokémon have a big appetite. When they spot their prey, they at
 Generation = 5
 Evolutions = EELEKTROSS,Item,THUNDERSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [EELEKTROSS]
 Name = Eelektross
@@ -16427,6 +16902,7 @@ Pokedex = This Pokémon had never been seen until it appeared from far in the de
 Generation = 5
 Evolutions = BEHEEYEM,Level,42
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [BEHEEYEM]
 Name = Beheeyem
@@ -16452,6 +16928,7 @@ Category = Cerebral
 Pokedex = It uses psychic power to control an opponent's brain and tamper with its memories.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 15
 #-------------------------------
 [LITWICK]
 Name = Litwick
@@ -16479,6 +16956,7 @@ Pokedex = While shining a light and pretending to be a guide, it leeches off the
 Generation = 5
 Evolutions = LAMPENT,Level,41
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LAMPENT]
 Name = Lampent
@@ -16505,6 +16983,7 @@ Pokedex = It arrives near the moment of death and steals spirit from the body.
 Generation = 5
 Evolutions = CHANDELURE,Item,DUSKSTONE
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [CHANDELURE]
 Name = Chandelure
@@ -16557,6 +17036,7 @@ Pokedex = They mark their territory by leaving gashes in trees with their tusks.
 Generation = 5
 Evolutions = FRAXURE,Level,38
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FRAXURE]
 Name = Fraxure
@@ -16583,6 +17063,7 @@ Pokedex = Their tusks can shatter rocks. Territory battles between Fraxure can b
 Generation = 5
 Evolutions = HAXORUS,Level,48
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [HAXORUS]
 Name = Haxorus
@@ -16635,6 +17116,8 @@ Pokedex = Its nose is always running. It sniffs the snot back up because the muc
 Generation = 5
 Evolutions = BEARTIC,Level,37
 RaidRanks = 1,2,3
+SpeciesSOS = CUBCHOO,BEARTIC
+CallRateSOS = 9
 #-------------------------------
 [BEARTIC]
 Name = Beartic
@@ -16660,6 +17143,7 @@ Category = Freezing
 Pokedex = It freezes its breath to create fangs and claws of ice to fight with. Cold northern areas are its habitat.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CRYOGONAL]
 Name = Cryogonal
@@ -16685,6 +17169,7 @@ Pokedex = They are born in snow clouds. They use chains made of ice crystals to 
 Generation = 5
 WildItemUncommon = NEVERMELTICE
 RaidRanks = 3,4,5
+CallRateSOS = 9
 #-------------------------------
 [SHELMET]
 Name = Shelmet
@@ -16712,6 +17197,8 @@ Pokedex = It evolves when bathed in an electric-like energy along with Karrablas
 Generation = 5
 Evolutions = ACCELGOR,TradeSpecies,KARRABLAST
 RaidRanks = 1,2
+SpeciesSOS = SHELMET,KARRABLAST
+CallRateSOS = 9
 #-------------------------------
 [ACCELGOR]
 Name = Accelgor
@@ -16764,6 +17251,7 @@ Pokedex = It conceals itself in the mud of the seashore. Then it waits. When pre
 Generation = 5
 WildItemUncommon = SOFTSAND
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [MIENFOO]
 Name = Mienfoo
@@ -16791,6 +17279,7 @@ Pokedex = They have mastered elegant combos. As they concentrate, their battle m
 Generation = 5
 Evolutions = MIENSHAO,Level,50
 RaidRanks = 1,2,3
+CallRateSOS = 6
 #-------------------------------
 [MIENSHAO]
 Name = Mienshao
@@ -16816,6 +17305,7 @@ Category = Martial Arts
 Pokedex = They use the long fur on their arms as a whip to strike their opponents.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [DRUDDIGON]
 Name = Druddigon
@@ -16843,6 +17333,7 @@ Pokedex = It races through narrow caves, using its sharp claws to catch prey. Th
 Generation = 5
 WildItemUncommon = DRAGONFANG
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [GOLETT]
 Name = Golett
@@ -16870,6 +17361,7 @@ Generation = 5
 WildItemUncommon = LIGHTCLAY
 Evolutions = GOLURK,Level,43
 RaidRanks = 1,2,3
+CallRateSOS = 15
 #-------------------------------
 [GOLURK]
 Name = Golurk
@@ -16896,6 +17388,7 @@ Pokedex = It is said that Golurk were ordered to protect people and Pokémon by 
 Generation = 5
 WildItemUncommon = LIGHTCLAY
 RaidRanks = 3,4,5
+CallRateSOS = 15
 #-------------------------------
 [PAWNIARD]
 Name = Pawniard
@@ -16923,6 +17416,8 @@ Pokedex = They fight at Bisharp's command. They cling to their prey and inflict 
 Generation = 5
 Evolutions = BISHARP,Level,52
 RaidRanks = 1,2,3
+SpeciesSOS = PAWNIARD,TINKATUFF
+CallRateSOS = 9
 #-------------------------------
 [BISHARP]
 Name = Bisharp
@@ -16948,6 +17443,8 @@ Category = Sword Blade
 Pokedex = Bisharp pursues prey in the company of a large group of Pawniard. Then Bisharp finishes off the prey.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = PAWNIARD,TINKATUFF
+CallRateSOS = 15
 #-------------------------------
 [BOUFFALANT]
 Name = Bouffalant
@@ -16974,6 +17471,7 @@ Category = Bash Buffalo
 Pokedex = They charge wildly and headbutt everything. They headbutts have enough destructive force to derail a train.
 Generation = 5
 RaidRanks = 4,5
+CallRateSOS = 9
 #-------------------------------
 [RUFFLET]
 Name = Rufflet
@@ -17000,6 +17498,7 @@ Pokedex = They will challenge anything, even strong opponents, without fear. The
 Generation = 5
 Evolutions = BRAVIARY,Level,54
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [BRAVIARY]
 Name = Braviary
@@ -17025,6 +17524,7 @@ Category = Valiant
 Pokedex = The more scars they have, the more respect these brave soldiers of the sky get from their peers.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [VULLABY]
 Name = Vullaby
@@ -17052,6 +17552,7 @@ Pokedex = They tend to guard their posteriors with suitable bones they have foun
 Generation = 5
 Evolutions = MANDIBUZZ,Level,54
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [MANDIBUZZ]
 Name = Mandibuzz
@@ -17077,6 +17578,7 @@ Category = Bone Vulture
 Pokedex = Watching from the sky, they swoop to strike weakened Pokémon on the ground. They decorate themselves with bones.
 Generation = 5
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [HEATMOR]
 Name = Heatmor
@@ -17103,6 +17605,7 @@ Category = Anteater
 Pokedex = Using their very hot, flame-covered tongues, they burn through Durant's steel bodies and consume their insides.
 Generation = 5
 RaidRanks = 3,4
+RivalSpecies = DURANT
 #-------------------------------
 [DURANT]
 Name = Durant
@@ -17129,6 +17632,8 @@ Category = Iron Ant
 Pokedex = Durant dig nests in mountains. They build their complicated, interconnected tunnels in mazes.
 Generation = 5
 RaidRanks = 3,4
+SpeciesSOS = DURANT,HEATMOR
+CallRateSOS = 9
 #-------------------------------
 [DEINO]
 Name = Deino
@@ -17155,6 +17660,7 @@ Pokedex = They cannot see, so they tackle and bite to learn about their surround
 Generation = 5
 Evolutions = ZWEILOUS,Level,50
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ZWEILOUS]
 Name = Zweilous
@@ -17180,6 +17686,7 @@ Pokedex = Since their two heads do not get along and compete with each other for
 Generation = 5
 Evolutions = HYDREIGON,Level,64
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [HYDREIGON]
 Name = Hydreigon
@@ -17231,6 +17738,8 @@ Pokedex = The base of volcanoes is where they make their homes. They shoot fire 
 Generation = 5
 Evolutions = VOLCARONA,Level,59
 RaidRanks = 2,3
+SpeciesSOS = LARVESTA,VOLCARONA
+CallRateSOS = 3
 #-------------------------------
 [VOLCARONA]
 Name = Volcarona
@@ -17832,6 +18341,7 @@ Pokedex = It has ears like shovels. Digging holes strengthens its ears so much t
 Generation = 6
 Evolutions = DIGGERSBY,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DIGGERSBY]
 Name = Diggersby
@@ -17857,6 +18367,7 @@ Category = Digging
 Pokedex = As powerful as an excavator, its ears can reduce dense bedrock to rubble. When it's finished digging, it lounges lazily.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FLETCHLING]
 Name = Fletchling
@@ -17884,6 +18395,8 @@ Pokedex = These friendly Pokémon send signals to one another with beautiful chi
 Generation = 6
 Evolutions = FLETCHINDER,Level,17
 RaidRanks = 1,2
+SpeciesSOS = FLETCHLING,FLETCHINDER
+CallRateSOS = 9
 #-------------------------------
 [FLETCHINDER]
 Name = Fletchinder
@@ -17910,6 +18423,7 @@ Pokedex = From its beak, it expels embers that set the tall grass on fire. Then 
 Generation = 6
 Evolutions = TALONFLAME,Level,35
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [TALONFLAME]
 Name = Talonflame
@@ -17962,6 +18476,7 @@ Pokedex = When under attack from bird Pokémon, it spews a poisonous black powde
 Generation = 6
 Evolutions = SPEWPA,Level,9
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [SPEWPA]
 Name = Spewpa
@@ -17988,6 +18503,8 @@ Pokedex = It lives hidden within thicket shadows. When predators attack, it quic
 Generation = 6
 Evolutions = VIVILLON,Level,12
 RaidRanks = 1,2
+SpeciesSOS = SCATTERBUG,VIVILLON
+CallRateSOS = 15
 #-------------------------------
 [VIVILLON]
 Name = Vivillon
@@ -18041,6 +18558,7 @@ Pokedex = They set off on their own from their pride and live by themselves to b
 Generation = 6
 Evolutions = PYROAR,Level,35
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [PYROAR]
 Name = Pyroar
@@ -18067,6 +18585,7 @@ Pokedex = With fiery breath of more than 6,000 degrees Celsius, they viciously t
 Generation = 6
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FLABEBE]
 Name = Flabébé
@@ -18096,6 +18615,7 @@ Generation = 6
 Flags = InheritFormFromMother
 Evolutions = FLOETTE,Level,19
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [FLOETTE]
 Name = Floette
@@ -18124,6 +18644,7 @@ Generation = 6
 Flags = InheritFormFromMother
 Evolutions = FLORGES,Item,SHINYSTONE
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [FLORGES]
 Name = Florges
@@ -18178,6 +18699,7 @@ Pokedex = If it has sunshine and water, it doesn't need to eat, because it can g
 Generation = 6
 Evolutions = GOGOAT,Level,32
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [GOGOAT]
 Name = Gogoat
@@ -18203,6 +18725,7 @@ Category = Mount
 Pokedex = It can tell how its trainer is feeling by subtle shifts in the grip on its horns. This empathetic sense lets them run as if one being.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [PANCHAM]
 Name = Pancham
@@ -18231,6 +18754,8 @@ Generation = 6
 WildItemUncommon = MENTALHERB
 Evolutions = PANGORO,LevelDarkInParty,32
 RaidRanks = 1,2
+SpeciesSOS = PANCHAM,PANGORO
+CallRateSOS = 9
 #-------------------------------
 [PANGORO]
 Name = Pangoro
@@ -18283,6 +18808,7 @@ Category = Poodle
 Pokedex = Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [ESPURR]
 Name = Espurr
@@ -18310,6 +18836,7 @@ Pokedex = The organ that emits its intense psychic power is sheltered by its ear
 Generation = 6
 Evolutions = MEOWSTIC,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MEOWSTIC]
 Name = Meowstic
@@ -18336,6 +18863,7 @@ Category = Constraint
 Pokedex = Revealing the eyelike patterns on the insides of its ears will unleash its psychic powers. It normally keeps the patterns hidden, however.
 Generation = 6
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [HONEDGE]
 Name = Honedge
@@ -18362,6 +18890,7 @@ Pokedex = Apparently this Pokémon is born when a departed spirit inhabits a swo
 Generation = 6
 Evolutions = DOUBLADE,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DOUBLADE]
 Name = Doublade
@@ -18439,6 +18968,7 @@ Pokedex = It emits a scent that enraptures those who smell it. This fragrance ch
 Generation = 6
 Evolutions = AROMATISSE,TradeItem,SACHET
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [AROMATISSE]
 Name = Aromatisse
@@ -18491,6 +19021,7 @@ Pokedex = To entangle its opponents in battle, it extrudes white threads as swee
 Generation = 6
 Evolutions = SLURPUFF,TradeItem,WHIPPEDDREAM
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SLURPUFF]
 Name = Slurpuff
@@ -18543,6 +19074,7 @@ Pokedex = It flashes the light-emitting spots on its body, which drains its oppo
 Generation = 6
 Evolutions = MALAMAR,Level,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MALAMAR]
 Name = Malamar
@@ -18568,6 +19100,7 @@ Category = Overturning
 Pokedex = It lures prey close with hypnotic motions, then wraps its tentacles around it before finishing it off with digestive fluids.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [BINACLE]
 Name = Binacle
@@ -18595,6 +19128,7 @@ Pokedex = They stretch and then contract, yanking their rocks along with them in
 Generation = 6
 Evolutions = BARBARACLE,Level,39
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BARBARACLE]
 Name = Barbaracle
@@ -18620,6 +19154,7 @@ Category = Collective
 Pokedex = Barbaracle's legs and hands have minds of their own, and they will move independently. But they usually follow the head's orders.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SKRELP]
 Name = Skrelp
@@ -18647,6 +19182,7 @@ Pokedex = Camouflaged as rotten kelp, they spray liquid poison on prey that appr
 Generation = 6
 Evolutions = DRAGALGE,Level,48
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DRAGALGE]
 Name = Dragalge
@@ -18672,6 +19208,7 @@ Category = Mock Kelp
 Pokedex = Their poison is strong enough to eat through the hull of a tanker, and they spit it indiscriminately at anything that enters their territory.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CLAUNCHER]
 Name = Clauncher
@@ -18698,6 +19235,7 @@ Pokedex = Through controlled expulsions of internal gas, it can expel water like
 Generation = 6
 Evolutions = CLAWITZER,Level,37
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CLAWITZER]
 Name = Clawitzer
@@ -18722,6 +19260,7 @@ Category = Howitzer
 Pokedex = By expelling water from the nozzle in the back of its claw, it can move at a speed of 60 knots.
 Generation = 6
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [HELIOPTILE]
 Name = Helioptile
@@ -18749,6 +19288,7 @@ Pokedex = They make their home in deserts. They can generate their energy from b
 Generation = 6
 Evolutions = HELIOLISK,Item,SUNSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HELIOLISK]
 Name = Heliolisk
@@ -18774,6 +19314,7 @@ Category = Generator
 Pokedex = They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper.
 Generation = 6
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [TYRUNT]
 Name = Tyrunt
@@ -18930,6 +19471,7 @@ Pokedex = With its wings, it controls its position in the air. It likes to attac
 Generation = 6
 WildItemUncommon = KINGSROCK
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [DEDENNE]
 Name = Dedenne
@@ -18956,6 +19498,8 @@ Category = Antenna
 Pokedex = Its whiskers serve as antennas. By sending and receiving electrical waves, it can communicate with others over vast distances.
 Generation = 6
 RaidRanks = 2,3,4
+SpeciesSOS = DEDENNE,TOGEDEMARU
+CallRateSOS = 9
 #-------------------------------
 [CARBINK]
 Name = Carbink
@@ -18981,6 +19525,8 @@ Category = Jewel
 Pokedex = Born from the high temperatures and pressures deep underground, it defends itself by firing beams from the jewel part of its body.
 Generation = 6
 RaidRanks = 3,4
+SpeciesSOS = CARBINK,SABLEYE
+CallRateSOS = 9
 #-------------------------------
 [GOOMY]
 Name = Goomy
@@ -19009,6 +19555,7 @@ Generation = 6
 WildItemUncommon = SHEDSHELL
 Evolutions = SLIGGOO,Level,40
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SLIGGOO]
 Name = Sliggoo
@@ -19036,6 +19583,7 @@ Generation = 6
 WildItemUncommon = SHEDSHELL
 Evolutions = GOODRA,LevelRain,50
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GOODRA]
 Name = Goodra
@@ -19087,6 +19635,7 @@ Category = Key Ring
 Pokedex = It never lets go of a key that it likes, so people give it the keys to vaults and safes as a way to prevent crime.
 Generation = 6
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [PHANTUMP]
 Name = Phantump
@@ -19114,6 +19663,7 @@ Pokedex = These Pokémon are stumps possessed by the spirits of children who die
 Generation = 6
 Evolutions = TREVENANT,Trade,
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [TREVENANT]
 Name = Trevenant
@@ -19167,6 +19717,7 @@ Generation = 6
 Flags = InheritFormFromMother
 Evolutions = GOURGEIST,Trade,
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GOURGEIST]
 Name = Gourgeist
@@ -19220,6 +19771,7 @@ Pokedex = It blocks opponents' attacks with the ice that shields its body. It us
 Generation = 6
 Evolutions = AVALUGG,Level,37
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [AVALUGG]
 Name = Avalugg
@@ -19245,6 +19797,7 @@ Category = Iceberg
 Pokedex = Its ice-covered body is as hard as steel. Its cumbersome frame crushes anything that stands in its way.
 Generation = 6
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [NOIBAT]
 Name = Noibat
@@ -19272,6 +19825,7 @@ Pokedex = Even a robust wrestler will become dizzy and unable to stand when expo
 Generation = 6
 Evolutions = NOIVERN,Level,48
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [NOIVERN]
 Name = Noivern
@@ -19297,6 +19851,7 @@ Category = Sound Wave
 Pokedex = They fly around on moonless nights and attack careless prey. Nothing can beat them in a battle in the dark.
 Generation = 6
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [XERNEAS]
 Name = Xerneas
@@ -19712,6 +20267,7 @@ Generation = 7
 WildItemUncommon = ORANBERRY
 Evolutions = TRUMBEAK,Level,14
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [TRUMBEAK]
 Name = Trumbeak
@@ -19739,6 +20295,7 @@ Generation = 7
 WildItemUncommon = SITRUSBERRY
 Evolutions = TOUCANNON,Level,28
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [TOUCANNON]
 Name = Toucannon
@@ -19793,6 +20350,7 @@ Generation = 7
 WildItemUncommon = PECHABERRY
 Evolutions = GUMSHOOS,LevelDay,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GUMSHOOS]
 Name = Gumshoos
@@ -19819,6 +20377,7 @@ Pokedex = When it finds a trace of its prey, it patiently stakes out the locatio
 Generation = 7
 WildItemUncommon = PECHABERRY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GRUBBIN]
 Name = Grubbin
@@ -19845,6 +20404,7 @@ Pokedex = It spits a sticky thread to stop opponents in their tracks, and then i
 Generation = 7
 Evolutions = CHARJABUG,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CHARJABUG]
 Name = Charjabug
@@ -19871,6 +20431,8 @@ Generation = 7
 WildItemUncommon = CELLBATTERY
 Evolutions = VIKAVOLT,Item,THUNDERSTONE,VIKAVOLT,LocationFlag,Magnetic
 RaidRanks = 2,3
+SpeciesSOS = GRUBBIN,CHARJABUG
+CallRateSOS = 15
 #-------------------------------
 [VIKAVOLT]
 Name = Vikavolt
@@ -19923,6 +20485,7 @@ Generation = 7
 WildItemUncommon = ASPEARBERRY
 Evolutions = CRABOMINABLE,LocationFlag,IceRock
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [CRABOMINABLE]
 Name = Crabominable
@@ -19977,6 +20540,7 @@ Generation = 7
 Flags = InheritFormFromMother
 WildItemUncommon = HONEY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CUTIEFLY]
 Name = Cutiefly
@@ -20005,6 +20569,7 @@ Generation = 7
 WildItemUncommon = HONEY
 Evolutions = RIBOMBEE,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [RIBOMBEE]
 Name = Ribombee
@@ -20031,6 +20596,7 @@ Pokedex = Rain makes pollen damp, so Ribombee hates rain. When it sees ominous c
 Generation = 7
 WildItemUncommon = HONEY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ROCKRUFF]
 Name = Rockruff
@@ -20058,6 +20624,7 @@ Pokedex = This Pokémon has lived with people since times long ago. It can sense
 Generation = 7
 Evolutions = LYCANROC,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [LYCANROC]
 Name = Lycanroc
@@ -20084,6 +20651,7 @@ Category = Wolf
 Pokedex = Its quick movements confuse its enemies. Well equipped with claws and fangs, it also uses the sharp rocks in its mane as weapons.
 Generation = 7
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [WISHIWASHI]
 Name = Wishiwashi
@@ -20110,6 +20678,7 @@ Category = Small Fry
 Pokedex = It's awfully weak and notably tasty, so everyone is always out to get it. As it happens, anyone trying to bully it receives a painful lesson.
 Generation = 7
 RaidRanks = 1
+CallRateSOS = 9
 #-------------------------------
 [MAREANIE]
 Name = Mareanie
@@ -20138,6 +20707,7 @@ Generation = 7
 WildItemUncommon = POISONBARB
 Evolutions = TOXAPEX,Level,38
 RaidRanks = 1,2,3
+RivalSpecies = CORSOLA
 #-------------------------------
 [TOXAPEX]
 Name = Toxapex
@@ -20164,6 +20734,7 @@ Pokedex = Those attacked by Toxapex's poison will suffer intense pain for three 
 Generation = 7
 WildItemUncommon = POISONBARB
 RaidRanks = 3,4,5
+RivalSpecies = CORSOLA
 #-------------------------------
 [MUDBRAY]
 Name = Mudbray
@@ -20192,6 +20763,7 @@ Generation = 7
 WildItemUncommon = LIGHTCLAY
 Evolutions = MUDSDALE,Level,30
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [MUDSDALE]
 Name = Mudsdale
@@ -20218,6 +20790,7 @@ Pokedex = It remains calm and unmoving no matter the situation. It mixes dirt wi
 Generation = 7
 WildItemUncommon = LIGHTCLAY
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [DEWPIDER]
 Name = Dewpider
@@ -20246,6 +20819,7 @@ Generation = 7
 WildItemUncommon = MYSTICWATER
 Evolutions = ARAQUANID,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ARAQUANID]
 Name = Araquanid
@@ -20272,6 +20846,7 @@ Pokedex = It delivers headbutts with the water bubble on its head. Small Pokémo
 Generation = 7
 WildItemUncommon = MYSTICWATER
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FOMANTIS]
 Name = Fomantis
@@ -20300,6 +20875,8 @@ Generation = 7
 WildItemUncommon = MIRACLESEED
 Evolutions = LURANTIS,LevelDay,34
 RaidRanks = 1,2
+SpeciesSOS = FOMANTIS,CUTIEFLY
+CallRateSOS = 9
 #-------------------------------
 [LURANTIS]
 Name = Lurantis
@@ -20326,6 +20903,7 @@ Pokedex = It requires a lot of effort to maintain Lurantis's vivid coloring, but
 Generation = 7
 WildItemUncommon = MIRACLESEED
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [MORELULL]
 Name = Morelull
@@ -20355,6 +20933,7 @@ WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 Evolutions = SHIINOTIC,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SHIINOTIC]
 Name = Shiinotic
@@ -20382,6 +20961,7 @@ Generation = 7
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SALANDIT]
 Name = Salandit
@@ -20410,6 +20990,7 @@ Generation = 7
 WildItemUncommon = SMOKEBALL
 Evolutions = SALAZZLE,LevelFemale,33
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SALAZZLE]
 Name = Salazzle
@@ -20436,6 +21017,8 @@ Pokedex = Filled with pheromones, its poisonous gas can be diluted to use in the
 Generation = 7
 WildItemUncommon = SMOKEBALL
 RaidRanks = 3,4
+SpeciesSOS = SALANDIT
+CallRateSOS = 15
 #-------------------------------
 [STUFFUL]
 Name = Stufful
@@ -20463,6 +21046,7 @@ Pokedex = Despite its adorable appearance, when it gets angry and flails about, 
 Generation = 7
 Evolutions = BEWEAR,Level,27
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [BEWEAR]
 Name = Bewear
@@ -20488,6 +21072,7 @@ Category = Strong Arm
 Pokedex = It waves its hands wildly in intimidation and warning. Life is over for anyone who doesn't run away as fast as possible.
 Generation = 7
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [BOUNSWEET]
 Name = Bounsweet
@@ -20516,6 +21101,7 @@ Generation = 7
 WildItemUncommon = GRASSYSEED
 Evolutions = STEENEE,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [STEENEE]
 Name = Steenee
@@ -20543,6 +21129,7 @@ Generation = 7
 WildItemUncommon = GRASSYSEED
 Evolutions = TSAREENA,HasMove,STOMP
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [TSAREENA]
 Name = Tsareena
@@ -20596,6 +21183,7 @@ Pokedex = Baths prepared with the flowers from its vine have a relaxing effect, 
 Generation = 7
 WildItemUncommon = MISTYSEED
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [ORANGURU]
 Name = Oranguru
@@ -20622,6 +21210,7 @@ Category = Sage
 Pokedex = It normally spends its time meditating in the treetops. It throws Poké Balls and gives other Pokémon orders as it pleases.
 Generation = 7
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [PASSIMIAN]
 Name = Passimian
@@ -20648,6 +21237,8 @@ Category = Teamwork
 Pokedex = Berries are its weapons as well as the staple of its diet. The one that can throw a berry the farthest is the boss of the troop.
 Generation = 7
 RaidRanks = 3,4,5
+SpeciesSOS = ORANGURU
+CallRateSOS = 6
 #-------------------------------
 [WIMPOD]
 Name = Wimpod
@@ -20726,6 +21317,7 @@ Generation = 7
 WildItemUncommon = SPELLTAG
 Evolutions = PALOSSAND,Level,42
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [PALOSSAND]
 Name = Palossand
@@ -20752,6 +21344,7 @@ Pokedex = Buried beneath the castle are masses of dried-up bones from those whos
 Generation = 7
 WildItemUncommon = SPELLTAG
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [PYUKUMUKU]
 Name = Pyukumuku
@@ -20778,6 +21371,8 @@ Category = Sea Cucumber
 Pokedex = It lives in shallow seas, such as areas near a beach. It can eject its internal organs, which it uses to engulf its prey or battle enemies.
 Generation = 7
 RaidRanks = 3,4
+SpeciesSOS = PYUKUMUKU,WINGULL
+CallRateSOS = 6
 #-------------------------------
 [TYPENULL]
 Name = Type: Null
@@ -20905,6 +21500,7 @@ Pokedex = It lives in volcanoes and eats sulfur and other minerals. Materials fr
 Generation = 7
 WildItemUncommon = CHARCOAL
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [TOGEDEMARU]
 Name = Togedemaru
@@ -20932,6 +21528,8 @@ Pokedex = The long hairs on its back act as lightning rods. The bolts of lightni
 Generation = 7
 WildItemUncommon = ELECTRICSEED
 RaidRanks = 3,4
+SpeciesSOS = TOGEDEMARU,DEDENNE
+CallRateSOS = 9
 #-------------------------------
 [MIMIKYU]
 Name = Mimikyu
@@ -20959,6 +21557,7 @@ Pokedex = A lonely Pokémon, it conceals its terrifying appearance beneath an ol
 Generation = 7
 WildItemUncommon = CHESTOBERRY
 RaidRanks = 4,5
+CallRateSOS = 9
 #-------------------------------
 [BRUXISH]
 Name = Bruxish
@@ -20986,6 +21585,7 @@ Pokedex = When it unleashes its psychic power from the protuberance on its head,
 Generation = 7
 WildItemUncommon = RAZORFANG
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DRAMPA]
 Name = Drampa
@@ -21013,6 +21613,7 @@ Pokedex = This Pokémon is friendly to people and loves children most of all. It
 Generation = 7
 WildItemUncommon = PERSIMBERRY
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [DHELMISE]
 Name = Dhelmise
@@ -21037,6 +21638,7 @@ Category = Sea Creeper
 Pokedex = The soul of seaweed adrift in the waves became reborn as this Pokémon. It maintains itself with new infusions of seabed detritus and seaweed.
 Generation = 7
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [JANGMOO]
 Name = Jangmo-o
@@ -21065,6 +21667,8 @@ Generation = 7
 WildItemUncommon = RAZORCLAW
 Evolutions = HAKAMOO,Level,35
 RaidRanks = 1,2
+SpeciesSOS = HAKAMOO,KOMMOO
+CallRateSOS = 9
 #-------------------------------
 [HAKAMOO]
 Name = Hakamo-o
@@ -21092,6 +21696,7 @@ Generation = 7
 WildItemUncommon = RAZORCLAW
 Evolutions = KOMMOO,Level,45
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [KOMMOO]
 Name = Kommo-o
@@ -22008,6 +22613,7 @@ Generation = 8
 WildItemUncommon = ORANBERRY
 Evolutions = GREEDENT,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GREEDENT]
 Name = Greedent
@@ -22034,6 +22640,7 @@ Pokedex = It stashes berries in its tail - so many berries that they fall out co
 Generation = 8
 WildItemUncommon = SITRUSBERRY
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ROOKIDEE]
 Name = Rookidee
@@ -22061,6 +22668,7 @@ Pokedex = Jumping nimbly about, this small-bodied Pokémon takes advantage of ev
 Generation = 8
 Evolutions = CORVISQUIRE,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CORVISQUIRE]
 Name = Corvisquire
@@ -22087,6 +22695,7 @@ Pokedex = Smart enough to use tools in battle, these Pokémon have been seen pic
 Generation = 8
 Evolutions = CORVIKNIGHT,Level,38
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [CORVIKNIGHT]
 Name = Corviknight
@@ -22138,6 +22747,7 @@ Pokedex = Often found in gardens, this Pokémon has hairs on its body that it us
 Generation = 8
 Evolutions = DOTTLER,Level,10
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DOTTLER]
 Name = Dottler
@@ -22165,6 +22775,7 @@ Generation = 8
 WildItemUncommon = PSYCHICSEED
 Evolutions = ORBEETLE,Level,30
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [ORBEETLE]
 Name = Orbeetle
@@ -22218,6 +22829,7 @@ Pokedex = Aided by the soft pads on its feet, it silently raids the food stores 
 Generation = 8
 Evolutions = THIEVUL,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [THIEVUL]
 Name = Thievul
@@ -22243,6 +22855,7 @@ Category = Fox
 Pokedex = It secretly marks potential targets with a scent. By following the scent, it stalks its targets and steals from them when they least expect it.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [GOSSIFLEUR]
 Name = Gossifleur
@@ -22270,6 +22883,7 @@ Pokedex = It anchors itself in the ground with its single leg, then basks in the
 Generation = 8
 Evolutions = ELDEGOSS,Level,20
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ELDEGOSS]
 Name = Eldegoss
@@ -22295,6 +22909,7 @@ Category = Cotton Bloom
 Pokedex = The seeds attached to its cotton fluff are full of nutrients. It spreads them on the wind so that plants and other Pokémon can benefit from them.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [WOOLOO]
 Name = Wooloo
@@ -22322,6 +22937,7 @@ Pokedex = Its curly fleece is such an effective cushion that this Pokémon could
 Generation = 8
 Evolutions = DUBWOOL,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DUBWOOL]
 Name = Dubwool
@@ -22347,6 +22963,7 @@ Category = Sheep
 Pokedex = Its majestic horns are meant only to impress the opposite gender. They never see use in battle.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [CHEWTLE]
 Name = Chewtle
@@ -22374,6 +22991,7 @@ Pokedex = It starts off battles by attacking with its rock-hard horn, but as soo
 Generation = 8
 Evolutions = DREDNAW,Level,22
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DREDNAW]
 Name = Drednaw
@@ -22399,6 +23017,7 @@ Category = Bite
 Pokedex = With jaws that can shear through steel rods, this highly aggressive Pokémon chomps down on its unfortunate prey.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [YAMPER]
 Name = Yamper
@@ -22426,6 +23045,7 @@ Pokedex = This gluttonous Pokémon only assists people with their work because i
 Generation = 8
 Evolutions = BOLTUND,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BOLTUND]
 Name = Boltund
@@ -22451,6 +23071,7 @@ Category = Dog
 Pokedex = This Pokémon generates electricity and channels it into its legs to keep them going strong. Boltund can run nonstop for three full days.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [ROLYCOLY]
 Name = Rolycoly
@@ -22478,6 +23099,7 @@ Pokedex = Most of its body has the same composition as coal. Fittingly, this Pok
 Generation = 8
 Evolutions = CARKOL,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CARKOL]
 Name = Carkol
@@ -22504,6 +23126,7 @@ Pokedex = By rapidly rolling its legs, it can travel at over 18 mph. The tempera
 Generation = 8
 Evolutions = COALOSSAL,Level,34
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [COALOSSAL]
 Name = Coalossal
@@ -22556,6 +23179,7 @@ Pokedex = It spends its entire life inside an apple. It hides from its natural e
 Generation = 8
 Evolutions = FLAPPLE,Item,TARTAPPLE,APPLETUN,Item,SWEETAPPLE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [FLAPPLE]
 Name = Flapple
@@ -22633,6 +23257,7 @@ Pokedex = It spews sand from its nostrils. While the enemy is blinded, it burrow
 Generation = 8
 Evolutions = SANDACONDA,Level,36
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [SANDACONDA]
 Name = Sandaconda
@@ -22658,6 +23283,7 @@ Category = Sand Snake
 Pokedex = Its unique style of coiling allows it to blast sand out of its sand sac more efficiently.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CRAMORANT]
 Name = Cramorant
@@ -22683,6 +23309,7 @@ Category = Gulp
 Pokedex = It's so strong that it can knock out some opponents in a single hit, but it also may forget what it's battling midfight.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [ARROKUDA]
 Name = Arrokuda
@@ -22710,6 +23337,8 @@ Pokedex = If it sees any movement around it, this Pokémon charges for it straig
 Generation = 8
 Evolutions = BARRASKEWDA,Level,26
 RaidRanks = 1,2
+SpeciesSOS = ARROKUDA,CRAMORANT
+CallRateSOS = 9
 #-------------------------------
 [BARRASKEWDA]
 Name = Barraskewda
@@ -22735,6 +23364,7 @@ Category = Skewer
 Pokedex = This Pokémon has a jaw that's as sharp as a spear and as strong as steel. Apparently Barraskewda's flesh is surprisingly tasty, too.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [TOXEL]
 Name = Toxel
@@ -22762,6 +23392,8 @@ Pokedex = It manipulates the chemical makeup of its poison to produce electricit
 Generation = 8
 Evolutions = TOXTRICITY,Level,30
 RaidRanks = 1,2
+SpeciesSOS = TOXEL,TOXTRICITY,HAPPINY
+CallRateSOS = 9
 #-------------------------------
 [TOXTRICITY]
 Name = Toxtricity
@@ -22788,6 +23420,7 @@ Category = Punk
 Pokedex = When this Pokémon sounds as if it's strumming a guitar, it's actually clawing at the protrusions on its chest to generate electricity.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SIZZLIPEDE]
 Name = Sizzlipede
@@ -22815,6 +23448,7 @@ Pokedex = It stores flammable gas in its body and uses it to generate heat. The 
 Generation = 8
 Evolutions = CENTISKORCH,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [CENTISKORCH]
 Name = Centiskorch
@@ -22840,6 +23474,7 @@ Category = Radiator
 Pokedex = While its burning body is already dangerous on its own, this excessively hostile Pokémon also has large and very sharp fangs.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CLOBBOPUS]
 Name = Clobbopus
@@ -22867,6 +23502,7 @@ Pokedex = It's very curious, but its means of investigating things is to try to 
 Generation = 8
 Evolutions = GRAPPLOCT,HasMove,TAUNT
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GRAPPLOCT]
 Name = Grapploct
@@ -22892,6 +23528,7 @@ Category = Jujitsu
 Pokedex = A body made up of nothing but muscle makes the grappling moves this Pokémon performs with its tentacles tremendously powerful.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [SINISTEA]
 Name = Sinistea
@@ -22919,6 +23556,7 @@ Pokedex = The teacup in which this Pokémon makes its home is a famous piece of 
 Generation = 8
 Evolutions = POLTEAGEIST,Item,CRACKEDPOT
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [POLTEAGEIST]
 Name = Polteageist
@@ -22945,6 +23583,7 @@ Category = Black Tea
 Pokedex = This species lives in antique teapots. Most pots are forgeries, but on rare occasions, an authentic work is found.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [HATENNA]
 Name = Hatenna
@@ -22972,6 +23611,7 @@ Pokedex = Via the protrusion on its head, it senses other creatures' emotions. I
 Generation = 8
 Evolutions = HATTREM,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HATTREM]
 Name = Hattrem
@@ -22998,6 +23638,7 @@ Pokedex = Using the braids on its head, it pummels foes to get them to quiet dow
 Generation = 8
 Evolutions = HATTERENE,Level,42
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [HATTERENE]
 Name = Hatterene
@@ -23049,6 +23690,7 @@ Pokedex = Through its nose, it sucks in the emanations produced by people and Po
 Generation = 8
 Evolutions = MORGREM,Level,32
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MORGREM]
 Name = Morgrem
@@ -23075,6 +23717,7 @@ Pokedex = With sly cunning, it tries to lure people into the woods. Some believe
 Generation = 8
 Evolutions = GRIMMSNARL,Level,42
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GRIMMSNARL]
 Name = Grimmsnarl
@@ -23154,6 +23797,7 @@ Pokedex = What appears to be an iron helmet is actually hardened hair. This Pok�
 Generation = 8
 Flags = DefaultForm_2,InheritFormWithEverStone
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [CURSOLA]
 Name = Cursola
@@ -23181,6 +23825,7 @@ Pokedex = Its shell is overflowing with its heightened otherworldly energy. The 
 Generation = 8
 Flags = DefaultForm_1,InheritFormWithEverStone
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [SIRFETCHD]
 Name = Sirfetch'd
@@ -23209,6 +23854,7 @@ Generation = 8
 Flags = DefaultForm_1,InheritFormWithEverStone
 WildItemUncommon = LEEK
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [MRRIME]
 Name = Mr. Rime
@@ -23262,6 +23908,7 @@ Pokedex = A powerful curse was woven into an ancient painting. After absorbing t
 Generation = 8
 Flags = DefaultForm_1,InheritFormWithEverStone
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [MILCERY]
 Name = Milcery
@@ -23289,6 +23936,7 @@ Pokedex = This Pokémon was born from sweet-smelling particles in the air. Its b
 Generation = 8
 Evolutions = ALCREMIE,HoldItem,STRAWBERRYSWEET,ALCREMIE,HoldItem,BERRYSWEET,ALCREMIE,HoldItem,LOVESWEET,ALCREMIE,HoldItem,STARSWEET,ALCREMIE,HoldItem,CLOVERSWEET,ALCREMIE,HoldItem,FLOWERSWEET,ALCREMIE,HoldItem,RIBBONSWEET
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ALCREMIE]
 Name = Alcremie
@@ -23341,6 +23989,7 @@ Category = Formation
 Pokedex = The six of them work together as one Pokémon. Teamwork is also their battle strategy, and they constantly change their formation as they fight.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [PINCURCHIN]
 Name = Pincurchin
@@ -23367,6 +24016,7 @@ Category = Sea Urchin
 Pokedex = It stores electricity in each spine. Even if one gets broken off, it still continues to emit electricity for at least three hours.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [SNOM]
 Name = Snom
@@ -23395,6 +24045,7 @@ Generation = 8
 WildItemUncommon = SNOWBALL
 Evolutions = FROSMOTH,HappinessNight,
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [FROSMOTH]
 Name = Frosmoth
@@ -23420,6 +24071,7 @@ Category = Frost Moth
 Pokedex = It shows no mercy to any who desecrate fields and mountains. It will fly around on its icy wings, causing a blizzard to chase offenders away.
 Generation = 8
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [STONJOURNER]
 Name = Stonjourner
@@ -23445,6 +24097,7 @@ Category = Big Rock
 Pokedex = Once a year, on a specific date and at a specific time, they gather out of nowhere and form up in a circle.
 Generation = 8
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [EISCUE]
 Name = Eiscue
@@ -23471,6 +24124,7 @@ Category = Penguin
 Pokedex = It drifted in on the flow of ocean waters from a frigid place. It keeps its head iced constantly to make sure it stays nice and cold.
 Generation = 8
 RaidRanks = 4,5
+CallRateSOS = 9
 #-------------------------------
 [INDEEDEE]
 Name = Indeedee
@@ -23499,6 +24153,7 @@ Pokedex = It uses the horns on its head to sense the emotions of others. Males w
 Generation = 8
 Flags = HasGenderedSprites
 RaidRanks = 4,5
+CallRateSOS = 9
 #-------------------------------
 [MORPEKO]
 Name = Morpeko
@@ -23525,6 +24180,7 @@ Category = Two-Sided
 Pokedex = As it eats the seeds stored up in its pocket-like pouches, this Pokémon is not just satisfying its constant hunger. It's also generating electricity.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [CUFANT]
 Name = Cufant
@@ -23553,6 +24209,7 @@ Generation = 8
 WildItemUncommon = LAGGINGTAIL
 Evolutions = COPPERAJAH,Level,34
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [COPPERAJAH]
 Name = Copperajah
@@ -23579,6 +24236,7 @@ Pokedex = These Pokémon live in herds. Their trunks have incredible grip streng
 Generation = 8
 WildItemUncommon = LAGGINGTAIL
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [DRACOZOLT]
 Name = Dracozolt
@@ -23705,6 +24363,7 @@ Category = Alloy
 Pokedex = Its body resembles polished metal, and it's both lightweight and strong. The only drawback is that it rusts easily.
 Generation = 8
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [DREEPY]
 Name = Dreepy
@@ -23732,6 +24391,8 @@ Pokedex = After being reborn as a ghost Pokémon, Dreepy wanders the areas it us
 Generation = 8
 Evolutions = DRAKLOAK,Level,50
 RaidRanks = 1,2
+SpeciesSOS = DREEPY,DRAKLOAK
+CallRateSOS = 9
 #-------------------------------
 [DRAKLOAK]
 Name = Drakloak
@@ -23758,6 +24419,7 @@ Pokedex = It's capable of flying faster than 120 mph. It battles alongside Dreep
 Generation = 8
 Evolutions = DRAGAPULT,Level,60
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [DRAGAPULT]
 Name = Dragapult

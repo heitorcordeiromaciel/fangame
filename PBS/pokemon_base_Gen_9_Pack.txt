@@ -459,6 +459,7 @@ Pokedex = It searches for food all day. It possesses a keen sense of smell but d
 Generation = 9
 Evolutions = OINKOLOGNE,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [OINKOLOGNE]
 Name = Oinkologne
@@ -486,6 +487,7 @@ Category = Hog
 Pokedex = It entrances female Pokémon with the sweet, alluring scent that wafts from all over its body.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [TAROUNTULA]
 Name = Tarountula
@@ -514,6 +516,8 @@ Pokedex = The ball of threads wrapped around its body is elastic enough to defle
 Generation = 9
 Evolutions = SPIDOPS,Level,15
 RaidRanks = 1,2
+SpeciesSOS = TAROUNTULA,SPIDOPS
+CallRateSOS = 15
 #-------------------------------
 [SPIDOPS]
 Name = Spidops
@@ -540,6 +544,7 @@ Category = Trap
 Pokedex = It clings to branches and ceilings using its threads and moves without a sound. It takes out its prey before the prey even notices it.
 Generation = 9
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [NYMBLE]
 Name = Nymble
@@ -568,6 +573,7 @@ Pokedex = It has its third set of legs folded up. When it’s in a tough spot, t
 Generation = 9
 Evolutions = LOKIX,Level,24
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [LOKIX]
 Name = Lokix
@@ -594,6 +600,7 @@ Category = Grasshopper
 Pokedex = When it decides to fight all out, it stands on its previously folded legs to enter Showdown Mode. It neutralizes its enemies in short order.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [PAWMI]
 Name = Pawmi
@@ -622,6 +629,7 @@ Pokedex = It has underdeveloped electric sacs on its cheeks. These sacs can prod
 Generation = 9
 Evolutions = PAWMO,Level,18
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PAWMO]
 Name = Pawmo
@@ -649,6 +657,7 @@ Pokedex = When its group is attacked, Pawmo is the first to leap into battle, de
 Generation = 9
 Evolutions = PAWMOT,LevelWalk,1000
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [PAWMOT]
 Name = Pawmot
@@ -703,6 +712,7 @@ Pokedex = Exhibiting great teamwork, they use their incisors to cut pieces out o
 Generation = 9
 Evolutions = MAUSHOLD,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [MAUSHOLD]
 Name = Maushold
@@ -730,6 +740,7 @@ Category = Family
 Pokedex = They build huge nests with many rooms that are used for different purposes, such as eating and sleeping.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FIDOUGH]
 Name = Fidough
@@ -758,6 +769,7 @@ Pokedex = This Pokémon is smooth and moist to the touch. Yeast in Fidough’s b
 Generation = 9
 Evolutions = DACHSBUN,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [DACHSBUN]
 Name = Dachsbun
@@ -784,6 +796,7 @@ Category = Dog
 Pokedex = The pleasant aroma that emanates from this Pokémon’s body helps wheat grow, so Dachsbun has been treasured by farming villages.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [SMOLIV]
 Name = Smoliv
@@ -812,6 +825,7 @@ Pokedex = It protects itself from enemies by emitting oil from the fruit on its 
 Generation = 9
 Evolutions = DOLLIV,Level,25
 RaidRanks = 1,2
+CallRateSOS = 15
 #-------------------------------
 [DOLLIV]
 Name = Dolliv
@@ -839,6 +853,7 @@ Pokedex = Dolliv shares its tasty, fresh-scented oil with others. This species h
 Generation = 9
 Evolutions = ARBOLIVA,Level,35
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [ARBOLIVA]
 Name = Arboliva
@@ -893,6 +908,7 @@ Category = Parrot
 Pokedex = These Pokémon prefer to live in cities. They form flocks based on the color of their feathers, and they fight over territory.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 9
 #-------------------------------
 [NACLI]
 Name = Nacli
@@ -921,6 +937,7 @@ Pokedex = It was born in a layer of rock salt deep under the earth. This species
 Generation = 9
 Evolutions = NACLSTACK,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [NACLSTACK]
 Name = Naclstack
@@ -948,6 +965,7 @@ Pokedex = This Pokémon dry cures its prey by spraying salt over them. The curin
 Generation = 9
 Evolutions = GARGANACL,Level,38
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [GARGANACL]
 Name = Garganacl
@@ -1002,6 +1020,7 @@ Pokedex = Burnt charcoal came to life and became a Pokémon. Possessing a fiery 
 Generation = 9
 Evolutions = ARMAROUGE,Item,AUSPICIOUSARMOR,CERULEDGE,Item,MALICIOUSARMOR
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ARMAROUGE]
 Name = Armarouge
@@ -1082,6 +1101,7 @@ Pokedex = Tadbulb shakes its tail to generate electricity. If it senses danger, 
 Generation = 9
 Evolutions = BELLIBOLT,Item,THUNDERSTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BELLIBOLT]
 Name = Bellibolt
@@ -1108,6 +1128,7 @@ Category = EleFrog
 Pokedex = When this Pokémon expands and contracts its wobbly body, the belly-button dynamo in its stomach produces a huge amount of electricity.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [WATTREL]
 Name = Wattrel
@@ -1136,6 +1157,7 @@ Pokedex = When its wings catch the wind, the bones within produce electricity. T
 Generation = 9
 Evolutions = KILOWATTREL,Level,25
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [KILOWATTREL]
 Name = Kilowattrel
@@ -1162,6 +1184,7 @@ Category = Frigatebird
 Pokedex = Kilowattrel inflates its throat sac to amplify its electricity. By riding the wind, this Pokémon can fly over 430 miles in a day.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [MASCHIFF]
 Name = Maschiff
@@ -1190,6 +1213,7 @@ Pokedex = It always scowls in an attempt to make opponents take it seriously, bu
 Generation = 9
 Evolutions = MABOSSTIFF,Level,30
 RaidRanks = 2,3
+CallRateSOS = 9
 #-------------------------------
 [MABOSSTIFF]
 Name = Mabosstiff
@@ -1216,6 +1240,7 @@ Category = Boss
 Pokedex = This Pokémon can store energy in its large dewlap. Mabosstiff unleashes this energy all at once to blow away enemies.
 Generation = 9
 RaidRanks = 4,5
+CallRateSOS = 6
 #-------------------------------
 [SHROODLE]
 Name = Shroodle
@@ -1244,6 +1269,7 @@ Pokedex = Though usually a mellow Pokémon, it will sink its sharp, poison-soake
 Generation = 9
 Evolutions = GRAFAIAI,Level,28
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GRAFAIAI]
 Name = Grafaiai
@@ -1270,6 +1296,7 @@ Category = Toxic Monkey
 Pokedex = The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BRAMBLIN]
 Name = Bramblin
@@ -1298,6 +1325,7 @@ Pokedex = A soul unable to move on to the afterlife was blown around by the wind
 Generation = 9
 Evolutions = BRAMBLEGHAST,LevelWalk,1000
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [BRAMBLEGHAST]
 Name = Brambleghast
@@ -1324,6 +1352,7 @@ Category = Tumbleweed
 Pokedex = It will open the branches of its head to envelop its prey. Once it absorbs all the life energy it needs, it expels the prey and discards it.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [TOEDSCOOL]
 Name = Toedscool
@@ -1352,6 +1381,7 @@ Generation = 9
 WildItemUncommon = TINYMUSHROOM
 Evolutions = TOEDSCRUEL,Level,30
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [TOEDSCRUEL]
 Name = Toedscruel
@@ -1378,6 +1408,7 @@ Pokedex = These Pokémon gather into groups and form colonies deep within forest
 Generation = 9
 WildItemCommon = TINYMUSHROOM
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [KLAWF]
 Name = Klawf
@@ -1405,6 +1436,7 @@ Category = Ambush
 Pokedex = Klawf hangs upside-down from cliffs, waiting for prey. But Klawf can’t remain in this position for long because its blood rushes to its head.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [CAPSAKID]
 Name = Capsakid
@@ -1433,6 +1465,7 @@ Pokedex = The more sunlight this Pokémon bathes in, the more spicy chemicals ar
 Generation = 9
 Evolutions = SCOVILLAIN,Item,FIRESTONE
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SCOVILLAIN]
 Name = Scovillain
@@ -1487,6 +1520,7 @@ Pokedex = This Pokémon creates a mud ball by mixing sand and dirt with psychic 
 Generation = 9
 Evolutions = RABSCA,LevelWalk,1000
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [RABSCA]
 Name = Rabsca
@@ -1513,6 +1547,7 @@ Category = Rolling
 Pokedex = The body that supports the ball barely moves. Therefore, it is thought that the true body of this Pokémon is actually inside the ball.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [FLITTLE]
 Name = Flittle
@@ -1541,6 +1576,7 @@ Pokedex = Flittle’s toes levitate about half an inch above the ground because 
 Generation = 9
 Evolutions = ESPATHRA,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ESPATHRA]
 Name = Espathra
@@ -1567,6 +1603,7 @@ Category = Ostrich
 Pokedex = It immobilizes opponents by bathing them in psychic power from its large eyes. Despite its appearance, it has a vicious temperament.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [TINKATINK]
 Name = Tinkatink
@@ -1595,6 +1632,7 @@ Pokedex = It swings its handmade hammer around to protect itself, but the hammer
 Generation = 9
 Evolutions = TINKATUFF,Level,24
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [TINKATUFF]
 Name = Tinkatuff
@@ -1622,6 +1660,8 @@ Pokedex = This Pokémon will attack groups of Pawniard and Bisharp, gathering me
 Generation = 9
 Evolutions = TINKATON,Level,38
 RaidRanks = 2,3
+RivalSpecies = PAWNIARD,BISHARP
+CallRateSOS = 6
 #-------------------------------
 [TINKATON]
 Name = Tinkaton
@@ -1648,6 +1688,7 @@ Category = Hammer
 Pokedex = This intelligent Pokémon has a very daring disposition. It knocks rocks into the sky with its hammer, aiming for flying Corviknight.
 Generation = 9
 RaidRanks = 3,4,5
+RivalSpecies = CORVIKNIGHT
 #-------------------------------
 [WIGLETT]
 Name = Wiglett
@@ -1676,6 +1717,7 @@ Pokedex = This Pokémon can pick up the scent of a Veluza just over 65 feet away
 Generation = 9
 Evolutions = WUGTRIO,Level,26
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [WUGTRIO]
 Name = Wugtrio
@@ -1702,6 +1744,7 @@ Category = Garden Eel
 Pokedex = It has a vicious temperament, contrary to what its appearance may suggest. It wraps its long bodies around prey, then drags the prey into its den.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BOMBIRDIER]
 Name = Bombirdier
@@ -1729,6 +1772,7 @@ Category = Item Drop
 Pokedex = It gathers things up in an apron made from shed feathers added to the Pokémon’s chest feathers, then drops those things from high places for fun.
 Generation = 9
 RaidRanks = 3,4
+CallRateSOS = 3
 #-------------------------------
 [FINIZEN]
 Name = Finizen
@@ -1756,6 +1800,7 @@ Pokedex = It likes playing with others of its kind using the water ring on its t
 Generation = 9
 Evolutions = PALAFIN,LevelWithPartner,38
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [PALAFIN]
 Name = Palafin
@@ -1810,6 +1855,7 @@ Pokedex = It is said that this Pokémon was born when an unknown poison Pokémon
 Generation = 9
 Evolutions = REVAVROOM,Level,40
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [REVAVROOM]
 Name = Revavroom
@@ -1836,6 +1882,8 @@ Category = Multi-Cyl
 Pokedex = It creates a gas out of poison and minerals from rocks. It then detonates the gas in its cylinders— now numbering eight—to generate energy.
 Generation = 9
 RaidRanks = 4,5
+Flags = SOSForm_0
+CallRateSOS = 6
 #-------------------------------
 [CYCLIZAR]
 Name = Cyclizar
@@ -1863,6 +1911,7 @@ Category = Mount
 Pokedex = Apparently Cyclizar has been allowing people to ride on its back since ancient times. Depictions of this have been found in 10,000-year-old murals.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [ORTHWORM]
 Name = Orthworm
@@ -1890,6 +1939,7 @@ Category = Earthworm
 Pokedex = When attacked, this Pokémon will wield the tendrils on its body like fists and pelt the opponent with a storm of punches.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [GLIMMET]
 Name = Glimmet
@@ -1918,6 +1968,7 @@ Pokedex = It absorbs nutrients from cave walls. The petals it wears are made of 
 Generation = 9
 Evolutions = GLIMMORA,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [GLIMMORA]
 Name = Glimmora
@@ -1944,6 +1995,7 @@ Category = Ore
 Pokedex = When this Pokémon detects danger, it will open up its crystalline petals and fire beams from its conical body.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [GREAVARD]
 Name = Greavard
@@ -1972,6 +2024,7 @@ Pokedex = It is said that a dog Pokémon that died in the wild without ever inte
 Generation = 9
 Evolutions = HOUNDSTONE,LevelNight,30
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [HOUNDSTONE]
 Name = Houndstone
@@ -1998,6 +2051,7 @@ Category = Ghost Dog
 Pokedex = Houndstone spends most of its time sleeping in graveyards. Among all the dog Pokémon, this one is most loyal to its master.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [FLAMIGO]
 Name = Flamigo
@@ -2025,6 +2079,7 @@ Category = Synchronize
 Pokedex = This Pokémon apparently ties the base of its neck into a knot so that energy stored in its belly does not escape from its beak.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 3
 #-------------------------------
 [CETODDLE]
 Name = Cetoddle
@@ -2053,6 +2108,7 @@ Pokedex = This species left the ocean and began living on land a very long time 
 Generation = 9
 Evolutions = CETITAN,Item,ICESTONE
 RaidRanks = 1,2,3
+CallRateSOS = 9
 #-------------------------------
 [CETITAN]
 Name = Cetitan
@@ -2106,6 +2162,7 @@ Category = Jettison
 Pokedex = When Veluza discards unnecessary flesh, its mind becomes honed and its psychic power increases. The spare flesh has a mild but delicious flavor.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 9
 #-------------------------------
 [DONDOZO]
 Name = Dondozo
@@ -2133,6 +2190,7 @@ Category = Big Catfish
 Pokedex = This Pokémon is a glutton, but it’s bad at getting food. It teams up with a Tatsugiri to catch prey.
 Generation = 9
 RaidRanks = 4,5
+CallRateSOS = 3
 #-------------------------------
 [TATSUGIRI]
 Name = Tatsugiri
@@ -2161,6 +2219,9 @@ Category = Mimicry
 Pokedex = This is a small dragon Pokémon. It lives inside the mouth of Dondozo to protect itself from enemies on the outside.
 Generation = 9
 RaidRanks = 3,4
+SpeciesSOS = TATSUGIRI
+ConditionalSOS = DONDOZO,Water,,DONDOZO,GoodRod,,DONDOZO,SuperRod,
+CallRateSOS = 6
 #-------------------------------
 [ANNIHILAPE]
 Name = Annihilape
@@ -2645,6 +2706,7 @@ Pokedex = Frigibax absorbs heat through its dorsal fin and converts the heat int
 Generation = 9
 Evolutions = ARCTIBAX,Level,35
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [ARCTIBAX]
 Name = Arctibax
@@ -2672,6 +2734,7 @@ Pokedex = Arctibax freezes the air around it, protecting its face with an ice ma
 Generation = 9
 Evolutions = BAXCALIBUR,Level,54
 RaidRanks = 3,4
+CallRateSOS = 6
 #-------------------------------
 [BAXCALIBUR]
 Name = Baxcalibur
@@ -3039,6 +3102,7 @@ Pokedex = The head sticking out belongs to the fore-wyrm, while the tail belongs
 Generation = 9
 Evolutions = HYDRAPPLE,HasMove,DRAGONCHEER
 RaidRanks = 2,3
+CallRateSOS = 6
 #-------------------------------
 [POLTCHAGEIST]
 Name = Poltchageist
@@ -3067,6 +3131,7 @@ Pokedex = Supposedly, the regrets of a tea ceremony master who died before perfe
 Generation = 9
 Evolutions = SINISTCHA,Item,UNREMARKABLETEACUP
 RaidRanks = 1,2
+CallRateSOS = 9
 #-------------------------------
 [SINISTCHA]
 Name = Sinistcha
@@ -3094,6 +3159,7 @@ Category = Matcha
 Pokedex = It pretends to be tea, trying to fool people into drinking it so it can drain their life-force. Its ruse is generally unsuccessful.
 Generation = 9
 RaidRanks = 3,4,5
+CallRateSOS = 6
 #-------------------------------
 [OKIDOGI]
 Name = Okidogi
