@@ -908,6 +908,7 @@ Generation = 6
 [AGGRON,1]
 FormName = Mega Aggron
 MegaMove = IRONBREAKER
+MegaMessage = 1
 Types = STEEL
 BaseStats = 70,140,230,50,60,80
 Abilities = FILTER

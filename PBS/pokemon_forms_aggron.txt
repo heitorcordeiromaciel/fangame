@@ -38,6 +38,7 @@ Generation = 3
 [AGGRON,12]
 FormName = Mega Aggron
 MegaMove = COPPERCRASH
+MegaMessage = 1
 Types = STEEL
 BaseStats = 75,140,180,95,60,80
 Abilities = RECKLESS
@@ -89,6 +90,7 @@ Generation = 3
 [AGGRON,13]
 FormName = Mega Aggron
 MegaMove = JADEAEGIS
+MegaMessage = 1
 Types = STEEL
 BaseStats = 70,140,80,50,60,230
 Abilities = SOLIDROCK
@@ -140,6 +142,7 @@ Generation = 4
 [AGGRON,14]
 FormName = Mega Aggron
 MegaMove = AMETHYSTSHARD
+MegaMessage = 1
 Types = STEEL
 BaseStats = 70,140,155,50,60,155
 Abilities = FILTER

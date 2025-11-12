@@ -11,6 +11,7 @@ class Battle::Move::CollapseShot < Battle::Move::SwitchOutUserDamagingMove
 end
 
 class Battle::Move::ScorchReflex < Battle::Move
+  def usableWhenAsleep?; return true; end
   def pbBaseDamage(base_dmg, user, target)
     return user.asleep? ? base_dmg * 2 : base_dmg
   end
