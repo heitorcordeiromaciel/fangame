@@ -24,7 +24,7 @@ module PokeventureConfig
   # Exp
   GainExp = true # should the pokemon gain exp through adventuring
   # Wild Pokemon
-  GlobalPkmn = false # should this script use the global encounter list everywhere instead of the specific map encounters.
+  GlobalPkmn = true # should this script use the global encounter list everywhere instead of the specific map encounters.
   # Form of this list is [ItemID,chance]
   PkmnList = [[:PIKACHU,1], [:CHARMANDER,3], [:SQUIRTLE,3], [:BULBASAUR,3], [:EEVEE,1]]
   # Form of this list is [ItemID,chance]

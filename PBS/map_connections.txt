@@ -1,14 +1,14 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
-# Route 1 (83) - Route 1 Left (2)
+# Route 1 (83) - Jordmunn Village (2)
 83,West,39,2,East,0
-# Route 1 Water (3) - Route 1 Left (2)
+# Route 1 Water (3) - Jordmunn Village (2)
 3,South,0,2,North,0
-# Route 1 Middle (4) - Route 1 Left (2)
+# Route 1 Middle (4) - Jordmunn Village (2)
 4,West,0,2,East,11
-# Route 1 middle trees (5) - Route 1 Left (2)
+# Route 1 middle trees (5) - Jordmunn Village (2)
 5,West,0,2,East,27
-# Route 1 left trees (6) - Route 1 Left (2)
+# Route 1 left trees (6) - Jordmunn Village (2)
 6,North,0,2,South,0
 # Route 1 Water (3) - Route 1 (83)
 3,East,0,83,West,10
