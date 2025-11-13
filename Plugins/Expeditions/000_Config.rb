@@ -2,7 +2,7 @@
 # Adventure: code for sending pokemon adventuring
 #-------------------------------------------------------------------------------
 module PokeventureConfig
-  Updatesteps = 25 # How many steps should be taken before the Adventure progresses
+  Updatesteps = 40 # How many steps should be taken before the Adventure progresses
   CustomMusic = "Mystery Dungeon Guild" # Custom music to play in the menue. Must be in the BGM folder
   #Item Collection
   CollectRandomItem = true #Collect Items from the Table below
