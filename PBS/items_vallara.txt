@@ -270,3 +270,24 @@ Pocket = 1
 Price = 10
 Description = Silky fur from Audino. It emits a soft hum when brushed.
 |===============================================
+[CRAFTINGKIT]
+Name = Crafting Kit
+Pocket = 8
+FieldUse = Direct
+Flags = KeyItem
+Description = A portable bench equipped with tools and materials for basic crafting. Essential for making useful gear in the field.
+|===============================================
+[COOKINGPOT]
+Name = Cooking Pot
+Pocket = 8
+FieldUse = Direct
+Flags = KeyItem
+Description = A sturdy pot used for preparing meals during expeditions. Different ingredients yield unique dishes and effects.
+|===============================================
+[INFUSIONSTATION]
+Name = Infusion Station
+Pocket = 8
+FieldUse = Direct
+Flags = KeyItem
+Description = A specialized device that channels a Pokémon’s essence into rare materials. Required to forge Mega Stones through infusion.
+|===============================================
