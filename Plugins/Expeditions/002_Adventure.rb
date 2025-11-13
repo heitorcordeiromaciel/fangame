@@ -138,8 +138,14 @@ class Adventure
 		end
 	end
 	def harvestItems
-		@items.each { |x| Kernel.pbReceiveItem(x) if !x.nil?}
-		@items = []
+		items = grouped_items
+		if items.empty?
+			pbMessage(_INTL("There are no items to collect."))
+			return
+		end
+		scene = AdventureHarvestScene.new(items)
+		scene.pbStart
+		@items.clear
 	end
 	def harvestItemsSilent
 		giveAdventureItemList(@items)

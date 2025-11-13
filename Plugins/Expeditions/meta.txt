@@ -1,5 +1,4 @@
 Name       = Expeditions
 Version    = 1.0
 Essentials = 21.1
-Optional   = [DBK] Raid Battles,1.0
 Credits    = HeitorMaciel
