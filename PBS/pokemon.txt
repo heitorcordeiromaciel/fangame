@@ -27,6 +27,7 @@ Pokedex = Bulbasaur can be seen napping in bright sunlight. There is a seed on i
 Generation = 1
 Evolutions = IVYSAUR,Level,16
 RaidRanks = 1,2
+WildDropCommon = BULBASAURVINES
 #-------------------------------
 [IVYSAUR]
 Name = Ivysaur
@@ -54,6 +55,7 @@ Pokedex = To support its bulb, Ivysaur's legs grow sturdy. If it spends more tim
 Generation = 1
 Evolutions = VENUSAUR,Level,32
 RaidRanks = 2,3
+WildDropCommon = BULBASAURVINES
 #-------------------------------
 [VENUSAUR]
 Name = Venusaur
@@ -81,6 +83,7 @@ Pokedex = Venusaur's flower is said to take on vivid colors if it gets plenty of
 Generation = 1
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+WildDropCommon = BULBASAURVINES
 #-------------------------------
 [CHARMANDER]
 Name = Charmander
@@ -109,6 +112,7 @@ Pokedex = The flame that burns at the tip of its tail is an indication of its em
 Generation = 1
 Evolutions = CHARMELEON,Level,16
 RaidRanks = 1,2
+WildDropCommon = CHARMANDERSCALES
 #-------------------------------
 [CHARMELEON]
 Name = Charmeleon
@@ -136,6 +140,7 @@ Pokedex = Without pity, its sharp claws destroy foes. If it encounters a strong 
 Generation = 1
 Evolutions = CHARIZARD,Level,36
 RaidRanks = 2,3
+WildDropCommon = CHARMANDERSCALES
 #-------------------------------
 [CHARIZARD]
 Name = Charizard
@@ -162,6 +167,7 @@ Category = Flame
 Pokedex = A Charizard flies about in search of strong opponents. It breathes intense flames that can melt any material. However, it will never torch a weaker foe.
 Generation = 1
 RaidRanks = 3,4,5
+WildDropCommon = CHARMANDERSCALES
 #-------------------------------
 [SQUIRTLE]
 Name = Squirtle
@@ -190,6 +196,7 @@ Pokedex = Its shell is not just for protection. Its rounded shape and the groove
 Generation = 1
 Evolutions = WARTORTLE,Level,16
 RaidRanks = 1,2
+WildDropCommon = SQURITLESHELL
 #-------------------------------
 [WARTORTLE]
 Name = Wartortle
@@ -217,6 +224,7 @@ Pokedex = Its large tail is covered with rich, thick fur that deepens in color w
 Generation = 1
 Evolutions = BLASTOISE,Level,36
 RaidRanks = 2,3
+WildDropCommon = SQURITLESHELL
 #-------------------------------
 [BLASTOISE]
 Name = Blastoise
@@ -243,6 +251,7 @@ Category = Shellfish
 Pokedex = The waterspouts that protrude from its shell are highly accurate. Their bullets of water can precisely nail tin cans from a distance of over 160 feet.
 Generation = 1
 RaidRanks = 3,4,5
+WildDropCommon = SQURITLESHELL
 #-------------------------------
 [CATERPIE]
 Name = Caterpie
@@ -355,6 +364,7 @@ Generation = 1
 Evolutions = KAKUNA,Level,7
 RaidRanks = 1,2
 CallRateSOS = 15
+WildDropCommon = WEEDLESTING
 #-------------------------------
 [KAKUNA]
 Name = Kakuna
@@ -383,6 +393,7 @@ Evolutions = BEEDRILL,Level,10
 RaidRanks = 1,2
 SpeciesSOS = WEEDLE,BEEDRILL
 CallRateSOS = 15
+WildDropCommon = WEEDLESTING
 #-------------------------------
 [BEEDRILL]
 Name = Beedrill
@@ -410,6 +421,7 @@ Pokedex = A Beedrill is extremely territorial. For safety reasons, no one should
 Generation = 1
 WildItemUncommon = POISONBARB
 RaidRanks = 3,4
+WildDropCommon = WEEDLESTING
 #-------------------------------
 [PIDGEY]
 Name = Pidgey
@@ -440,6 +452,7 @@ Evolutions = PIDGEOTTO,Level,18
 RaidRanks = 1,2
 SpeciesSOS = PIDGEY,PIDGEOTTO
 CallRateSOS = 9
+WildDropCommon = PIDGEYFEATHER
 #-------------------------------
 [PIDGEOTTO]
 Name = Pidgeotto
@@ -468,6 +481,7 @@ Generation = 1
 Evolutions = PIDGEOT,Level,36
 RaidRanks = 2,3
 CallRateSOS = 6
+WildDropCommon = PIDGEYFEATHER
 #-------------------------------
 [PIDGEOT]
 Name = Pidgeot
@@ -494,6 +508,7 @@ Category = Bird
 Pokedex = Pidgeot has gorgeous, glossy feathers. Many trainers are so captivated by the beautiful feathers on its head that they choose Pidgeot as their Pokémon.
 Generation = 1
 RaidRanks = 3,4,5
+WildDropCommon = PIDGEYFEATHER
 #-------------------------------
 [RATTATA]
 Name = Rattata
@@ -1786,6 +1801,7 @@ WildItemUncommon = TWISTEDSPOON
 Evolutions = KADABRA,Level,16
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = ABRAFUR
 #-------------------------------
 [KADABRA]
 Name = Kadabra
@@ -1816,6 +1832,7 @@ WildItemUncommon = TWISTEDSPOON
 Evolutions = ALAKAZAM,Trade,
 RaidRanks = 2,3
 CallRateSOS = 6
+WildDropCommon = ABRAFUR
 #-------------------------------
 [ALAKAZAM]
 Name = Alakazam
@@ -1844,6 +1861,7 @@ Generation = 1
 Flags = HasGenderedSprites
 WildItemUncommon = TWISTEDSPOON
 RaidRanks = 3,4,5
+WildDropCommon = ABRAFUR
 #-------------------------------
 [MACHOP]
 Name = Machop
@@ -2623,6 +2641,7 @@ Generation = 1
 Evolutions = HAUNTER,Level,25
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = GASTLYGAS
 #-------------------------------
 [HAUNTER]
 Name = Haunter
@@ -2651,6 +2670,7 @@ Evolutions = GENGAR,Trade,
 RaidRanks = 2,3
 SpeciesSOS = HAUNTER,GENGAR
 CallRateSOS = 6
+WildDropCommon = GASTLYGAS
 #-------------------------------
 [GENGAR]
 Name = Gengar
@@ -2676,6 +2696,7 @@ Category = Shadow
 Pokedex = Deep in the night, your shadow cast by a streetlight may suddenly overtake you. It is actually a Gengar running past you, pretending to be your shadow.
 Generation = 1
 RaidRanks = 3,4,5
+WildDropCommon = GASTLYGAS
 #-------------------------------
 [ONIX]
 Name = Onix
@@ -2706,6 +2727,7 @@ Evolutions = STEELIX,TradeItem,METALCOAT
 RaidRanks = 2,3
 SpeciesSOS = GEODUDE,ONIX
 CallRateSOS = 9
+WildDropCommon = ONIXPEBBLES
 #-------------------------------
 [DROWZEE]
 Name = Drowzee
@@ -3280,6 +3302,7 @@ Pokedex = If you come across a young Kangaskhan playing by itself, never try to 
 Generation = 1
 RaidRanks = 3,4,5
 CallRateSOS = 3
+WildDropCommon = KANGASKHANFUR
 #-------------------------------
 [HORSEA]
 Name = Horsea
@@ -3518,6 +3541,7 @@ Flags = HasGenderedSprites
 Evolutions = SCIZOR,TradeItem,METALCOAT,KLEAVOR,Item,BLACKAUGURITE
 RaidRanks = 3,4
 CallRateSOS = 3
+WildDropCommon = SCYTHERBLADES
 #-------------------------------
 [JYNX]
 Name = Jynx
@@ -3630,6 +3654,7 @@ Pokedex = Their pincers are strong enough to shatter thick logs. Because they di
 Generation = 1
 RaidRanks = 3,4,5
 CallRateSOS = 3
+WildDropCommon = PINSIRCLAWS
 #-------------------------------
 [TAUROS]
 Name = Tauros
@@ -3688,6 +3713,7 @@ Evolutions = GYARADOS,Level,20
 RaidRanks = 1,2
 SpeciesSOS = MAGIKARP,GYARADOS
 CallRateSOS = 9
+WildDropCommon = MAGIKARPSCALES
 #-------------------------------
 [GYARADOS]
 Name = Gyarados
@@ -3716,6 +3742,7 @@ Generation = 1
 Flags = HasGenderedSprites
 RaidRanks = 4,5
 CallRateSOS = 3
+WildDropCommon = MAGIKARPSCALES
 #-------------------------------
 [LAPRAS]
 Name = Lapras
@@ -5091,6 +5118,7 @@ Generation = 2
 Evolutions = FLAAFFY,Level,15
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = MAREEPWOOL
 #-------------------------------
 [FLAAFFY]
 Name = Flaaffy
@@ -5119,6 +5147,7 @@ Generation = 2
 Evolutions = AMPHAROS,Level,30
 RaidRanks = 2,3
 CallRateSOS = 6
+WildDropCommon = MAREEPWOOL
 #-------------------------------
 [AMPHAROS]
 Name = Ampharos
@@ -5145,6 +5174,7 @@ Category = Light
 Pokedex = It gives off so much light that it can be seen even from space. People in the old days used its light to send signals back and forth with others far away.
 Generation = 2
 RaidRanks = 3,4,5
+WildDropCommon = MAREEPWOOL
 #-------------------------------
 [BELLOSSOM]
 Name = Bellossom
@@ -5904,6 +5934,7 @@ Generation = 2
 Flags = HasGenderedSprites
 WildItemUncommon = METALCOAT
 RaidRanks = 3,4,5
+WildDropCommon = ONIXPEBBLES
 #-------------------------------
 [SNUBBULL]
 Name = Snubbull
@@ -6016,6 +6047,7 @@ Pokedex = A Scizor has a body with the hardness of steel. It is not easily fazed
 Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+WildDropCommon = SCYTHERBLADES
 #-------------------------------
 [SHUCKLE]
 Name = Shuckle
@@ -6076,6 +6108,7 @@ Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
 CallRateSOS = 3
+WildDropCommon = HERACROSSPINCERS
 #-------------------------------
 [SNEASEL]
 Name = Sneasel
@@ -6479,6 +6512,7 @@ Generation = 2
 Evolutions = HOUNDOOM,Level,24
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = HOUNDOURFUR
 #-------------------------------
 [HOUNDOOM]
 Name = Houndoom
@@ -6507,6 +6541,7 @@ Generation = 2
 Flags = HasGenderedSprites
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = HOUNDOURFUR
 #-------------------------------
 [KINGDRA]
 Name = Kingdra
@@ -6991,6 +7026,7 @@ Generation = 2
 Evolutions = PUPITAR,Level,30
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = LARVITARFANGS
 #-------------------------------
 [PUPITAR]
 Name = Pupitar
@@ -7018,6 +7054,7 @@ Generation = 2
 Evolutions = TYRANITAR,Level,55
 RaidRanks = 3,4
 CallRateSOS = 9
+WildDropCommon = LARVITARFANGS
 #-------------------------------
 [TYRANITAR]
 Name = Tyranitar
@@ -7044,6 +7081,7 @@ Category = Armor
 Pokedex = A Tyranitar is so overwhelmingly powerful, it can bring down a whole mountain to make its nest. It roams in mountains seeking new opponents to fight.
 Generation = 2
 RaidRanks = 5
+WildDropCommon = LARVITARFANGS
 #-------------------------------
 [LUGIA]
 Name = Lugia
@@ -7158,6 +7196,7 @@ Pokedex = It makes its nest in a giant tree in the forest. It ferociously guards
 Generation = 3
 Evolutions = GROVYLE,Level,16
 RaidRanks = 1,2
+WildDropCommon = TREECKOLEAVES
 #-------------------------------
 [GROVYLE]
 Name = Grovyle
@@ -7185,6 +7224,7 @@ Pokedex = Leaves grow out of this Pokémon's body. They help obscure a Grovyle f
 Generation = 3
 Evolutions = SCEPTILE,Level,36
 RaidRanks = 2,3
+WildDropCommon = TREECKOLEAVES
 #-------------------------------
 [SCEPTILE]
 Name = Sceptile
@@ -7211,6 +7251,7 @@ Category = Forest
 Pokedex = In the jungle, its power is without equal. This Pokémon carefully grows trees and plants. It regulates its body temperature by basking in sunlight.
 Generation = 3
 RaidRanks = 3,4,5
+WildDropCommon = TREECKOLEAVES
 #-------------------------------
 [TORCHIC]
 Name = Torchic
@@ -7240,6 +7281,7 @@ Generation = 3
 Flags = HasGenderedSprites
 Evolutions = COMBUSKEN,Level,16
 RaidRanks = 1,2
+WildDropCommon = TORCHICFEATHERS
 #-------------------------------
 [COMBUSKEN]
 Name = Combusken
@@ -7268,6 +7310,7 @@ Generation = 3
 Flags = HasGenderedSprites
 Evolutions = BLAZIKEN,Level,36
 RaidRanks = 2,3
+WildDropCommon = TORCHICFEATHERS
 #-------------------------------
 [BLAZIKEN]
 Name = Blaziken
@@ -7295,6 +7338,7 @@ Pokedex = It learns martial arts that use punches and kicks. Every several years
 Generation = 3
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
+WildDropCommon = TORCHICFEATHERS
 #-------------------------------
 [MUDKIP]
 Name = Mudkip
@@ -7323,6 +7367,7 @@ Pokedex = On land, it can powerfully lift large boulders by planting its four fe
 Generation = 3
 Evolutions = MARSHTOMP,Level,16
 RaidRanks = 1,2
+WildDropCommon = MUDKIPFIN
 #-------------------------------
 [MARSHTOMP]
 Name = Marshtomp
@@ -7350,6 +7395,7 @@ Pokedex = Its toughened hind legs enable it to stand upright. Because it weakens
 Generation = 3
 Evolutions = SWAMPERT,Level,36
 RaidRanks = 2,3
+WildDropCommon = MUDKIPFIN
 #-------------------------------
 [SWAMPERT]
 Name = Swampert
@@ -7376,6 +7422,7 @@ Category = Mud Fish
 Pokedex = If it senses the approach of a storm and a tidal wave, it protects its seaside nest by piling up boulders. It swims as fast as a jet ski.
 Generation = 3
 RaidRanks = 3,4,5
+WildDropCommon = MUDKIPFIN
 #-------------------------------
 [POOCHYENA]
 Name = Poochyena
@@ -7955,6 +8002,7 @@ Generation = 3
 Evolutions = KIRLIA,Level,20
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = RALTSESSENCE
 #-------------------------------
 [KIRLIA]
 Name = Kirlia
@@ -7983,6 +8031,7 @@ Generation = 3
 Evolutions = GARDEVOIR,Level,30,GALLADE,ItemMale,DAWNSTONE
 RaidRanks = 2,3
 CallRateSOS = 6
+WildDropCommon = RALTSESSENCE
 #-------------------------------
 [GARDEVOIR]
 Name = Gardevoir
@@ -8009,6 +8058,7 @@ Category = Embrace
 Pokedex = It apparently does not feel the pull of gravity because it supports itself with psychic power. It will give its life to protect its trainer.
 Generation = 3
 RaidRanks = 3,4,5
+WildDropCommon = RALTSESSENCE
 #-------------------------------
 [SURSKIT]
 Name = Surskit
@@ -8576,6 +8626,7 @@ Generation = 3
 WildItemUncommon = WIDELENS
 RaidRanks = 2,3
 RivalSpecies = CARBINK
+WildDropCommon = SABLEYEGEM
 #-------------------------------
 [MAWILE]
 Name = Mawile
@@ -8605,6 +8656,7 @@ Generation = 3
 WildItemUncommon = IRONBALL
 RaidRanks = 2,3
 CallRateSOS = 6
+WildDropCommon = MAWILEFANG
 #-------------------------------
 [ARON]
 Name = Aron
@@ -8721,6 +8773,7 @@ Flags = HasGenderedSprites
 Evolutions = MEDICHAM,Level,37
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = MEDITITEBEADS
 #-------------------------------
 [MEDICHAM]
 Name = Medicham
@@ -8749,6 +8802,7 @@ Generation = 3
 Flags = HasGenderedSprites
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = MEDITITEBEADS
 #-------------------------------
 [ELECTRIKE]
 Name = Electrike
@@ -8778,6 +8832,7 @@ Generation = 3
 Evolutions = MANECTRIC,Level,26
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = ELECTRIKEFUR
 #-------------------------------
 [MANECTRIC]
 Name = Manectric
@@ -8805,6 +8860,7 @@ Pokedex = Because lightning falls in their vicinities, Manectric were thought to
 Generation = 3
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = ELECTRIKEFUR
 #-------------------------------
 [PLUSLE]
 Name = Plusle
@@ -9051,6 +9107,7 @@ Evolutions = SHARPEDO,Level,30
 RaidRanks = 1,2
 SpeciesSOS = CARVANHA,SHARPEDO
 CallRateSOS = 9
+WildDropCommon = CARVANHAFIN
 #-------------------------------
 [SHARPEDO]
 Name = Sharpedo
@@ -9079,6 +9136,7 @@ Generation = 3
 WildItemUncommon = DEEPSEATOOTH
 RaidRanks = 3,4
 CallRateSOS = 3
+WildDropCommon = CARVANHAFIN
 #-------------------------------
 [WAILMER]
 Name = Wailmer
@@ -9166,6 +9224,7 @@ Flags = HasGenderedSprites
 Evolutions = CAMERUPT,Level,33
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = NUMELFUR
 #-------------------------------
 [CAMERUPT]
 Name = Camerupt
@@ -9194,6 +9253,7 @@ Generation = 3
 Flags = HasGenderedSprites
 RaidRanks = 3,4,5
 CallRateSOS = 6
+WildDropCommon = NUMELFUR
 #-------------------------------
 [TORKOAL]
 Name = Torkoal
@@ -9478,6 +9538,7 @@ Generation = 3
 Evolutions = ALTARIA,Level,35
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = SWABLUFEATHER
 #-------------------------------
 [ALTARIA]
 Name = Altaria
@@ -9505,6 +9566,7 @@ Pokedex = It hums in a beautiful soprano voice. It flies among white clouds in t
 Generation = 3
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = SWABLUFEATHER
 #-------------------------------
 [ZANGOOSE]
 Name = Zangoose
@@ -10048,6 +10110,7 @@ WildItemUncommon = SPELLTAG
 Evolutions = BANETTE,Level,37
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = SHUPPETDOLL
 #-------------------------------
 [BANETTE]
 Name = Banette
@@ -10076,6 +10139,7 @@ Generation = 3
 WildItemUncommon = SPELLTAG
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = SHUPPETDOLL
 #-------------------------------
 [DUSKULL]
 Name = Duskull
@@ -10219,6 +10283,7 @@ Pokedex = It sharply senses even subtle changes in the sky and the land to predi
 Generation = 3
 RaidRanks = 3,4
 CallRateSOS = 3
+WildDropCommon = ABSOLHORN
 #-------------------------------
 [WYNAUT]
 Name = Wynaut
@@ -10277,6 +10342,7 @@ WildItemUncommon = SNOWBALL
 Evolutions = GLALIE,Level,42,FROSLASS,ItemFemale,DAWNSTONE
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = SNORUNTICE
 #-------------------------------
 [GLALIE]
 Name = Glalie
@@ -10304,6 +10370,7 @@ Pokedex = A Glalie has the power to instantaneously freeze moisture in the atmos
 Generation = 3
 RaidRanks = 3,4
 CallRateSOS = 3
+WildDropCommon = SNORUNTICE
 #-------------------------------
 [SPHEAL]
 Name = Spheal
@@ -10562,6 +10629,7 @@ WildItemUncommon = DRAGONFANG
 Evolutions = SHELGON,Level,30
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = BAGONSCALES
 #-------------------------------
 [SHELGON]
 Name = Shelgon
@@ -10591,6 +10659,7 @@ WildItemUncommon = DRAGONFANG
 Evolutions = SALAMENCE,Level,50
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = BAGONSCALES
 #-------------------------------
 [SALAMENCE]
 Name = Salamence
@@ -10618,6 +10687,7 @@ Pokedex = After many long years, its cellular structure underwent a sudden mutat
 Generation = 3
 WildItemUncommon = DRAGONFANG
 RaidRanks = 5
+WildDropCommon = BAGONSCALES
 #-------------------------------
 [BELDUM]
 Name = Beldum
@@ -10647,6 +10717,7 @@ WildItemUncommon = METALCOAT
 Evolutions = METANG,Level,20
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = BELDUMCORE
 #-------------------------------
 [METANG]
 Name = Metang
@@ -10676,6 +10747,7 @@ WildItemUncommon = METALCOAT
 Evolutions = METAGROSS,Level,45
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = BELDUMCORE
 #-------------------------------
 [METAGROSS]
 Name = Metagross
@@ -10703,6 +10775,7 @@ Pokedex = Metagross has four brains that are joined by a complex neural network.
 Generation = 3
 WildItemUncommon = METALCOAT
 RaidRanks = 5
+WildDropCommon = BELDUMCORE
 #-------------------------------
 [REGIROCK]
 Name = Regirock
@@ -12093,6 +12166,7 @@ Evolutions = LOPUNNY,Happiness,
 RaidRanks = 1,2
 ConditionalSOS = LOPUNNY,LandDay,
 CallRateSOS = 9
+WildDropCommon = BUNEARYFUR
 #-------------------------------
 [LOPUNNY]
 Name = Lopunny
@@ -12119,6 +12193,7 @@ Pokedex = An extremely cautious Pokémon. It cloaks its body with its fluffy ear
 Generation = 4
 RaidRanks = 3,4
 CallRateSOS = 6
+WildDropCommon = BUNEARYFUR
 #-------------------------------
 [MISMAGIUS]
 Name = Mismagius
@@ -12535,6 +12610,7 @@ Flags = HasGenderedSprites
 Evolutions = GABITE,Level,24
 RaidRanks = 1,2
 CallRateSOS = 9
+WildDropCommon = GIBLECLAW
 #-------------------------------
 [GABITE]
 Name = Gabite
@@ -12562,6 +12638,7 @@ Generation = 4
 Flags = HasGenderedSprites
 Evolutions = GARCHOMP,Level,48
 RaidRanks = 3,4
+WildDropCommon = GIBLECLAW
 #-------------------------------
 [GARCHOMP]
 Name = Garchomp
@@ -12588,6 +12665,7 @@ Pokedex = When it folds up its body and extends its wings, it looks like a jet p
 Generation = 4
 Flags = HasGenderedSprites
 RaidRanks = 5
+WildDropCommon = GIBLECLAW
 #-------------------------------
 [MUNCHLAX]
 Name = Munchlax
@@ -12650,6 +12728,7 @@ Evolutions = LUCARIO,HappinessDay,
 RaidRanks = 1,2
 SpeciesSOS = RIOLU,LUCARIO,HAPPINY
 CallRateSOS = 15
+WildDropCommon = RIOLUAURA
 #-------------------------------
 [LUCARIO]
 Name = Lucario
@@ -12675,6 +12754,7 @@ Category = Aura
 Pokedex = It has the ability to sense the auras of all things. It understands human speech.
 Generation = 4
 RaidRanks = 3,4,5
+WildDropCommon = RIOLUAURA
 #-------------------------------
 [HIPPOPOTAS]
 Name = Hippopotas
@@ -12988,6 +13068,7 @@ WildItemUncommon = NEVERMELTICE
 Evolutions = ABOMASNOW,Level,40
 RaidRanks = 1,2,3
 CallRateSOS = 9
+WildDropCommon = SNOVERBRANCH
 #-------------------------------
 [ABOMASNOW]
 Name = Abomasnow
@@ -13016,6 +13097,7 @@ Flags = HasGenderedSprites
 WildItemUncommon = NEVERMELTICE
 RaidRanks = 3,4,5
 CallRateSOS = 6
+WildDropCommon = SNOVERBRANCH
 #-------------------------------
 [WEAVILE]
 Name = Weavile
@@ -13401,6 +13483,7 @@ Category = Blade
 Pokedex = A master of courtesy and swordsmanship, it fights using extending swords on its elbows.
 Generation = 4
 RaidRanks = 3,4,5
+WildDropCommon = RALTSESSENCE
 #-------------------------------
 [PROBOPASS]
 Name = Probopass
@@ -13478,6 +13561,7 @@ Category = Snow Land
 Pokedex = It freezes foes with an icy breath nearly -60 degrees F. What seems to be its body is actually hollow.
 Generation = 4
 RaidRanks = 3,4
+WildDropCommon = SNORUNTICE
 #-------------------------------
 [ROTOM]
 Name = Rotom
@@ -14888,6 +14972,7 @@ Generation = 5
 WildItemCommon = ORANBERRY
 WildItemUncommon = SITRUSBERRY
 RaidRanks = 3,4,5
+WildDropCommon = AUDINOFUR
 #-------------------------------
 [TIMBURR]
 Name = Timburr

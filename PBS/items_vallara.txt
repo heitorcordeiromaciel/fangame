@@ -3,3 +3,270 @@ Name = Mom's Letter
 Pocket = 8
 Flags = KeyItem
 Description = A sealed letter bearing the crest of the Vallaran League. It looks official, but its contents remain a mystery.
+|===============================================
+[HOLLOWSTONE]
+Name = Hollow Stone
+NamePlural = Hollow Stones
+Pocket = 1
+Price = 50000
+Description = A smooth gray stone that seems hollow within. When held close, a faint resonance echoes from inside.
+|===============================================
+[BULBASAURVINES]
+Name = Bulbasaur Vine
+NamePlural = Bulbasaur Vines
+Pocket = 1
+Price = 10
+Description = A supple vine shed by Bulbasaur. It’s warm to the touch and faintly smells of sap.
+|===============================================
+[CHARMANDERSCALES]
+Name = Charmander Scale
+NamePlural = Charmander Scales
+Pocket = 1
+Price = 10
+Description = A small, heat-touched scale from Charmander. It glows faintly when held in darkness.
+|===============================================
+[SQURITLESHELL]
+Name = Squirtle Shell
+NamePlural = Squirtle Shells
+Pocket = 1
+Price = 10
+Description = A fragment of Squirtle’s shell. Its surface is smooth and cool like river stone.
+|===============================================
+[WEEDLESTING]
+Name = Weedle Sting
+NamePlural = Weedle Stings
+Pocket = 1
+Price = 10
+Description = A brittle stinger dropped by Weedle. It still carries traces of weak venom.
+|===============================================
+[PIDGEYFEATHER]
+Name = Pidgey Feather
+NamePlural = Pidgey Feathers
+Pocket = 1
+Price = 10
+Description = A lightweight feather from Pidgey. It drifts easily even in the faintest breeze.
+|===============================================
+[ABRAFUR]
+Name = Abra Fur
+NamePlural = Abra Furs
+Pocket = 1
+Price = 10
+Description = Soft golden fur from Abra. It shimmers faintly, reacting to psychic energy nearby.
+|===============================================
+[GASTLYGAS]
+Name = Gastly Gas
+NamePlural = Gastly Gases
+Pocket = 1
+Price = 10
+Description = A condensed wisp of Gastly’s gas. It flickers with eerie purple light before fading.
+|===============================================
+[KANGASKHANFUR]
+Name = Kangaskhan Fur
+NamePlural = Kangaskhan Furs
+Pocket = 1
+Price = 10
+Description = Thick fur from Kangaskhan. It’s coarse yet carries a comforting warmth.
+|===============================================
+[PINSIRCLAWS]
+Name = Pinsir Claw
+NamePlural = Pinsir Claws
+Pocket = 1
+Price = 10
+Description = A heavy claw from Pinsir. Its edge is dulled with use but remains incredibly strong.
+|===============================================
+[MAGIKARPSCALES]
+Name = Magikarp Scale
+NamePlural = Magikarp Scales
+Pocket = 1
+Price = 10
+Description = A dull orange scale from Magikarp. It’s fragile, but shines faintly when wet.
+|===============================================
+[MAREEPWOOL]
+Name = Mareep Wool
+NamePlural = Mareep Wools
+Pocket = 1
+Price = 10
+Description = Fluffy static-charged wool from Mareep. It crackles softly when touched.
+|===============================================
+[ONIXPEBBLES]
+Name = Onix Pebble
+NamePlural = Onix Pebbles
+Pocket = 1
+Price = 10
+Description = A small stone chipped from Onix’s body. It’s unnaturally smooth and dense.
+|===============================================
+[SCYTHERBLADES]
+Name = Scyther Blade
+NamePlural = Scyther Blades
+Pocket = 1
+Price = 10
+Description = A shed blade from Scyther. Even dulled, it can slice through thin metal with ease.
+|===============================================
+[HERACROSSPINCERS]
+Name = Heracross Pincer
+NamePlural = Heracross Pincers
+Pocket = 1
+Price = 10
+Description = A horn fragment from Heracross. Its tip glints with battle-worn polish.
+|===============================================
+[HOUNDOURFUR]
+Name = Houndour Fur
+NamePlural = Houndour Furs
+Pocket = 1
+Price = 10
+Description = Singed black fur from Houndour. It carries a faint, smoky scent of burnt charcoal.
+|===============================================
+[LARVITARFANGS]
+Name = Larvitar Fang
+NamePlural = Larvitar Fangs
+Pocket = 1
+Price = 10
+Description = A rough fang from Larvitar. Tiny grains of rock dust cling to its surface.
+|===============================================
+[TREECKOLEAVES]
+Name = Treecko Leaves
+NamePlural = Treecko Leaves
+Pocket = 1
+Price = 10
+Description = A handful of crisp green leaves shed by Treecko. It carries a faint grassy aroma.
+|===============================================
+[TORCHICFEATHERS]
+Name = Torchic Feathers
+NamePlural = Torchic Feathers
+Pocket = 1
+Price = 10
+Description = Downy feathers from Torchic. They radiate a comforting warmth.
+|===============================================
+[MUDKIPFIN]
+Name = Mudkip Fin
+NamePlural = Mudkip Fins
+Pocket = 1
+Price = 10
+Description = A translucent fin once shed by Mudkip. It hums softly when held.
+|===============================================
+[RALTSESSENCE]
+Name = Ralts Essence
+NamePlural = Ralts Essences
+Pocket = 1
+Price = 10
+Description = A glowing fragment of empathy left behind by Ralts. It pulses with emotion.
+|===============================================
+[SABLEYEGEM]
+Name = Sableye Gem
+NamePlural = Sableye Gems
+Pocket = 1
+Price = 10
+Description = A mysterious gem occasionally dropped by Sableye. It reflects faint, eerie light.
+|===============================================
+[MAWILEFANG]
+Name = Mawile Fang
+NamePlural = Mawile Fangs
+Pocket = 1
+Price = 10
+Description = A sharp fang from Mawile’s steel jaws. It glints with a wicked sheen.
+|===============================================
+[MEDITITEBEADS]
+Name = Meditite Beads
+NamePlural = Meditite Beads
+Pocket = 1
+Price = 10
+Description = Small prayer beads once held by Meditite. They carry a calm, focused aura.
+|===============================================
+[ELECTRIKEFUR]
+Name = Electrike Fur
+NamePlural = Electrike Furs
+Pocket = 1
+Price = 10
+Description = Charged fur from Electrike. Sparks crackle softly across its surface.
+|===============================================
+[CARVANHAFIN]
+Name = Carvanha Fin
+NamePlural = Carvanha Fins
+Pocket = 1
+Price = 10
+Description = A jagged fin shed by Carvanha. Its edge is sharp enough to cut skin.
+|===============================================
+[NUMELFUR]
+Name = Numel Fur
+NamePlural = Numel Furs
+Pocket = 1
+Price = 10
+Description = Coarse, warm fur from Numel. It has a faint scent of volcanic ash.
+|===============================================
+[SWABLUFEATHER]
+Name = Swablu Feather
+NamePlural = Swablu Feathers
+Pocket = 1
+Price = 10
+Description = A soft, cloudlike feather from Swablu. It feels impossibly light.
+|===============================================
+[SHUPPETDOLL]
+Name = Shuppet Doll
+NamePlural = Shuppet Dolls
+Pocket = 1
+Price = 10
+Description = A creepy cloth doll infused with ghostly energy from Shuppet.
+|===============================================
+[ABSOLHORN]
+Name = Absol Horn
+NamePlural = Absol Horns
+Pocket = 1
+Price = 10
+Description = A curved white horn from Absol. It hums faintly when danger approaches.
+|===============================================
+[SNORUNTICE]
+Name = Snorunt Ice
+NamePlural = Snorunt Ices
+Pocket = 1
+Price = 10
+Description = A chunk of everlasting ice from Snorunt’s den. It never melts.
+|===============================================
+[BAGONSCALES]
+Name = Bagon Scales
+NamePlural = Bagon Scales
+Pocket = 1
+Price = 10
+Description = Hard, blue scales from Bagon. They seem eager to soar someday.
+|===============================================
+[BELDUMCORE]
+Name = Beldum Core
+NamePlural = Beldum Cores
+Pocket = 1
+Price = 10
+Description = A magnetic fragment from Beldum. It twitches toward metal objects.
+|===============================================
+[BUNEARYFUR]
+Name = Buneary Fur
+NamePlural = Buneary Furs
+Pocket = 1
+Price = 10
+Description = Fluffy fur shed by Buneary. It’s soft but springy to the touch.
+|===============================================
+[GIBLECLAW]
+Name = Gible Claw
+NamePlural = Gible Claws
+Pocket = 1
+Price = 10
+Description = A stubby claw dropped by Gible. It’s dull, yet incredibly tough.
+|===============================================
+[RIOLUAURA]
+Name = Riolu Aura
+NamePlural = Riolu Auras
+Pocket = 1
+Price = 10
+Description = A wisp of spiritual energy released by Riolu. It vibrates with life force.
+|===============================================
+[SNOVERBRANCH]
+Name = Snover Branch
+NamePlural = Snover Branches
+Pocket = 1
+Price = 10
+Description = A frozen twig from Snover’s body. Tiny snowflakes drift off its tip.
+|===============================================
+[AUDINOFUR]
+Name = Audino Fur
+NamePlural = Audino Furs
+Pocket = 1
+Price = 10
+Description = Silky fur from Audino. It emits a soft hum when brushed.
+|===============================================
