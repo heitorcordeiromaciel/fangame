@@ -280,9 +280,11 @@ class Adventure_Scene
 			@sprites["background"] = IconSprite.new(0,0,@viewport)
 			@sprites["background"] = ScrollingSprite.new(@viewport)
 			@sprites["background"].speed = 1
-			@sprites["background"].setBitmap(_INTL("Graphics/Pictures/Pokeventures/bg"))
+			@sprites["background"].setBitmap(_INTL("Graphics/Pictures/Pokeventures/bg.png"))
 		else
-			addBackgroundPlane(@sprites,"bg","Pokeventures/bg",@viewport)
+			@sprites["bg"] = Plane.new(@viewport)
+			@sprites["bg"].bitmap = RPG::Cache.load_bitmap("Graphics/Pictures/", "Pokeventures/bg")
+			@sprites["bg"].z = 0
 		end
 		@sprites["base"] = IconSprite.new(0,0,@viewport)
 		@sprites["base"].setBitmap("Graphics/Pictures/Pokeventures/fg.png")
