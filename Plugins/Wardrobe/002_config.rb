@@ -44,7 +44,7 @@ module WardrobeConfig
     # 2 - Basic Background (Pikachu Silhouette)
     # 3 - Elite Trainer Background
     # 4 - Sword and Shield Background
-    BG_TYPE = 4
+    BG_TYPE = 3
 
     # Change how outfits are sorted (DEFAULT: 0):
     # 0 - Sort by Index
