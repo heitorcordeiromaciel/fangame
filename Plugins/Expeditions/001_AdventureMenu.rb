@@ -446,8 +446,6 @@ class Adventure_Scene
 		pbFadeInAndShow(@sprites) { pbUpdate }
 	end
   
-  
- 
   def pbUpdate
     pbUpdateSpriteHash(@sprites)
   end
