@@ -137,6 +137,12 @@ class Adventure
 			end
 		end
 	end
+	def grouped_items
+		counts = Hash.new(0)
+		@items.compact.each { |item| counts[item] += 1 }
+		counts # => { :POKEBALL => 3, :POTION => 2, :REVIVE => 1 }
+	end
+
 	def harvestItems
 		items = grouped_items
 		if items.empty?
