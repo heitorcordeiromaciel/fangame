@@ -31,3 +31,29 @@ end
 # when "Test2"
 #   pbMessage("You chose Test2!")
 # end
+
+def getAbilityIndex(species, ability_name)
+  return nil unless ability_name && species
+
+  ability_sym = case ability_name
+                when Symbol
+                  ability_name
+                when String
+                  ability_name.to_sym
+                when GameData::Ability
+                  ability_name.id
+                else
+                  return nil
+                end
+
+  sp_data = GameData::Species.get(species)
+  sp_data.abilities.each_with_index do |a, i|
+    return i if a == ability_sym
+  end
+
+  sp_data.hidden_abilities.each_with_index do |a, i|
+    return i + 2 if a == ability_sym
+  end
+
+  nil
+end
