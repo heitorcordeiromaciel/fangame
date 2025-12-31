@@ -188,15 +188,17 @@ module PokemonVault
 
   def choose_pokemon_from_vault
     vault = load_vault
+    return nil if !vault || !vault["Pokemon"]
     entries = []
 
-    vault.each_with_index do |box, b|
-      box.each_with_index do |pkmn_hash, s|
-        next if !pkmn_hash
-        # Convert hash to real Pokemon object for UI
-        pkmn = PokemonHash.hash_to_pokemon(pkmn_hash)
-        entries << [pkmn, b, s]
-      end
+    vault["Pokemon"].each do |pkmn_hash|
+      next if !pkmn_hash
+      # Convert hash to real Pokemon object for UI
+      pkmn = PokemonHash.hash_to_pokemon(pkmn_hash)
+      slot = pkmn_hash["Slot"] || 0
+      b = (slot / BOX_SIZE)
+      s = (slot % BOX_SIZE)
+      entries << [pkmn, b, s, slot]
     end
 
     if entries.empty?
@@ -222,7 +224,7 @@ module PokemonVault
 
     return nil if choice < 0 || choice >= entries.length
 
-    return entries[choice]   # [pkmn, box, slot]
+    return entries[choice]   # [pkmn, box, slot_in_box, global_slot]
   end
 
 end
@@ -234,13 +236,13 @@ def download_single_pokemon
   chosen = choose_pokemon_from_vault
   return if !chosen
 
-  pkmn, box, slot = chosen
+  pkmn, box, slot_in_box, global_slot = chosen
 
   return if !pbConfirmMessage(
     _INTL("Download {1} from the Pokémon Vault?", pkmn.name)
   )
 
-  removed = remove_pokemon(box, slot)
+  removed = remove_pokemon(global_slot)
   return if !removed
 
   # Attempt to store in PC
@@ -257,13 +259,22 @@ end
 
 def download_entire_box
   vault = load_vault
+  return if !vault || !vault["Pokemon"]
   box_choices = []
+  box_counts = {}
 
-  vault.each_with_index do |box, i|
-    count = box.compact.length
-    next if count == 0
+  vault["Pokemon"].each do |pkmn_hash|
+    next if !pkmn_hash
+    slot = pkmn_hash["Slot"] || 0
+    box_idx = slot / BOX_SIZE
+    box_counts[box_idx] ||= 0
+    box_counts[box_idx] += 1
+  end
+
+  box_counts.each do |i, count|
     box_choices << [i, count]
   end
+  box_choices.sort_by! { |b| b[0] }
 
   if box_choices.empty?
     pbMessage(_INTL("The Pokémon Vault is empty."))
@@ -283,20 +294,21 @@ def download_entire_box
   downloaded = 0
   skipped    = 0
 
-  vault[box_index].each_with_index do |pkmn, slot|
-    next if !pkmn
+  # Collect all Pokémon belonging to this box first to avoid mutation issues during iteration if needed
+  # Though here we are deleting by slot, which is safer.
+  pokemons_to_download = vault["Pokemon"].select { |p| p["Slot"] / BOX_SIZE == box_index }
 
+  pokemons_to_download.each do |pkmn_hash|
     # Attempt to store in PC
+    pkmn = PokemonHash.hash_to_pokemon(pkmn_hash)
     if add_to_pc(pkmn)
-      vault[box_index][slot] = nil
+      remove_pokemon(pkmn_hash["Slot"])
       downloaded += 1
     else
       skipped += 1
       break   # PC is full; stop downloading this box
     end
   end
-
-  save_vault(vault)
 
   pbMessage(
     _INTL("Downloaded {1} Pokémon.\nSkipped {2}.",

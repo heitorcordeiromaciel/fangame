@@ -45,10 +45,11 @@ module PokemonHash
           "UUID" => pkmn.cobblemon_uuid || [pkmn.personalID,pkmn.personalID,pkmn.personalID,pkmn.personalID],
           "Species" => "cobblemon:#{pkmn.species.to_s.downcase}",
           "FormId" => form_to_hash(pkmn.species, pkmn.form),
+          "Nickname" => pkmn.name,
           "TeraType" => tera_to_hash(pkmn.tera_type) || tera_to_hash(pkmn.types[0]),
           "DmaxLevel" => pkmn.dynamax_lvl,
           "GmaxFactor" => pkmn.gmax_factor,
-          "Tradeable" => pkmn.cannot_trade,
+          "Tradeable" => pkmn.cannot_trade || true,
           "PersistentData" => pkmn.persistent_data,
           "HealingTimer" => -1,
           "Evolutions" => { "pending" => [], "progress" => [] },
@@ -58,7 +59,7 @@ module PokemonHash
 					"Features" => pkmn.features,
           "HeldItemVisible" => true,
           "HeldItemDroppableByAI" => true,
-          "PokemonOriginalTrainerType" => "NPC",
+          "PokemonOriginalTrainerType" => pkmn.ot_type || "NPC",
           "PokemonOriginalTrainer" => pkmn.owner.name.to_s,
           "cobblemon:data_version" => 2,
           "Slot" => slot
@@ -70,13 +71,12 @@ module PokemonHash
     species_sym = hash["Species"].to_s.split(":").last.upcase.to_sym
     pkmn = Pokemon.new(species_sym, hash["Level"])
     speciesRawStr = hash["Species"].to_s.split(":").last
-    speciesStr = speciesRawStr[0].upcase
-    pkmn.name       = hash["Name"] || speciesStr
+    speciesStr = speciesRawStr.capitalize
+    pkmn.name       = hash["Nickname"] || speciesStr
     pkmn.gender     = pokemon_gender_from_hash(hash["Gender"])
     pkmn.shiny      = hash["Shiny"]
     pkmn.form       = hash_to_form(species_sym, hash["FormId"])
-    item_sym = hash["HeldItem"].to_s.split(":").last.upcase.to_sym
-    pkmn.item       = item_sym
+    pkmn.item       = nil
     pkmn.moves      = (hash["MoveSet"] || []).map do |m|
                         Pokemon::Move.new(m["MoveName"].upcase.to_sym)
                       end
@@ -106,14 +106,14 @@ module PokemonHash
     pkmn.exp        = hash["Experience"] || 0
     pkmn.hp         = hash["Health"] || 0
     tera_sym = hash["TeraType"].to_s.split(":").last.upcase.to_sym
-    pkmn.tera_type  = [tera_sym]
+    pkmn.tera_type  = tera_sym
     pkmn.gmax_factor = hash["GmaxFactor"]
     pkmn.dynamax_lvl = hash["DmaxLevel"]
     abilityHash = hash["Ability"]
     pkmn.ability_index = hash_to_ability(species_sym, abilityHash["AbilityName"])
     pkmn.poke_ball = ball_parser(hash["CaughtBall"])
-    pkmn.owner.name
-    
+    pkmn.owner.name = hash["PokemonOriginalTrainer"]
+    pkmn.ot_type = hash["PokemonOriginalTrainerType"]
     # Cobblemon Persistent data
     pkmn.cobblemon_uuid = hash["UUID"]
     pkmn.persistent_data = hash["PersistentData"]

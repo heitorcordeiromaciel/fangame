@@ -1,6 +1,6 @@
 module PokemonHash
 	
-		# Converts JSON form into valid Pokemon Essentials form	
+	# Converts JSON form into valid Pokemon Essentials form	
 	def self.hash_to_form(species, form)
 		case species
 		when :MEOWTH
@@ -306,7 +306,7 @@ module PokemonHash
 
 		when :DUDUNSPARCE
 			case form
-			when "three-segment" then 1
+			when "threesegment" then 1
 			else 0
 			end
 
@@ -382,6 +382,7 @@ module PokemonHash
 
 	# Converts Pokemon Essentials form into valid JSON form
 	def self.form_to_hash(species, formHash)
+		form = formHash
 		case species
 		when :ARON, :LAIRON, :AGGRON
 			"normal"
@@ -690,8 +691,8 @@ module PokemonHash
 
 		when :DUDUNSPARCE
 			case form
-			when 1 then "three-segment"
-			else "two-segment"
+			when 1 then "threesegment"
+			else "twosegment"
 			end
 
 		when :SINISTEA, :POLTEAGEIST
@@ -827,7 +828,7 @@ module PokemonHash
 	# Converts Pokeballs into JSON
 	def self.ball_to_hash(ball)
 		str = ball.to_s.downcase       
-		str = str.sub(/ball$/, '_ball')
+		str = str.sub(/ball$/, '_ball') unless str.include?("_ball")
 		"cobblemon:#{str}"
 	end
 
@@ -851,10 +852,10 @@ module PokemonHash
 	end
 
 	# Finds out if ball is valid and formats into symbol, Strange Ball for non-valid balls
+	VALID_BALLS = [:POKEBALL, :GREATBALL, :ULTRABALL, :MASTERBALL]
 	def self.ball_parser(ballHash)
-		VALID_BALLS = [:POKEBALL, :GREATBALL, :ULTRABALL, :MASTERBALL]
-		ball_sym = ballHash.to_s.split(":").last.upcase.to_sym
-		VALID_BALLS.include?(ball_sym) ? ball_sym : STRANGEBALL
-		return ball_sym
+		ball_str = ballHash.to_s.split(":").last.upcase.gsub("_", "")
+		ball_sym = ball_str.to_sym
+		return VALID_BALLS.include?(ball_sym) ? ball_sym : :STRANGEBALL
 	end
 end
