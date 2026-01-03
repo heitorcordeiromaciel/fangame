@@ -2,6 +2,8 @@ module PokemonHash
 
   def self.pokemon_to_hash(pkmn, slot = 0)
 		pkmnGender = pokemon_gender_to_hash(pkmn)
+		form_features_builder(pkmn)
+    uuid_saver(pkmn)
 		return nil unless pkmn
         {
           "BenchedMoves" => [],
@@ -75,7 +77,11 @@ module PokemonHash
     pkmn.name       = hash["Nickname"] || speciesStr
     pkmn.gender     = pokemon_gender_from_hash(hash["Gender"])
     pkmn.shiny      = hash["Shiny"]
-    pkmn.form       = hash_to_form(species_sym, hash["FormId"])
+    # Cobblemon Persistent data
+    pkmn.cobblemon_uuid = hash["UUID"]
+    pkmn.persistent_data = hash["PersistentData"]
+    pkmn.features = hash["Features"]
+    pkmn.form       = hash_to_form(species_sym, hash["FormId"], pkmn.features)
     pkmn.item       = nil
     pkmn.moves      = (hash["MoveSet"] || []).map do |m|
                         Pokemon::Move.new(m["MoveName"].upcase.to_sym)
@@ -114,11 +120,8 @@ module PokemonHash
     pkmn.poke_ball = ball_parser(hash["CaughtBall"])
     pkmn.owner.name = hash["PokemonOriginalTrainer"]
     pkmn.ot_type = hash["PokemonOriginalTrainerType"]
-    # Cobblemon Persistent data
-    pkmn.cobblemon_uuid = hash["UUID"]
-    pkmn.persistent_data = hash["PersistentData"]
-    pkmn.features = hash["Features"]
-
+    pkmn.personalID = hash.dig("PersistentData", "ESSENTIALSID") || (hash["UUID"].is_a?(Array) ? hash["UUID"][0] : 0)
+    
     pkmn
     return pkmn
   end

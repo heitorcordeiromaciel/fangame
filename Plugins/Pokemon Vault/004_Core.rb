@@ -72,6 +72,11 @@ module PokemonVault
   def storable_pokemon?(pkmn)
     return false if !pkmn
     return false if pkmn.egg?
+    
+    if pkmn.fused
+      pbMessage(_INTL("Fused Pokémon cannot be transferred into the Vault. Please de-fuse them first."))
+      return false
+    end
 
     species = pkmn.species_data
     return false if species.has_flag?("NotTradeable")
@@ -114,6 +119,13 @@ module PokemonVault
     # Find the Pokémon with the matching slot
     index = vault["Pokemon"].index { |p| p["Slot"] == slot }
     return nil unless index
+
+    # Safety check for fusions already in the vault
+    pkmn_hash = vault["Pokemon"][index]
+    if pkmn_hash["PersistentData"] && pkmn_hash["PersistentData"]["fusion_pokemon"]
+      pbMessage(_INTL("Fused Pokémon cannot be transferred out of the Vault. Please de-fuse them first."))
+      return nil
+    end
 
     pkmn_hash = vault["Pokemon"].delete_at(index)
     save_vault(vault)

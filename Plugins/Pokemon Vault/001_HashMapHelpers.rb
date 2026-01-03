@@ -1,7 +1,7 @@
 module PokemonHash
 	
 	# Converts JSON form into valid Pokemon Essentials form	
-	def self.hash_to_form(species, form)
+	def self.hash_to_form(species, form, features)
 		case species
 		when :MEOWTH
 			case form
@@ -120,7 +120,8 @@ module PokemonHash
 			end
 
 		when :VIVILLON
-			case form
+			wing_feature = features.find { |f| f.is_a?(Hash) && f.key?("vivillon_wings") }
+			case wing_feature ? wing_feature["vivillon_wings"] : nil
 			when "continental" then 1
 			when "elegant" then 2
 			when "garden" then 3
@@ -199,7 +200,17 @@ module PokemonHash
 			end
 
 		when :MINIOR
-			0
+			color_feature = features.find { |f| f.is_a?(Hash) && f.key?("core_color") }
+			case color_feature ? color_feature["core_color"] : nil
+			when "red" then 7
+			when "orange" then 8
+			when "yellow" then 9
+			when "green" then 10
+			when "blue" then 11
+			when "indigo" then 12
+			when "violet" then 13
+			else 0
+			end
 
 		when :NECROZMA
 			case form
@@ -258,9 +269,9 @@ module PokemonHash
 
 		when :TAUROS
 			case form
-			when "combat" then 1
-			when "blaze" then 2
-			when "aqua" then 3
+			when "paldeacombat" then 1
+			when "paldeablaze" then 2
+			when "paldeaaqua" then 3
 			else 0
 			end
 
@@ -311,7 +322,8 @@ module PokemonHash
 			end
 
 		when :SINISTEA, :POLTEAGEIST
-			case form
+			tea_type = features.find { |f| f.is_a?(Hash) && f.key?("tea_authenticity") }
+			case tea_type ? tea_type["tea_authenticity"] : nil
 			when "antique" then 1
 			else 0
 			end
@@ -584,7 +596,16 @@ module PokemonHash
 			end
 
 		when :MINIOR
-			"meteor"
+			case form
+			when 7 then "red"
+			when 8 then "orange"
+			when 9 then "yellow"
+			when 10 then "green"
+			when 11 then "blue"
+			when 12 then "indigo"
+			when 13 then "violet"
+			else "meteor"
+			end
 
 		when :NECROZMA
 			case form
@@ -643,9 +664,9 @@ module PokemonHash
 
 		when :TAUROS
 			case form
-			when 1 then "combat"
-			when 2 then "blaze"
-			when 3 then "aqua"
+			when 1 then "paldeacombat"
+			when 2 then "paldeablaze"
+			when 3 then "paldeaaqua"
 			else "normal"
 			end
 

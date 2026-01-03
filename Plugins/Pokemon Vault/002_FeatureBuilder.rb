@@ -1,93 +1,125 @@
 module PokemonHash
-  def self.feature_to_hash(feature, form)
-    case form
-    when :alola
-      {
-        "alolan" => 1
+  def self.form_features_builder(pkmn)
+    form_str = form_to_hash(pkmn.species, pkmn.form)
+    
+    case form_str
+    when "alola"
+      add_feature(pkmn, {
+        "alolan" => 1,
         "cobblemon:feature_id" => "alolan"
-      }
-    when :galar
-      {
-        "cobblemon:feature_id" => "galarian"
+      })
+    when "galar"
+      add_feature(pkmn, {
+        "cobblemon:feature_id" => "galarian",
         "galarian" => 1
-      }
-    when :hisui
-      {
-        "cobblemon:feature_id" => "hisuian"
+      })
+    when "hisui"
+      add_feature(pkmn, {
+        "cobblemon:feature_id" => "hisuian",
         "hisuian" => 1
-      }
+      })
     end
 
-    pkmn.features.push(feature_to_hash(pkmn.species, pkmn.form))
+    # Minior specific feature handling
+    if pkmn.species == :MINIOR
+      minior_colors = {
+        7 => "red", 8 => "orange", 9 => "yellow", 
+        10 => "green", 11 => "blue", 12 => "indigo", 13 => "violet"
+      }
+      
+      color = minior_colors[pkmn.form] || "red" # Form 0 or invalid fallback to red core
+      
+      add_feature(pkmn, {
+        "core_color" => color,
+        "cobblemon:feature_id" => "core_color"
+      })
+      
+      if pkmn.form == 0
+        add_feature(pkmn, {
+          "meteor_shield" => "meteor",
+          "cobblemon:feature_id" => "meteor_shield"
+        })
+      end
+    end
+
+    if pkmn.species == :VIVILLON
+      vivillon_wings = {
+        1 => "continental", 2 => "elegant", 3 => "garden", 
+        4 => "high-plains", 5 => "icy-snow", 6 => "jungle", 
+        7 => "marine", 8 => "meadow", 9 => "modern", 10 => "monsoon", 
+        11 => "ocean", 12 => "polar", 13 => "river", 14 => "sandstorm", 
+        15 => "savanna", 16 => "sun", 17 => "tundra", 18 => "fancy", 
+        19 => "poke-ball"
+      }
+
+      wings = vivillon_wings[pkmn.form] || "archipelago"
+      add_feature(pkmn, {
+        "cobblemon:feature_id" => "vivillon_wings",
+        "vivillon_wings" => wings
+      })
+      if pkmn.form == 0
+        add_feature(pkmn, {
+          "cobblemon:feature_id" => "vivillon_wings",
+          "vivillon_wings" => "archipelago"
+        })
+      end
+    end
+
+    if pkmn.species == :SINISTEA || pkmn.species == :POLTEAGEIST
+      tea_type = {
+        1 => "antique"
+      }
+
+      type = tea_type[pkmn.form] || "phony"
+      add_feature(pkmn, {
+        "cobblemon:feature_id" => "tea_authenticity",
+        "tea_authenticity" => type
+      })
+      if pkmn.form == 0
+        add_feature(pkmn, {
+          "cobblemon:feature_id" => "tea_authenticity",
+          "tea_authenticity" => "phony"
+        })
+      end
+    end
+
+    if pkmn.species == :TAUROS
+      bull_breed = {
+        1 => "combat",
+        2 => "blaze",
+        3 => "aqua"
+      }
+      breed = bull_breed[pkmn.form] || "normal"
+      add_feature(pkmn, {
+        "cobblemon:feature_id" => "bull_breed",
+        "bull_breed" => breed
+      })
+      if breed == "combat" || breed == "blaze" || breed == "aqua"
+        add_feature(pkmn, {
+          "cobblemon:feature_id" => "paldean",
+          "paldean" => 1
+        })
+      end
+      if pkmn.form == 0
+        add_feature(pkmn, {
+          "cobblemon:feature_id" => "paldean",
+          "paldean" => 0
+        })
+      end
+
+    end
     return pkmn.features
   end
 
-  def self.fusionHandler(pkmn)
-    pkmnGender = pokemon_gender_to_hash(pkmn)
-    return nil unless pkmn
-    {
-      "fusion_pokemon" => {
-        "HeldItemVisible" => 1,
-        "Tradeable" => pkmn.cannot_trade || true,
-        "PersistentData" => pkmn.persistent_data,
-        "Gender" => pkmnGender,
-        "HealingTimer" => -1,
-        "Friendship" => pkmn.happiness,
-        "GmaxFactor" => pkmn.gmax_factor,
-        "CaughtBall" => ball_to_hash(pkmn.poke_ball) || "cobblemon:poke_ball",
-        "ScaleModifier" => 1,
-        "Features" => pkmn.features,
-        "FormId" => pkmn.form,
-        "UUID" => pkmn.cobblemon_uuid || [pkmn.personalID,pkmn.personalID,pkmn.personalID,pkmn.personalID],
-        "Shiny" => pkmn.shiny?,
-        "Species" => "cobblemon:#{pkmn.species.to_s.downcase}",
-        "cobblemon:data_version" => 2,
-        "Ability" => {
-          "AbilityName" => get_ability_name(pkmn.ability),
-          "AbilityIndex" => get_ability_index(pkmn.species, pkmn.ability)
-        },
-        "Nature" => nature_to_hash(pkmn.nature) || "cobblemon:serious",
-        "BenchedMoves" => [],
-          "EVs" => {
-            "cobblemon:defence" => pkmn.ev[:DEFENSE] || 0,
-            "cobblemon:hp" => pkmn.ev[:HP] || 0,
-            "cobblemon:special_defence" => pkmn.ev[:SPECIAL_DEFENSE] || 0,
-            "cobblemon:attack" => pkmn.ev[:ATTACK] || 0,
-            "cobblemon:special_attack" => pkmn.ev[:SPECIAL_ATTACK] || 0,
-            "cobblemon:speed" => pkmn.ev[:SPEED] || 0
-          },
-        "PokemonOriginalTrainerType" => pkmn.ot_type || "NPC",
-        "Health" => pkmn.hp,
-        "TeraType" => tera_to_hash(pkmn.tera_type) || tera_to_hash(pkmn.types[0]),
-        "MoveSet" => pkmn.moves.compact.map do |m|
-          {
-            "MoveName" => m.id.to_s.downcase,
-            "MovePP" => m.pp || 0,
-            "RaisedPPStages" => 0
-          }
-        end,
-        "IVs" => {
-          "HyperTrained" => {},
-          "Base" => {
-            "cobblemon:special_attack" => pkmn.iv[:SPECIAL_ATTACK] || 0,
-            "cobblemon:defence" => pkmn.iv[:DEFENSE] || 0,
-            "cobblemon:attack" => pkmn.iv[:ATTACK] || 0,
-            "cobblemon:hp" => pkmn.iv[:HP] || 0,
-            "cobblemon:speed" => pkmn.iv[:SPEED] || 0,
-            "cobblemon:special_defence" => pkmn.iv[:SPECIAL_DEFENSE] || 0
-          }
-        },
-        "FaintedTimer" => -1,
-        "DmaxLevel" => pkmn.dynamax_lvl,
-        "HeldItemDroppableByAI" => 1,
-        "Evolutions" => {
-          "progress" => [],
-          "pending" => []
-        },
-        "PokemonOriginalTrainer" => pkmn.owner.name.to_s,
-        "Experience" => pkmn.exp || 0,
-        "Level" => pkmn.level
-      }
-    }
+  # Adds a feature to the pokemon's features array safely, preventing duplicates
+  def self.add_feature(pkmn, feature_data)
+    feature_id = feature_data["cobblemon:feature_id"]
+    return if pkmn.features.any? { |f| f["cobblemon:feature_id"] == feature_id }
+    pkmn.features.push(feature_data)
+  end
+
+  def self.uuid_saver(pkmn)
+    pkmn.persistent_data["ESSENTIALSID"] = pkmn.personalID
+    return pkmn.persistent_data
   end
 end
