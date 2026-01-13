@@ -72,9 +72,7 @@ module PokemonHash
     return nil unless hash
     species_sym = hash["Species"].to_s.split(":").last.upcase.to_sym
     pkmn = Pokemon.new(species_sym, hash["Level"])
-    speciesRawStr = hash["Species"].to_s.split(":").last
-    speciesStr = speciesRawStr.capitalize
-    pkmn.name       = hash["Nickname"] || speciesStr
+    pkmn.name       = hash["Nickname"] || nil
     pkmn.gender     = pokemon_gender_from_hash(hash["Gender"])
     pkmn.shiny      = hash["Shiny"]
     # Cobblemon Persistent data

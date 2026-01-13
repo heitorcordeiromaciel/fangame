@@ -3,7 +3,7 @@
 [001]   # Intro
 Name = Intro
 #-------------------------------
-[002]   # Route 1 Left
+[002]   # Jordmunn Village
 Name = Route 1
 Outdoor = true
 ShowArea = true
@@ -50,33 +50,34 @@ MapSize = 2,11
 Name = Battle Arena
 MapPosition = 0,4,15
 #-------------------------------
-[009]
+[009]   # Ranch
 Name = Cedolan City
 HealingSpot = 8,17,11
 MapPosition = 0,14,10
 #-------------------------------
-[010]
+[010]   # Obsidian Crucible
 Name = Cedolan City
 MapPosition = 0,13,10
 BattleBack = indoor3
 Environment = Rock
 Flags = DisableBoxLink,PowerSpot
 #-------------------------------
-[011]
+[011]   # Holheimr Cave
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[012]
+[012]   # Demo Map
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[013]
+[013]   # Demo House
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[014]
+[014]   # Dungeon
 Name = Cedolan City
 MapPosition = 0,13,10
+Dungeon = true
 #-------------------------------
 [015]
 Name = Cedolan City
