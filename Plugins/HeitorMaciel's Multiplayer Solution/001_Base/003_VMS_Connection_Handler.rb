@@ -65,7 +65,7 @@ module VMS
     return if $game_temp.vms[:socket].nil? # Not connected
     # Show ping
     if VMS::SHOW_PING
-      $game_temp.vms[:ping_log].push((VMS.ping * 500).round)
+      $game_temp.vms[:ping_log].push((VMS.ping * 1000).round)
       $game_temp.vms[:ping_log].shift if $game_temp.vms[:ping_log].size > 50
       ping = [$game_temp.vms[:ping_log].sum / $game_temp.vms[:ping_log].size, 0].max
       System.set_window_title(System.game_title + (ping != -1 ? " (#{ping}ms)" : ""))
@@ -74,6 +74,8 @@ module VMS
     begin
       # Send update message
       if VMS::TICK_RATE == 0 || Graphics.frame_count % (60 / VMS::TICK_RATE) == 0
+        # Store send time for ping calculation
+        $game_temp.vms[:ping_stamp] = Time.now
         send_data = VMS.generate_player_data
         own_player = VMS.get_self
         update_data = own_player.nil? ? send_data : send_data.reject do |key, value|
@@ -166,8 +168,6 @@ module VMS
         $game_temp.vms[:players][id] = VMS::Player.new(id, "", 0)
         player = $game_temp.vms[:players][id]
       end
-      # Update ping if this is the player
-      $game_temp.vms[:ping_stamp] = pl["heartbeat"] if is_self
       # Check if packet is new
       new_packet = pl["heartbeat"] <= player.heartbeat - VMS::ADDED_DELAY
       next if !VMS::HANDLE_MORE_PACKETS && new_packet
