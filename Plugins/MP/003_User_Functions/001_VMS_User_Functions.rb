@@ -22,7 +22,7 @@ module VMS
   # Usage: VMS.ping (returns the ping of the player in seconds)
   def self.ping
     return -1 if !VMS.is_connected? || VMS.get_self.nil?
-    return Time.now - $game_temp.vms[:ping_stamp]
+    return VMS.get_self.heartbeat - $game_temp.vms[:ping_stamp]
   end
 
   # Usage: VMS.sync_seed (syncs the seed with the server)
@@ -168,10 +168,10 @@ module VMS
     begin
       # Create temporary socket
       if VMS::USE_TCP
-        socket = TCPSocket.new(VMS::HOST, VMS::PORT)
+        socket = TCPSocket.new(VMS.target_host, VMS::PORT)
       else
         socket = UDPSocket.new
-        socket.connect(VMS::HOST, VMS::PORT)
+        socket.connect(VMS.target_host, VMS::PORT)
       end
       
       # Send list request

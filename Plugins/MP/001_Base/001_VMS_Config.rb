@@ -26,6 +26,13 @@ module VMS
 
   HOST = host
   PORT = port
+  
+  # The current target IP for connecting. Can be changed at runtime.
+  class << self
+    attr_accessor :target_host
+  end
+  @target_host = HOST
+
   # Whether or not to log messages to the console.
   LOG_TO_CONSOLE = true
   # Whether or not to show yourself from the server's perspective. This is useful for testing.
@@ -36,12 +43,14 @@ module VMS
   # ===========
   # Whether or not to use TCP instead of UDP. TCP is more reliable, but UDP is faster.
   USE_TCP = false
+  # The maximum number of players allowed in the integrated server.
+  MAX_PLAYERS = 4
   
   # ===========
   # Connection
   # ===========
   # How many times per second to send packets. (can't be higher than the server's tick rate) (set to 0 to disable)
-  TICK_RATE = 60
+  TICK_RATE = 30
   # Whether or not to handle more packets. If this is set to false you will only receive the latest packet, being faster but more snappy.
   HANDLE_MORE_PACKETS = true
   # This is the delay where packet recency bias will be offset. Meaning if HANDLE_MORE_PACKETS is false, you will receive the latest packet that was sent within this delay. (in seconds)
@@ -101,6 +110,17 @@ module VMS
   # ===========
   # Methods
   # ===========
+  # Mapping for integer-keyed serialization to reduce bandwidth
+  PACKET_KEYS = {
+    id: 1, heartbeat: 2, name: 3, map_id: 4, x: 5, y: 6, real_x: 7, real_y: 8,
+    trainer_type: 9, direction: 10, pattern: 11, graphic: 12, party: 13,
+    animation: 14, offset_x: 15, offset_y: 16, opacity: 17, stop_animation: 18,
+    rf_event: 19, jump_offset: 20, jumping_on_spot: 21, surfing: 22, diving: 23,
+    surf_base_coords: 24, state: 25, busy: 26, cluster_id: 27,
+    online_variables: 28, game_name: 29, game_version: 30
+  }
+  REVERSE_KEYS = PACKET_KEYS.invert
+
   # Usage: VMS.log("message", true) (logs a message to the console, with optional warning flag)
   def self.log(message="", warning=false)
     return unless LOG_TO_CONSOLE
