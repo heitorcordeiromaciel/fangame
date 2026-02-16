@@ -1,32 +1,28 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 # Route 1 (83) - Jordmunn Village (2)
-83,West,39,2,East,0
+83,W,39,2,E,0
 # Route 1 Water (3) - Jordmunn Village (2)
-3,South,0,2,North,0
+3,S,0,2,N,0
 # Route 1 Middle (4) - Jordmunn Village (2)
-4,West,0,2,East,11
+4,W,0,2,E,11
 # Route 1 middle trees (5) - Jordmunn Village (2)
-5,West,0,2,East,27
+5,W,0,2,E,27
 # Route 1 left trees (6) - Jordmunn Village (2)
-6,North,0,2,South,0
+6,N,0,2,S,0
 # Route 1 Water (3) - Route 1 (83)
-3,East,0,83,West,10
+3,E,0,83,W,10
 # Route 1 Middle (4) - Route 1 Water (3)
-4,West,0,3,East,40
+4,W,0,3,E,40
 # Route 1 middle trees (5) - Route 1 Water (3)
-5,West,0,3,East,56
+5,W,0,3,E,56
 # Route 1 Middle (4) - Route 1 (83)
-4,North,0,83,South,0
+4,N,0,83,S,0
 # Route 1 middle trees (5) - Route 1 Middle (4)
-5,North,0,4,South,0
+5,N,0,4,S,0
 # Route 1 left trees (6) - Route 1 Middle (4)
-6,North,50,4,South,0
+6,N,50,4,S,0
 # Route 1 left trees (6) - Route 1 middle trees (5)
-6,East,0,5,West,0
+6,E,0,5,W,0
 # Route 1 left trees (6) - Route 1 (83)
-6,East,0,83,West,66
-# Demo Route (33) - Solvheim Town (22)
-33,West,0,22,East,0
-# Demo Route (77) - Solvheim Town (22)
-77,North,0,22,South,34
+6,E,0,83,W,66

@@ -1,3 +1,4 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [SCORCHREFLEX]
 Name = Scorch Reflex
@@ -19,8 +20,8 @@ Category = Special
 Power = 90
 Accuracy = 100
 TotalPP = 10
-Priority = -3
 Target = NearOther
+Priority = -3
 FunctionCode = CollapseShot
 Flags = CanProtect,CanMirrorMove
 Description = Can only be used while asleep. The user switches out after attacking.

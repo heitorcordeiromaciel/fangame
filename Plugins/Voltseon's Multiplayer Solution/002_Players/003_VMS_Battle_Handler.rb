@@ -19,72 +19,61 @@ module VMS
       $game_temp.vms[:battle_type] = type
       
       # Party Selection Phase
-      local_indices = (0...$player.party.length).to_a
+      new_party = nil
       # Always show selection screen for ordering, unless party is empty (which shouldn't happen)
       if $player.party.length > 0
-        new_party = nil
         ruleset = PokemonRuleSet.new
-        ruleset.setNumber(size)
+        if size.nil?
+          ruleset.setNumberRange(1, 6)
+        else
+          ruleset.setNumber(size)
+        end
         ruleset.addPokemonRule(AblePokemonRestriction.new)
         pbFadeOutIn {
           scene = PokemonParty_Scene.new
           screen = PokemonPartyScreen.new(scene, $player.party)
           new_party = screen.pbPokemonMultipleEntryScreenEx(ruleset)
         }
-        if new_party
-          local_indices = []
-          new_party.each { |pkmn| local_indices.push($player.party.index(pkmn)) }
-        else
+        if !new_party
           $game_temp.vms[:state] = [:idle, nil]
           return
         end
       end
-      
-      # Sync selection
-      $game_temp.vms[:state] = [:battle_selection, player.id, local_indices]
+
+      # Sync selection - send the party array directly (no serialization)
+      $game_temp.vms[:state] = [:battle_selection, player.id, new_party]
       if !VMS.await_player_state(player, :battle_selection, _INTL("Waiting for {1} to select Pokémon...", player.name), true, true)
         $game_temp.vms[:state] = [:idle, nil]
         return
       end
-      opponent_indices = player.state[2]
-      
-      # Filter parties
-      full_opponent_party = VMS.update_party(player)
-      filtered_opponent_party = []
-      if opponent_indices.is_a?(Array)
-        opponent_indices.each do |i|
-          pkmn = full_opponent_party[i]
-          filtered_opponent_party.push(pkmn) if pkmn
-        end
+      # Receive the party array directly (no deserialization needed)
+      filtered_opponent_party = player.state[2]
+
+      # Validate opponent party
+      if filtered_opponent_party.nil? || !filtered_opponent_party.is_a?(Array) || filtered_opponent_party.empty?
+        VMS.message(_INTL("Unable to start battle - opponent has no valid Pokémon."))
+        $game_temp.vms[:state] = [:idle, nil]
+        return
       end
-      
-      old_party = $player.party.dup
-      filtered_local_party = []
-      local_indices.each do |i|
-        pkmn = $player.party[i]
-        filtered_local_party.push(pkmn) if pkmn
-      end
-      $player.party = filtered_local_party
-      
+
+      old_party = $player.party
+      $player.party = new_party if new_party
+
       trainer = NPCTrainer.new(player.name, player.trainer_type, 0)
-      # trainer.id = player.id # Removed to prevent trainer type ID conflicts
       trainer.party = filtered_opponent_party
-      
-      # Re-seed right before battle starts to prevent UI-induced drift
+
       srand($game_temp.vms[:seed])
-      
+
       TrainerBattle.start_core_VMS(trainer)
-      
-      # Restore party
+
       $player.party = old_party
+      $player.party.each { |pkmn| pkmn.heal if pkmn }
       
       $game_temp.vms[:battle_player] = nil
       $game_temp.vms[:battle_type] = nil
       $game_temp.vms[:state] = [:idle, nil]
       VMS.sync_seed
     rescue StandardError => e
-      VMS.log("An error occurred whilst battling: #{e.message}", true)
-      VMS.log(e.backtrace.join("\n"), true)
       VMS.message(_INTL("An error has occurred: {1}", e.message))
       $player.party = old_party if old_party
       $game_temp.vms[:state] = [:idle, nil]
@@ -118,17 +107,72 @@ class Battle
     @vms_random_calls = 0 if isPlayer # Reset counter for the new turn
     vms_pbCommandPhaseLoop(isPlayer)
     if VMS.is_connected? && isPlayer
-      picks = @choices.map do |choice|
-        next nil if choice.nil?
-        # @choices is an array of arrays: [type, index, move_object, target, item]
-        [choice[0], choice[1], nil, choice[3], choice[4]]
+      is_single = $game_temp.vms[:battle_type] != :double
+      battler_indices = is_single ? [0] : [0, 2]
+      picks = []
+      battler_indices.each do |idx|
+        choice = @choices[idx]
+        if choice.nil?
+          picks << nil
+        else
+          picks << [choice[0], choice[1], nil, choice[3], choice[4]]
+        end
       end
-      owner = pbGetOwnerIndexFromBattlerIndex(@battlers[0].index)
-      mega_idx = @megaEvolution[0][owner]
-      zmove_idx = @zMove[0][owner] rescue -1
-      dynamax_idx = @dynamax[0][owner] rescue -1
-      tera_idx = @terastallize[0][owner] rescue -1
-      $game_temp.vms[:state] = [:battle_command, $game_temp.vms[:state][1], @turnCount, picks, mega_idx, zmove_idx, dynamax_idx, tera_idx]
+
+      mega_idx_0 = -1
+      mega_idx_2 = -1
+      z_idx_0 = -1
+      z_idx_2 = -1
+      dyna_idx_0 = -1
+      dyna_idx_2 = -1
+      tera_idx_0 = -1
+      tera_idx_2 = -1
+
+      @battlers.each do |battler|
+        next if !battler || !pbOwnedByPlayer?(battler.index)
+        owner = pbGetOwnerIndexFromBattlerIndex(battler.index)
+        battler_idx = battler.index
+
+        if @megaEvolution[0][owner] >= 0 && @megaEvolution[0][owner] == battler_idx
+          if battler_idx == 0
+            mega_idx_0 = 0
+          elsif battler_idx == 2
+            mega_idx_2 = 2
+          end
+        end
+        begin
+          if @zMove[0][owner] >= 0 && @zMove[0][owner] == battler_idx
+            if battler_idx == 0
+              z_idx_0 = 0
+            elsif battler_idx == 2
+              z_idx_2 = 2
+            end
+          end
+        rescue
+        end
+        begin
+          if @dynamax[0][owner] >= 0 && @dynamax[0][owner] == battler_idx
+            if battler_idx == 0
+              dyna_idx_0 = 0
+            elsif battler_idx == 2
+              dyna_idx_2 = 2
+            end
+          end
+        rescue
+        end
+        begin
+          if @terastallize[0][owner] >= 0 && @terastallize[0][owner] == battler_idx
+            if battler_idx == 0
+              tera_idx_0 = 0
+            elsif battler_idx == 2
+              tera_idx_2 = 2
+            end
+          end
+        rescue
+        end
+      end
+
+      $game_temp.vms[:state] = [:battle_command, $game_temp.vms[:state][1], @turnCount, picks, mega_idx_0, mega_idx_2, z_idx_0, z_idx_2, dyna_idx_0, dyna_idx_2, tera_idx_0, tera_idx_2]
     end
   end
 
@@ -148,8 +192,6 @@ class Battle
     return ret
   end
 
-  # For choosing a replacement Pokémon when prompted in the middle of other
-  # things happening (U-turn, Baton Pass, in def pbEORSwitch).
   def pbSwitchInBetween(idxBattler, checkLaxOnly = false, canCancel = false)
     if !@controlPlayer && pbOwnedByPlayer?(idxBattler)
       newIndex = pbPartyScreen(idxBattler, checkLaxOnly, canCancel)
@@ -160,7 +202,6 @@ class Battle
   end
 
   class VMS_AI < AI
-    # Choosing a new switch in pokémon
     def pbDefaultChooseNewEnemy(idxBattler)
       set_up(idxBattler)
       player_name = $game_temp.vms[:state][1] ? VMS.get_player($game_temp.vms[:state][1])&.name : "Unknown"
@@ -182,10 +223,8 @@ class Battle
           return -1
         end
         if player.state&.length >= 4 && player.state[0] == :battle_new_switch
-          # player.state[2] is the battler index from the opponent's perspective
-          # If they are switching their battler 0, it's my battler 1.
-          # If they are switching their battler 2, it's my battler 3.
-          opp_idx = (idxBattler == 1) ? 0 : 2
+          is_single = $game_temp.vms[:battle_type] != :double
+          opp_idx = is_single ? 0 : ((idxBattler == 1) ? 0 : 2)
           if player.state[2] == opp_idx
             msgwindow.visible = false
             msgwindow.setText("")
@@ -204,16 +243,13 @@ class Battle
       end
     end
 
-    # Choose an action.
     def pbDefaultChooseEnemyCommand(idxBattler)
       set_up(idxBattler)
       ret = false
       player_info = $game_temp.vms[:battle_player]
       player_name = player_info.name
       msgwindow = @battle.scene.sprites["messageWindow"]
-      
-      # Turn Buffering: Check if we already have the command for this turn
-      # (The opponent might have sent it while we were still playing animations)
+
       loop do
         player = VMS.get_player(player_info.id)
         if player.nil?
@@ -230,7 +266,6 @@ class Battle
           msgwindow.setText("")
           return
         end
-        # Check if opponent has forfeited (state is :idle, meaning they left the battle)
         if player.state&.length >= 1 && player.state[0] == :idle
           msgwindow.visible = false
           msgwindow.setText("")
@@ -239,25 +274,24 @@ class Battle
           return
         end
 
-        # State validation: Ensure we are looking at a battle_command for the CURRENT or FUTURE turn
         if player.state&.length >= 3 && player.state[0] == :battle_command
           opp_turn = player.state[2]
-          
-          # If opponent is on the same turn, process it
+
           if opp_turn == @battle.turnCount
             msgwindow.visible = false
             msgwindow.setText("")
-            opp_idx = (idxBattler == 1) ? 0 : 2
-            if player.state.length >= 4 && player.state[3]&.length > opp_idx && player.state[3][opp_idx]&.length >= 1
-              case player.state[3][opp_idx][0]
+            is_single = $game_temp.vms[:battle_type] != :double
+            picks_idx = is_single ? 0 : ((idxBattler == 1) ? 0 : 1)
+            if player.state.length >= 4 && player.state[3]&.length > picks_idx && player.state[3][picks_idx]&.length >= 1
+              case player.state[3][picks_idx][0]
               when :SwitchOut
-                @battle.pbRegisterSwitch(idxBattler, player.state[3][opp_idx][1])
+                @battle.pbRegisterSwitch(idxBattler, player.state[3][picks_idx][1])
                 return
               when :UseItem
-                @battle.pbRegisterItem(idxBattler, player.state[3][opp_idx][1], player.state[3][opp_idx][2], player.state[3][opp_idx][3])
+                @battle.pbRegisterItem(idxBattler, player.state[3][picks_idx][1], player.state[3][picks_idx][2], player.state[3][picks_idx][3])
                 return
               when :UseMove
-                target = player.state[3][opp_idx][3]
+                target = player.state[3][picks_idx][3]
                 if @battle.pbSideSize(0) > 1 && target.is_a?(Integer) && target >= 0
                   target = case target
                            when 0 then 1
@@ -267,12 +301,41 @@ class Battle
                            else target
                            end
                 end
-                @battle.pbRegisterMove(idxBattler, player.state[3][opp_idx][1], false)
+                @battle.pbRegisterMove(idxBattler, player.state[3][picks_idx][1], false)
                 @battle.pbRegisterTarget(idxBattler, target)
-                @battle.pbRegisterMegaEvolution(idxBattler) if player.state.length > 4 && player.state[4] == opp_idx
-                @battle.pbRegisterZMove(idxBattler) if player.state.length > 5 && player.state[5] == opp_idx
-                @battle.pbRegisterDynamax(idxBattler) if player.state.length > 6 && player.state[6] == opp_idx
-                @battle.pbRegisterTerastallize(idxBattler) if player.state.length > 7 && player.state[7] == opp_idx
+                # New format: player.state[4-11] = [mega_0, mega_2, z_0, z_2, dyna_0, dyna_2, tera_0, tera_2]
+                # Their battler 0 (left) → our idxBattler 1, their battler 2 (right) → our idxBattler 3
+                if player.state.length >= 12
+                  mega_0 = player.state[4]
+                  mega_2 = player.state[5]
+                  z_0 = player.state[6]
+                  z_2 = player.state[7]
+                  dyna_0 = player.state[8]
+                  dyna_2 = player.state[9]
+                  tera_0 = player.state[10]
+                  tera_2 = player.state[11]
+
+                  # Map: their battler 0 (L) → our battler 1 (L), their battler 2 (R) → our battler 3 (R)
+                  if idxBattler == 1
+                    # Processing their battler 0 (their left = our left when facing them)
+                    @battle.pbRegisterMegaEvolution(idxBattler) if mega_0 == 0
+                    @battle.pbRegisterZMove(idxBattler) if z_0 == 0
+                    @battle.pbRegisterDynamax(idxBattler) if dyna_0 == 0
+                    if tera_0 == 0
+                      VMS.log("DEBUG: Registering Terastallize for idxBattler=#{idxBattler} (their battler 0)")
+                      @battle.pbRegisterTerastallize(idxBattler)
+                    end
+                  elsif idxBattler == 3
+                    # Processing their battler 2 (their right = our right when facing them)
+                    @battle.pbRegisterMegaEvolution(idxBattler) if mega_2 == 2
+                    @battle.pbRegisterZMove(idxBattler) if z_2 == 2
+                    @battle.pbRegisterDynamax(idxBattler) if dyna_2 == 2
+                    if tera_2 == 2
+                      VMS.log("DEBUG: Registering Terastallize for idxBattler=#{idxBattler} (their battler 2)")
+                      @battle.pbRegisterTerastallize(idxBattler)
+                    end
+                  end
+                end
                 return
               end
             end
@@ -299,7 +362,6 @@ end
 class TrainerBattle
   def self.start_core_VMS(*args)
     outcome_variable = $game_temp.battle_rules["outcomeVar"] || 1
-    can_lose         = $game_temp.battle_rules["canLose"] || false
     # Skip battle if the player has no able Pokémon, or if holding Ctrl in Debug mode
     if BattleCreationHelperMethods.skip_battle?
       return BattleCreationHelperMethods.skip_battle(outcome_variable, true)
@@ -321,23 +383,27 @@ class TrainerBattle
     battle.ally_items   = ally_items
     battle.items        = foe_items
     battle.internalBattle = false
-    # Set various other properties in the battle class
     setBattleRule("canLose")
+    setBattleRule("noExp")
+    setBattleRule("noMoney")
+    begin
+      setBattleRule("noBag")
+    rescue ArgumentError
+    end
     if $game_temp.vms[:battle_type] == :double
       setBattleRule("double")
     else
-      setBattleRule("#{foe_trainers.length}v#{foe_trainers.length}") if $game_temp.battle_rules["size"].nil?
+      setBattleRule("single") if $game_temp.battle_rules["size"].nil?
     end
+    can_lose = $game_temp.battle_rules["canLose"] || false
     BattleCreationHelperMethods.prepare_battle(battle)
     $game_temp.clear_battle_rules
-    # Perform the battle itself
     outcome = 0
     pbBattleAnimation(pbGetTrainerBattleBGM(foe_trainers), (battle.singleBattle?) ? 1 : 3, foe_trainers) do
       pbSceneStandby { outcome = battle.pbStartBattle }
       BattleCreationHelperMethods.after_battle(outcome, can_lose)
     end
     Input.update
-    # Save the result of the battle in a Game Variable (1 by default)
     BattleCreationHelperMethods.set_outcome(outcome, outcome_variable, true)
     return outcome
   end

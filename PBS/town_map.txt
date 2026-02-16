@@ -3,14 +3,14 @@
 [0]
 Name = Vallara
 Filename = vallaraMap.png
-Point = 6,9,Solvheim Town,
-Point = 6,11,Solvheim Woods,
-Point = 6,10,Solvheim Woods,
-Point = 6,12,Solvheim Woods,
-Point = 6,13,Route 1,
-Point = 6,14,Route 1,
-Point = 6,15,Route 1,
-Point = 5,15,Route 1,
-Point = 7,15,Route 1,
-Point = 8,15,Route 1,
-Point = 4,15,Virellia Town,
+Point = 6,9,Solvheim Town
+Point = 6,11,Solvheim Woods
+Point = 6,10,Solvheim Woods
+Point = 6,12,Solvheim Woods
+Point = 6,13,Route 1
+Point = 6,14,Route 1
+Point = 6,15,Route 1
+Point = 5,15,Route 1
+Point = 7,15,Route 1
+Point = 8,15,Route 1
+Point = 4,15,Virellia Town

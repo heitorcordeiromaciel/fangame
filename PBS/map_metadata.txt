@@ -50,10 +50,13 @@ MapSize = 2,11
 Name = Battle Arena
 MapPosition = 0,4,15
 #-------------------------------
-[009]   # Ranch
-Name = Cedolan City
-HealingSpot = 8,17,11
+[009]   # Demo Arena
+Name = Demo Arena
+HealingSpot = 9,24,8
 MapPosition = 0,14,10
+BattleBack = Dojo5
+Environment = None
+Flags = PowerSpot
 #-------------------------------
 [010]   # Obsidian Crucible
 Name = Cedolan City
@@ -74,7 +77,7 @@ MapPosition = 0,14,10
 Name = Cedolan City
 MapPosition = 0,14,10
 #-------------------------------
-[014]   # Dungeon
+[014]
 Name = Cedolan City
 MapPosition = 0,13,10
 Dungeon = true
@@ -169,7 +172,7 @@ MapPosition = 0,14,6
 BattleBack = field
 MapSize = 2,1101
 #-------------------------------
-[033]   # Demo Route
+[033]
 Name = Route 1
 Outdoor = true
 ShowArea = true
@@ -432,7 +435,7 @@ ShowArea = true
 Bicycle = true
 WildBattleBGM = Battle wild
 #-------------------------------
-[077]   # Demo Route
+[077]
 Name = Route 1
 Outdoor = true
 Bicycle = true

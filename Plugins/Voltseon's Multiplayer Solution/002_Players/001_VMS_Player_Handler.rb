@@ -191,12 +191,15 @@ module VMS
         # Check if a battle would be possible
         battle_possible = false
         $player.party.each do |pkmn|
-          battle_possible = true if pkmn.able?
+          battle_possible = true if pkmn && pkmn.able?
         end
         if battle_possible
           battle_possible = false
-          VMS.update_party(player).each do |pkmn|
-            battle_possible = true if pkmn.able?
+          opponent_party = VMS.update_party(player)
+          if opponent_party && opponent_party.is_a?(Array)
+            opponent_party.each do |pkmn|
+              battle_possible = true if pkmn && pkmn.able?
+            end
           end
         end
         if !battle_possible
@@ -211,16 +214,28 @@ module VMS
         else next
         end
         # Select party size
-        size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6]
+        size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6, _INTL("No Limit")] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6, _INTL("No Limit")]
         size_choice = VMS.message(VMS::SELECT_PARTY_SIZE_MESSAGE, size_choices + [_INTL("Cancel")])
         if size_choice == size_choices.length
           next
         end
-        size = (type == :single) ? (size_choice == 0 ? 3 : 6) : (size_choice == 0 ? 4 : 6)
+        if size_choice == 2 # No Limit
+          size = nil
+        else
+          size = (type == :single) ? (size_choice == 0 ? 3 : 6) : (size_choice == 0 ? 4 : 6)
+        end
         # Validate party size
-        if $player.able_pokemon_count < size || VMS.update_party(player).count { |pkmn| pkmn.able? } < size
-          VMS.message(VMS::NOT_ENOUGH_POKEMON_MESSAGE)
-          next
+        if size
+          if $player.able_pokemon_count < size || VMS.update_party(player).count { |pkmn| pkmn.able? } < size
+            VMS.message(VMS::NOT_ENOUGH_POKEMON_MESSAGE)
+            next
+          end
+        else
+          # For No Limit, just check if they have at least 1 able pokemon
+          if $player.able_pokemon_count < 1 || VMS.update_party(player).count { |pkmn| pkmn.able? } < 1
+            VMS.message(VMS::NOT_ENOUGH_POKEMON_MESSAGE)
+            next
+          end
         end
         # Set state to battle with player
         battle_seed = rand(1000000...9999999)
@@ -340,14 +355,11 @@ module VMS
     return false
   end
 
-  # Usage: VMS.update_party(player #<VMS::Player>) (updates the player's party)
+  # Usage: VMS.update_party(player #<VMS::Player>) (returns the player's party)
   def self.update_party(player)
-    new_party = []
-    player.party.each do |pkmn|
-      new_party.push(pkmn.is_a?(::Pokemon) ? pkmn : VMS.dehash_pokemon(pkmn))
-    end
-    player.party = new_party
-    return player.party
+    # Party is automatically deserialized in VMS::Player.update method
+    # This method now just returns the party directly
+    return player.party || []
   end
 
   # Usage: VMS.sync_animations(player #<VMS::Player>) (syncs the player's animations)

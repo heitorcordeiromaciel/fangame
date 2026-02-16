@@ -1,10 +1,19 @@
 module VMS
   # ===========
-  # Debug 
+  # Debug
   # ===========
+
+  # If true, the menu will show "Local Play" and "Online Play" options.
+  # If false, only integrated server (local play) options will be available.
+  USE_EXTERNAL_SERVER = false
+
+  # External server connection settings (used when "Online Play" is selected)
+  EXTERNALHOST = "127.0.0.1"
+  EXTERNALPORT = 12345
 
   # Default port for hosting, integrated server is always hosted on 0.0.0.0:PORT.
   PORT = 25565
+
   # The current target IP for connecting. Can be changed at runtime.
   class << self
     attr_accessor :target_host

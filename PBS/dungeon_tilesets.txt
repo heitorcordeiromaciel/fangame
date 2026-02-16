@@ -27,7 +27,7 @@ LargeVoidTiles = true
 LargeWallTiles = true
 ThinNorthWallOffset = -8
 #-------------------------------
-[30]   # Dungeon cave Gen 4
+[30]   # Dungeon Cave Gen 4
 Autotile = 1,floor_patch
 Tile = 40,void
 Tile = 41,void_decoration

@@ -1,16 +1,22 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
 [DYNITEORE]
 Name = Dynite Ore
 NamePlural = Dynite Ores
 Pocket = 1
+Price = 0
 Description = A mysterious ore left behind by a Dynamax pokemon, something could happen if you give it to a collector.
+#-------------------------------
 [BOTTLECAP]
 Name = Silver Bottle Cap
 NamePlural = Silver Bottle Caps
 Pocket = 1
-Description = A lovely silver bottle cap. Certain people are delighted to be given one of these. 
+Price = 0
+Description = A lovely silver bottle cap. Certain people are delighted to be given one of these.
+#-------------------------------
 [GOLDBOTTLECAP]
 Name = Gold Bottle Cap
 NamePlural = Gold Bottle Caps
 Pocket = 1
-Description = A lovely gold bottle cap, which is even rarer than a silver bottle cap. Certain people are delighted to be given one of these. 
-
+Price = 0
+Description = A lovely gold bottle cap, which is even rarer than a silver bottle cap. Certain people are delighted to be given one of these.

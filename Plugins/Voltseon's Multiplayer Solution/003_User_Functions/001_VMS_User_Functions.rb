@@ -166,12 +166,15 @@ module VMS
   # Usage: VMS.get_cluster_list (requests and returns a list of available clusters from the server)
   def self.get_cluster_list
     begin
+      # Determine connection parameters based on runtime server type
+      host = $game_temp.vms[:using_external_server] ? VMS::EXTERNALHOST : VMS.target_host
+      port = $game_temp.vms[:using_external_server] ? VMS::EXTERNALPORT : VMS::PORT
       # Create temporary socket
       if VMS::USE_TCP
-        socket = TCPSocket.new(VMS.target_host, VMS::PORT)
+        socket = TCPSocket.new(host, port)
       else
         socket = UDPSocket.new
-        socket.connect(VMS.target_host, VMS::PORT)
+        socket.connect(host, port)
       end
       
       # Send list request
