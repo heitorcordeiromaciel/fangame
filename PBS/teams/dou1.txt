@@ -1,0 +1,53 @@
+Flareon @ Toxic Orb
+Ability: Guts
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Flare Blitz
+- Superpower
+- 
+- Body Slam
+
+Mamoswine @ Assault Vest
+Ability: Thick Fat
+EVs: 170 HP / 252 Atk / 38 SpD / 48 Spe
+Adamant Nature
+- Ice Shard
+- Earthquake
+- Rock Slide
+- Icicle Crash
+
+Sableye @ Leftovers
+Ability: Prankster
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Fake Out
+- Will-O-Wisp
+- Night Shade
+- Foul Play
+
+Meloetta @ Sitrus Berry
+Ability: Serene Grace
+EVs: 252 HP / 252 SpA / 4 SpD
+Quiet Nature
+- Trick Room
+- Hyper Voice
+- Thunderbolt
+- Psychic
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 100 Atk / 252 Def / 156 SpD
+Brave Nature
+- Reflect
+- Trick Room
+- Earth Power
+- Psychic
+
+Decidueye @ Decidium Z
+Ability: Overgrow
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Spirit Shackle
+- Leaf Blade
+- Sucker Punch
+- Brave Bird

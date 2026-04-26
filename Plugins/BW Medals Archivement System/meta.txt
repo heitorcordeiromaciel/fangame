@@ -1,4 +1,0 @@
-Name         = BW Medals / Archivement System
-Version      = 1.0
-Credits      = Sonicover
-Essentials   = 21.1

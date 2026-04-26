@@ -1,0 +1,11 @@
+# Singles team pool — one filename per line (from the teams/ folder)
+ou0.txt
+ou1.txt
+ou2.txt
+ou3.txt
+ou4.txt
+ou5.txt
+ou6.txt
+ou7.txt
+ou8.txt
+ou9.txt

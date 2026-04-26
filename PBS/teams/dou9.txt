@@ -1,0 +1,53 @@
+Hydreigon @ Life Orb
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Draco Meteor
+- Dark Pulse
+- Protect
+- Fire Blast
+
+Pangoro @ Assault Vest
+Ability: Iron Fist
+EVs: 252 HP / 252 Atk / 4 Def
+Brave Nature
+- Knock Off
+- Hammer Arm
+- Parting Shot
+- Zen Headbutt
+
+Lurantis @ Life Orb
+Ability: Contrary
+EVs: 248 HP / 252 SpA / 8 SpD
+Quiet Nature
+- Leaf Storm
+- Protect
+- Giga Drain
+- Synthesis
+
+Ninetales-Alola @ Light Clay
+Ability: Snow Warning
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Blizzard
+- Dazzling Gleam
+- Aurora Veil
+- Freeze-Dry
+
+Goodra @ Assault Vest
+Ability: Sap Sipper
+EVs: 240 HP / 252 SpD / 16 Spe
+Modest Nature
+- Sludge Bomb
+- Fire Blast
+- Dragon Pulse
+- Draco Meteor
+
+Garchomp @ Garchompite
+Ability: Sand Force
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Earthquake
+- Poison Jab
+- Rock Slide
+- Protect

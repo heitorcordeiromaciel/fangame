@@ -1,0 +1,53 @@
+Crustle @ Mental Herb
+Ability: Sturdy
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Stone Edge
+- Knock Off
+- Stealth Rock
+- Earthquake
+
+Luxray @ Flame Orb
+Ability: Guts
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Ice Fang
+- Wild Charge
+- Superpower
+- Fire Fang
+
+Toxicroak @ Black Sludge
+Ability: Dry Skin
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Gunk Shot
+- Drain Punch
+- Sucker Punch
+
+Aerodactyl @ Aerodactylite
+Ability: Tough Claws
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Edge
+- Aerial Ace
+- Ice Fang
+- Earthquake
+
+Haxorus @ Choice Scarf
+Ability: Mold Breaker
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Poison Jab
+- Earthquake
+- Dragon Dance
+- Outrage
+
+Swellow @ Choice Specs
+Ability: Scrappy
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Boomburst
+- U-turn
+- Hurricane
+- Heat Wave

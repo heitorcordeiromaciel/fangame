@@ -1,0 +1,6 @@
+#-------------------------------
+[PASTEBATTLE_NPC]
+Name = Battle Maniac
+BaseMoney = 0
+SkillLevel = 100
+#-------------------------------

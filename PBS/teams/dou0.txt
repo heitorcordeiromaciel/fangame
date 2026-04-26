@@ -1,0 +1,53 @@
+Breloom @ Focus Sash
+Ability: Technician
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Spore
+- Mach Punch
+- Bullet Seed
+- Swords Dance
+
+Hitmontop @ Sitrus Berry
+Ability: Intimidate
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Fake Out
+- Close Combat
+- Wide Guard
+- Feint
+
+Bisharp @ Life Orb
+Ability: Defiant
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Iron Head
+- Knock Off
+- Sucker Punch
+- Swords Dance
+
+Electivire @ Life Orb
+Ability: Motor Drive
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Ice Punch
+- Earthquake
+- Wild Charge
+- Thunder Punch
+
+Cradily @ Assault Vest
+Ability: Storm Drain
+EVs: 248 HP / 252 SpA / 8 SpD
+Quiet Nature
+- Ancient Power
+- Giga Drain
+- Earth Power
+- Recover
+
+Genesect @ Choice Scarf
+Ability: Download
+EVs: 252 Atk / 64 SpA / 192 Spe
+Naive Nature
+- Iron Head
+- Ice Beam
+- U-turn
+- Flamethrower

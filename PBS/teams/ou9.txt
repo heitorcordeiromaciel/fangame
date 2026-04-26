@@ -1,0 +1,53 @@
+Golem-Alola @ Focus Sash
+Ability: Galvanize
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Stone Edge
+- Earthquake
+- Explosion
+- Wild Charge
+
+Tyrantrum @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Head Smash
+- Earthquake
+- Outrage
+- Sleep Talk
+
+Incineroar @ Choice Band
+Ability: Intimidate
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Darkest Lariat
+- Earthquake
+- Flare Blitz
+- U-turn
+
+Passimian @ Choice Scarf
+Ability: Receiver
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Close Combat
+- Iron Head
+- U-turn
+- Earthquake
+
+Cradily @ Leftovers
+Ability: Storm Drain
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Seed Bomb
+- Stealth Rock
+- Stone Edge
+- Giga Drain
+
+Tauros @ Life Orb
+Ability: Sheer Force
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Rock Climb
+- Earthquake
+- Wild Charge
+- Ice Beam

@@ -1,0 +1,53 @@
+Ninetales @ Heat Rock
+Ability: Drought
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Heat Wave
+- Solar Beam
+- Protect
+- Will-O-Wisp
+
+Manaphy @ Leftovers
+Ability: Hydration
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Tail Glow
+- Surf
+- Scald
+- Ice Beam
+
+Lycanroc-Midnight @ Choice Scarf
+Ability: No Guard
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Edge
+- Crunch
+- Rock Slide
+- Swords Dance
+
+Lurantis @ Life Orb
+Ability: Contrary
+EVs: 248 HP / 252 SpA / 8 SpD
+Quiet Nature
+- Leaf Storm
+- Protect
+- Giga Drain
+- Leech Life
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Toxic
+- Stealth Rock
+- Thunder Wave
+- Seismic Toss
+
+Spiritomb @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 128 Def / 130 SpD
+Relaxed Nature
+- Will-O-Wisp
+- Calm Mind
+- Snatch
+- Shadow Ball

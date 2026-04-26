@@ -1,0 +1,53 @@
+Jolteon @ Life Orb
+Ability: Volt Absorb
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Volt Switch
+- Hidden Power Ice
+- Shadow Ball
+- Thunderbolt
+
+Araquanid @ Assault Vest
+Ability: Water Bubble
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Leech Life
+- Liquidation
+- Poison Jab
+- Sleep Talk
+
+Goodra @ Assault Vest
+Ability: Sap Sipper
+EVs: 248 HP / 252 SpA / 8 SpD
+Modest Nature
+- Sludge Bomb
+- Flamethrower
+- Fire Blast
+- Draco Meteor
+
+Landorus-Therian @ Rockium Z
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Swords Dance
+- Stone Edge
+- Stealth Rock
+
+Tapu Fini @ Leftovers
+Ability: Misty Surge
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Defog
+- Moonblast
+- Taunt
+- Nature's Madness
+
+Scrafty @ Leftovers
+Ability: Shed Skin
+EVs: 176 HP / 28 Atk / 100 Def / 200 SpD
+Careful Nature
+- High Jump Kick
+- Dragon Dance
+- Drain Punch
+- Bulk Up

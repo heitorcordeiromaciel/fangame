@@ -1,8 +1,0 @@
-﻿#-------------------------------
-[MEDALBOX]
-Name = Medal Box
-NamePlural = Medal Boxes
-Pocket = 8
-Price = 0
-Flags = KeyItem
-Description = A box-shaped machine that stores Medals and Medal information.

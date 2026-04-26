@@ -1,4 +1,0 @@
-Name       = Daily Word Minigame
-Version    = 1.0
-Essentials = 20.1,21.1
-Credits    = wrigty12

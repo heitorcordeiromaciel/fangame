@@ -523,7 +523,7 @@ Name = Big Nugget
 NamePlural = Big Nuggets
 Pocket = 1
 Price = 40000
-Flags = Fling_30
+Flags = Fling_130
 Description = A big nugget of pure gold that gives off a lustrous gleam. A maniac will buy it for a high price.
 #-------------------------------
 [HEARTSCALE]
@@ -1173,7 +1173,6 @@ NamePlural = Adrenaline Orbs
 Pocket = 1
 Price = 300
 BPPrice = 10
-BattleUse = Direct
 Flags = Fling_30
 Description = An item to be held by a Pokémon. It boosts Speed when intimidated. It can be used only once.
 #-------------------------------

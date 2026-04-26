@@ -1,0 +1,53 @@
+Diancie @ Focus Sash
+Ability: Clear Body
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+- Diamond Storm
+- Explosion
+- Trick Room
+- Stealth Rock
+
+Golurk @ Leftovers
+Ability: No Guard
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Ice Punch
+- Dynamic Punch
+- Earthquake
+- Shadow Punch
+
+Latias @ Soul Dew
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Draco Meteor
+- Defog
+- Psyshock
+- Healing Wish
+
+Minior @ White Herb
+Ability: Shields Down
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Shell Smash
+- Acrobatics
+- Stone Edge
+
+Flygon @ Lum Berry
+Ability: Levitate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Earthquake
+- Fire Punch
+- U-turn
+
+Clefable @ Leftovers
+Ability: Unaware
+EVs: 248 HP / 252 Def / 8 SpD
+Bold Nature
+- Calm Mind
+- Moonblast
+- Wish
+- Heal Bell

@@ -1,0 +1,53 @@
+Celesteela @ Leftovers
+Ability: Beast Boost
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+- Leech Seed
+- Heavy Slam
+- Protect
+- Flash Cannon
+
+Jirachi @ Safety Goggles
+Ability: Serene Grace
+EVs: 252 HP / 92 Def / 164 SpD
+Impish Nature
+- Iron Head
+- Protect
+- Follow Me
+- Trick Room
+
+Tapu Koko @ Life Orb
+Ability: Electric Surge
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Dazzling Gleam
+- Protect
+- Thunderbolt
+- Volt Switch
+
+Charizard @ Charizardite Y
+Ability: Drought
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Heat Wave
+- Protect
+- Solar Beam
+- Air Slash
+
+Landorus-Therian @ Choice Scarf
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- U-turn
+- Earthquake
+- Rock Slide
+- Knock Off
+
+Salamence @ Life Orb
+Ability: Intimidate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Fire Blast
+- Hydro Pump
+- Draco Meteor
+- Protect

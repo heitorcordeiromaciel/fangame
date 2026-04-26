@@ -1,0 +1,53 @@
+Tentacruel @ Black Sludge
+Ability: Liquid Ooze
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Toxic Spikes
+- Rapid Spin
+- Scald
+- Acid Spray
+
+Krookodile @ Choice Scarf
+Ability: Moxie
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Earthquake
+- Knock Off
+- Stealth Rock
+- Stone Edge
+
+Eelektross @ Assault Vest
+Ability: Levitate
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+- Giga Drain
+- Flamethrower
+- Volt Switch
+- Acid Spray
+
+Whimsicott @ Leftovers
+Ability: Prankster
+EVs: 248 HP / 252 Def / 8 Spe
+Bold Nature
+- Encore
+- Moonblast
+- Leech Seed
+- Substitute
+
+Raticate-Alola @ Life Orb
+Ability: Hustle
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Swords Dance
+- Crunch
+- Sucker Punch
+- Frustration
+
+Granbull @ Leftovers
+Ability: Intimidate
+EVs: 248 HP / 8 Atk / 252 Def
+Impish Nature
+- Play Rough
+- Earthquake
+- Heal Bell
+- Roar

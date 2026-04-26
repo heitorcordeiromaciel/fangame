@@ -1,0 +1,53 @@
+Smeargle @ Focus Sash
+Ability: Own Tempo
+EVs: 252 HP / 4 SpD / 252 Spe
+Timid Nature
+- Sticky Web
+- Stealth Rock
+- Spore
+- Taunt
+
+Raichu-Alola @ Life Orb
+Ability: Surge Surfer
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Psychic
+- Surf
+- Thunderbolt
+- Focus Blast
+
+Silvally-Water @ Water Memory
+Ability: RKS System
+EVs: 4 HP / 252 SpA / 252 SpD
+Sassy Nature
+- Surf
+- Thunderbolt
+- Thunder Wave
+- Crunch
+
+Celesteela @ Leftovers
+Ability: Beast Boost
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Leech Seed
+- Toxic
+- Heavy Slam
+- Protect
+
+Haxorus @ Choice Scarf
+Ability: Mold Breaker
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Poison Jab
+- Earthquake
+- Dragon Claw
+- Outrage
+
+Dusknoir @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Will-O-Wisp
+- Pursuit
+- Pain Split
+- Ice Punch

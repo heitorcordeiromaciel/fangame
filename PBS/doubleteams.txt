@@ -1,0 +1,12 @@
+# Doubles team pool — one filename per line (from the teams/ folder)
+zoroark-hisui.txt
+dou0.txt
+dou1.txt
+dou2.txt
+dou3.txt
+dou4.txt
+dou5.txt
+dou6.txt
+dou7.txt
+dou8.txt
+dou9.txt

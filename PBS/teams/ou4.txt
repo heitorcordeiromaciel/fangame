@@ -1,0 +1,53 @@
+Mandibuzz @ Rocky Helmet
+Ability: Overcoat
+EVs: 248 HP / 252 Def / 8 SpD
+Impish Nature
+- Defog
+- Roost
+- Foul Play
+- Taunt
+
+Xurkitree @ Choice Scarf
+Ability: Beast Boost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Thunderbolt
+- Hidden Power Ice
+- Energy Ball
+- Volt Switch
+
+Xatu @ Leftovers
+Ability: Magic Bounce
+EVs: 248 HP / 8 SpA / 252 Spe
+Timid Nature
+- Roost
+- U-turn
+- Psychic
+- Trick
+
+Silvally-Steel @ Steel Memory
+Ability: RKS System
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Ice Beam
+- Flamethrower
+- Thunder Wave
+- Flash Cannon
+
+Zygarde @ Choice Band
+Ability: Aura Break
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Thousand Arrows
+- Outrage
+- Extreme Speed
+- Toxic
+
+Necrozma @ Leftovers
+Ability: Prism Armor
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+- Calm Mind
+- Stealth Rock
+- Psychic
+- Stored Power

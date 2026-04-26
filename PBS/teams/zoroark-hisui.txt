@@ -1,0 +1,64 @@
+Zoroark-Hisui @ Focus Sash
+Ability: Illusion
+Shiny: Yes
+Tera Type: Normal
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Bitter Malice
+- Icy Wind
+- Taunt
+- Helping Hand
+
+Whimsicott @ Covert Cloak
+Ability: Prankster
+Tera Type: Grass
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Tailwind
+- Moonblast
+- Helping Hand
+- Encore
+
+Scrafty @ Assault Vest
+Ability: Intimidate
+Tera Type: Dark
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Poison Jab
+- Drain Punch
+- Fake Out
+- Knock Off
+
+Skeledirge @ Safety Goggles
+Ability: Unaware
+Tera Type: Fire
+EVs: 248 HP / 252 SpA / 8 SpD
+Modest Nature
+IVs: 0 Atk
+- Torch Song
+- Heat Wave
+- Earth Power
+- Protect
+
+Moltres-Galar @ Black Glasses
+Ability: Berserk
+Tera Type: Dark
+EVs: 216 HP / 252 SpA / 40 Spe
+Modest Nature
+IVs: 0 Atk
+- Fiery Wrath
+- Snarl
+- Tailwind
+- Protect
+
+Garchomp @ Garchompite
+Ability: Rough Skin
+Tera Type: Steel
+EVs: 232 HP / 252 Atk / 24 Spe
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Dragon Claw
+- Protect

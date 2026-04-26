@@ -1,0 +1,53 @@
+Jirachi @ Safety Goggles
+Ability: Serene Grace
+EVs: 252 HP / 92 Def / 164 SpD
+Impish Nature
+- Iron Head
+- Protect
+- Follow Me
+- Trick Room
+
+Landorus-Therian @ Assault Vest
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- U-turn
+- Earthquake
+- Rock Slide
+- Knock Off
+
+Tapu Koko @ Life Orb
+Ability: Electric Surge
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Dazzling Gleam
+- Protect
+- Thunderbolt
+- Volt Switch
+
+Rotom-Wash @ Sitrus Berry
+Ability: Levitate
+EVs: 248 HP / 8 SpA / 252 SpD
+Calm Nature
+- Hydro Pump
+- Thunderbolt
+- Volt Switch
+- Protect
+
+Tapu Lele @ Life Orb
+Ability: Psychic Surge
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Moonblast
+- Psychic
+- Dazzling Gleam
+- Thunderbolt
+
+Kyurem-Black @ Leftovers
+Ability: Teravolt
+EVs: 108 HP / 252 SpA / 148 Spe
+Modest Nature
+- Ice Beam
+- Protect
+- Substitute
+- Dragon Claw

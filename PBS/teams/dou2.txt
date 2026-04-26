@@ -1,0 +1,53 @@
+Trumbeak @ Focus Sash
+Ability: Skill Link
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rock Blast
+- Bullet Seed
+- Roost
+- U-turn
+
+Conkeldurr @ Assault Vest
+Ability: Guts
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Drain Punch
+- Mach Punch
+- Ice Punch
+- Knock Off
+
+Spiritomb @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 128 Def / 130 SpD
+Relaxed Nature
+- Will-O-Wisp
+- Calm Mind
+- Shadow Ball
+- Destiny Bond
+
+Zygarde @ Leftovers
+Ability: Aura Break
+EVs: 188 HP / 252 Atk / 68 Spe
+Adamant Nature
+- Dragon Dance
+- Thousand Arrows
+- Protect
+- Extreme Speed
+
+Rotom-Wash @ Sitrus Berry
+Ability: Levitate
+EVs: 248 HP / 8 SpA / 252 SpD
+Calm Nature
+- Hydro Pump
+- Thunderbolt
+- Will-O-Wisp
+- Volt Switch
+
+Golduck @ Assault Vest
+Ability: Swift Swim
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+- Ice Beam
+- Scald
+- Hydro Pump
+- Protect

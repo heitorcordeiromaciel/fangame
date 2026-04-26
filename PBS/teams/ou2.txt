@@ -1,0 +1,53 @@
+Kingler @ Focus Sash
+Ability: Sheer Force
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Crabhammer
+- Knock Off
+- Superpower
+- Rock Slide
+
+Pyukumuku @ Darkinium Z
+Ability: Unaware
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Toxic
+- Baton Pass
+- Recover
+- Soak
+
+Silvally-Steel @ Steel Memory
+Ability: RKS System
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Thunder Wave
+- Flash Cannon
+- Parting Shot
+- Thunderbolt
+
+Swoobat @ Psychium Z
+Ability: Simple
+EVs: 248 HP / 12 Def / 248 Spe
+Timid Nature
+- Roost
+- Calm Mind
+- Stored Power
+- Reflect
+
+Raichu @ Life Orb
+Ability: Lightning Rod
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Hidden Power Ice
+- Thunderbolt
+- Volt Switch
+- Signal Beam
+
+Kecleon @ Assault Vest
+Ability: Protean
+EVs: 252 HP / 252 Atk / 4 SpD
+Brave Nature
+- Fake Out
+- Trick Room
+- Knock Off
+- Stealth Rock

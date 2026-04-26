@@ -1,4 +1,0 @@
-Name       = Wild Drop Items
-Version    = 1.0
-Essentials = 21.1
-Credits    = Vendily

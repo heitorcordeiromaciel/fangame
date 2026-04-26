@@ -4,1210 +4,398 @@
 Name = Cool Ribbon
 IconPosition = 0
 Description = Hoenn Cool Contest Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
 [HOENNCOOLSUPER]
 Name = Cool Ribbon Super
 IconPosition = 1
 Description = Hoenn Cool Contest Super Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCOOL
 #-------------------------------
 [HOENNCOOLHYPER]
 Name = Cool Ribbon Hyper
 IconPosition = 2
 Description = Hoenn Cool Contest Hyper Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCOOL,HOENNCOOLSUPER
 #-------------------------------
 [HOENNCOOLMASTER]
 Name = Cool Ribbon Master
 IconPosition = 3
 Description = Hoenn Cool Contest Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCOOL,HOENNCOOLSUPER,HOENNCOOLHYPER
 #-------------------------------
 [HOENNBEAUTY]
 Name = Beauty Ribbon
 IconPosition = 4
 Description = Hoenn Beauty Contest Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
 [HOENNBEAUTYSUPER]
 Name = Beauty Ribbon Super
 IconPosition = 5
 Description = Hoenn Beauty Contest Super Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNBEAUTY
 #-------------------------------
 [HOENNBEAUTYHYPER]
 Name = Beauty Ribbon Hyper
 IconPosition = 6
 Description = Hoenn Beauty Contest Hyper Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNBEAUTY,HOENNBEAUTYSUPER
 #-------------------------------
 [HOENNBEAUTYMASTER]
 Name = Beauty Ribbon Master
 IconPosition = 7
 Description = Hoenn Beauty Contest Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNBEAUTY,HOENNBEAUTYSUPER,HOENNBEAUTYHYPER
 #-------------------------------
 [HOENNCUTE]
 Name = Cute Ribbon
 IconPosition = 8
 Description = Hoenn Cute Contest Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
 [HOENNCUTESUPER]
 Name = Cute Ribbon Super
 IconPosition = 9
 Description = Hoenn Cute Contest Super Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCUTE
 #-------------------------------
 [HOENNCUTEHYPER]
 Name = Cute Ribbon Hyper
 IconPosition = 10
 Description = Hoenn Cute Contest Hyper Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCUTE,HOENNCUTESUPER
 #-------------------------------
 [HOENNCUTEMASTER]
 Name = Cute Ribbon Master
 IconPosition = 11
 Description = Hoenn Cute Contest Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNCUTE,HOENNCUTESUPER,HOENNCUTEHYPER
 #-------------------------------
 [HOENNSMART]
 Name = Smart Ribbon
 IconPosition = 12
 Description = Hoenn Smart Contest Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
 [HOENNSMARTSUPER]
 Name = Smart Ribbon Super
 IconPosition = 13
 Description = Hoenn Smart Contest Super Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNSMART
 #-------------------------------
 [HOENNSMARTHYPER]
 Name = Smart Ribbon Hyper
 IconPosition = 14
 Description = Hoenn Smart Contest Hyper Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNSMART,HOENNSMARTSUPER
 #-------------------------------
 [HOENNSMARTMASTER]
 Name = Smart Ribbon Master
 IconPosition = 15
 Description = Hoenn Smart Contest Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNSMART,HOENNSMARTSUPER,HOENNSMARTHYPER
 #-------------------------------
 [HOENNTOUGH]
 Name = Tough Ribbon
 IconPosition = 16
 Description = Hoenn Tough Contest Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
 [HOENNTOUGHSUPER]
 Name = Tough Ribbon Super
 IconPosition = 17
 Description = Hoenn Tough Contest Super Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNTOUGH
 #-------------------------------
 [HOENNTOUGHHYPER]
 Name = Tough Ribbon Hyper
 IconPosition = 18
 Description = Hoenn Tough Contest Hyper Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNTOUGH,HOENNTOUGHSUPER
 #-------------------------------
 [HOENNTOUGHMASTER]
 Name = Tough Ribbon Master
 IconPosition = 19
 Description = Hoenn Tough Contest Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = HOENNTOUGH,HOENNTOUGHSUPER,HOENNTOUGHHYPER
 #-------------------------------
 [SINNOHCOOL]
 Name = Cool Ribbon
 IconPosition = 20
 Description = Super Contest Cool Category Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
-[SINNOHCOOLGREAT]
+[SINNOHCOOLSUPER]
 Name = Cool Ribbon Great
 IconPosition = 21
 Description = Super Contest Cool Category Great Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCOOL
 #-------------------------------
-[SINNOHCOOLULTRA]
+[SINNOHCOOLHYPER]
 Name = Cool Ribbon Ultra
 IconPosition = 22
 Description = Super Contest Cool Category Ultra Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCOOL,SINNOHCOOLGREAT
 #-------------------------------
 [SINNOHCOOLMASTER]
 Name = Cool Ribbon Master
 IconPosition = 23
 Description = Super Contest Cool Category Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCOOL,SINNOHCOOLGREAT,SINNOHCOOLULTRA
 #-------------------------------
 [SINNOHBEAUTY]
 Name = Beauty Ribbon
 IconPosition = 24
 Description = Super Contest Beauty Category Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
-[SINNOHBEAUTYGREAT]
+[SINNOHBEAUTYSUPER]
 Name = Beauty Ribbon Great
 IconPosition = 25
 Description = Super Contest Beauty Category Great Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHBEAUTY
 #-------------------------------
-[SINNOHBEAUTYULTRA]
+[SINNOHBEAUTYHYPER]
 Name = Beauty Ribbon Ultra
 IconPosition = 26
 Description = Super Contest Beauty Category Ultra Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHBEAUTY,SINNOHBEAUTYGREAT
 #-------------------------------
 [SINNOHBEAUTYMASTER]
 Name = Beauty Ribbon Master
 IconPosition = 27
 Description = Super Contest Beauty Category Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHBEAUTY,SINNOHBEAUTYGREAT,SINNOHBEAUTYULTRA
 #-------------------------------
 [SINNOHCUTE]
 Name = Cute Ribbon
 IconPosition = 28
 Description = Super Contest Cute Category Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
-[SINNOHCUTEGREAT]
+[SINNOHCUTESUPER]
 Name = Cute Ribbon Great
 IconPosition = 29
 Description = Super Contest Cute Category Great Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCUTE
 #-------------------------------
-[SINNOHCUTEULTRA]
+[SINNOHCUTEHYPER]
 Name = Cute Ribbon Ultra
 IconPosition = 30
 Description = Super Contest Cute Category Ultra Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCUTE,SINNOHCUTEGREAT
 #-------------------------------
 [SINNOHCUTEMASTER]
 Name = Cute Ribbon Master
 IconPosition = 31
 Description = Super Contest Cute Category Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHCUTE,SINNOHCUTEGREAT,SINNOHCUTEULTRA
 #-------------------------------
 [SINNOHSMART]
 Name = Smart Ribbon
 IconPosition = 32
 Description = Super Contest Smart Category Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
-[SINNOHSMARTGREAT]
+[SINNOHSMARTSUPER]
 Name = Smart Ribbon Great
 IconPosition = 33
 Description = Super Contest Smart Category Great Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHSMART
 #-------------------------------
-[SINNOHSMARTULTRA]
+[SINNOHSMARTHYPER]
 Name = Smart Ribbon Ultra
 IconPosition = 34
 Description = Super Contest Smart Category Ultra Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHSMART,SINNOHSMARTGREAT
 #-------------------------------
 [SINNOHSMARTMASTER]
 Name = Smart Ribbon Master
 IconPosition = 35
 Description = Super Contest Smart Category Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHSMART,SINNOHSMARTGREAT,SINNOHSMARTULTRA
 #-------------------------------
 [SINNOHTOUGH]
 Name = Tough Ribbon
 IconPosition = 36
 Description = Super Contest Tough Category Normal Rank winner!
-Flags = ContestRibbon
 #-------------------------------
-[SINNOHTOUGHGREAT]
+[SINNOHTOUGHSUPER]
 Name = Tough Ribbon Great
 IconPosition = 37
 Description = Super Contest Tough Category Great Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHTOUGH
 #-------------------------------
-[SINNOHTOUGHULTRA]
+[SINNOHTOUGHHYPER]
 Name = Tough Ribbon Ultra
 IconPosition = 38
 Description = Super Contest Tough Category Ultra Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHTOUGH,SINNOHTOUGHGREAT
 #-------------------------------
 [SINNOHTOUGHMASTER]
 Name = Tough Ribbon Master
 IconPosition = 39
 Description = Super Contest Tough Category Master Rank winner!
-Flags = ContestRibbon
-PreviousRanks = SINNOHTOUGH,SINNOHTOUGHGREAT,SINNOHTOUGHULTRA
-#-------------------------------
-[CONTESTMEMORY]
-Name = Contest Memory Ribbon
-IconPosition = 40
-Description = A commemorative Ribbon representing all of the Ribbons you collected for contests somewhere long ago.
-Flags = ContestRibbon
-Title = the Treasured Memory
-PreviousRanks = HOENNCOOL,HOENNCOOLSUPER,HOENNCOOLHYPER,HOENNCOOLMASTER,HOENNBEAUTY,HOENNBEAUTYSUPER,HOENNBEAUTYHYPER,HOENNBEAUTYMASTER,HOENNCUTE,HOENNCUTESUPER,HOENNCUTEHYPER,HOENNCUTEMASTER,HOENNSMART,HOENNSMARTSUPER,HOENNSMARTHYPER,HOENNSMARTMASTER,HOENNTOUGH,HOENNTOUGHSUPER,HOENNTOUGHHYPER,HOENNTOUGHMASTER,SINNOHCOOL,SINNOHCOOLGREAT,SINNOHCOOLULTRA,SINNOHCOOLMASTER,SINNOHBEAUTY,SINNOHBEAUTYGREAT,SINNOHBEAUTYULTRA,SINNOHBEAUTYMASTER,SINNOHCUTE,SINNOHCUTEGREAT,SINNOHCUTEULTRA,SINNOHCUTEMASTER,SINNOHSMART,SINNOHSMARTGREAT,SINNOHSMARTULTRA,SINNOHSMARTMASTER,SINNOHTOUGH,SINNOHTOUGHGREAT,SINNOHTOUGHULTRA,SINNOHTOUGHMASTER
-#-------------------------------
-[CONTESTMEMORYGOLD]
-Name = Contest Memory Ribbon
-IconPosition = 41
-Description = A commemorative Ribbon representing all of the Ribbons you collected for contests somewhere long ago.
-Flags = ContestRibbon
-Title = the Treasured Memory
-PreviousRanks = HOENNCOOL,HOENNCOOLSUPER,HOENNCOOLHYPER,HOENNCOOLMASTER,HOENNBEAUTY,HOENNBEAUTYSUPER,HOENNBEAUTYHYPER,HOENNBEAUTYMASTER,HOENNCUTE,HOENNCUTESUPER,HOENNCUTEHYPER,HOENNCUTEMASTER,HOENNSMART,HOENNSMARTSUPER,HOENNSMARTHYPER,HOENNSMARTMASTER,HOENNTOUGH,HOENNTOUGHSUPER,HOENNTOUGHHYPER,HOENNTOUGHMASTER,SINNOHCOOL,SINNOHCOOLGREAT,SINNOHCOOLULTRA,SINNOHCOOLMASTER,SINNOHBEAUTY,SINNOHBEAUTYGREAT,SINNOHBEAUTYULTRA,SINNOHBEAUTYMASTER,SINNOHCUTE,SINNOHCUTEGREAT,SINNOHCUTEULTRA,SINNOHCUTEMASTER,SINNOHSMART,SINNOHSMARTGREAT,SINNOHSMARTULTRA,SINNOHSMARTMASTER,SINNOHTOUGH,SINNOHTOUGHGREAT,SINNOHTOUGHULTRA,SINNOHTOUGHMASTER
-#-------------------------------
-[COOLNESSMASTER]
-Name = Coolness Master Ribbon
-IconPosition = 42
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied Coolness in Pokémon Contests.
-Flags = ContestRibbon
-Title = the Former Star
-#-------------------------------
-[BEAUTYMASTER]
-Name = Beauty Master Ribbon
-IconPosition = 43
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied Beauty in Pokémon Contests.
-Flags = ContestRibbon
-Title = the Vintage Beauty
-#-------------------------------
-[CUTENESSMASTER]
-Name = Cuteness Master Ribbon
-IconPosition = 44
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied Cuteness in Pokémon Contests.
-Flags = ContestRibbon
-Title = the Former Idol
-#-------------------------------
-[CLEVERNESSMASTER]
-Name = Cleverness Master Ribbon
-IconPosition = 45
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied Cleverness in Pokémon Contests.
-Flags = ContestRibbon
-Title = the Historic Genius
-#-------------------------------
-[TOUGHNESSMASTER]
-Name = Toughness Master Ribbon
-IconPosition = 46
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied Toughness in Pokémon Contests.
-Flags = ContestRibbon
-Title = the Formerly Buff
-#-------------------------------
-[CONTESTSTAR]
-Name = Contest Star Ribbon
-IconPosition = 47
-Description = A Ribbon awarded to a Pokémon that has performed superbly in every kind of contest.
-Flags = ContestRibbon
-Title = the Shining Star
-PreviousRanks = COOLNESSMASTER,BEAUTYMASTER,CUTENESSMASTER,CLEVERNESSMASTER,TOUGHNESSMASTER
-#-------------------------------
-[TWINKLINGSTAR]
-Name = Twinkling Star Ribbon
-IconPosition = 48
-Description = A Ribbon awarded to a Pokémon that has perfectly embodied shining brilliance in Super Contest Shows.
-Flags = ContestRibbon
-Title = the Twinkling Star
-#-------------------------------
-[CHAMPION]
-Name = Champion Ribbon
-IconPosition = 49
-Description = A Ribbon awarded for clearing the Pokémon League and entering the Hall of Fame somewhere long ago.
-Flags = LeagueRibbon
-Title = the Champion
-#-------------------------------
-[HOENNCHAMPION]
-Name = Hoenn Champion Ribbon
-IconPosition = 50
-Description = A Ribbon awarded for beating the Hoenn Champion and entering the Hoenn Hall of Fame.
-Flags = LeagueRibbon
-Title = the Hoenn Champion
-#-------------------------------
-[SINNOHCHAMPION]
-Name = Sinnoh Champion Ribbon
-IconPosition = 51
-Description = A Ribbon awarded for beating the Sinnoh Champion and entering the Sinnoh Hall of Fame.
-Flags = LeagueRibbon
-Title = the Sinnoh Champion
-#-------------------------------
-[KALOSCHAMPION]
-Name = Kalos Champion Ribbon
-IconPosition = 52
-Description = A Ribbon awarded for beating the Kalos Champion and entering the Kalos Hall of Fame.
-Flags = LeagueRibbon
-Title = the Kalos Champion
-#-------------------------------
-[ALOLACHAMPION]
-Name = Alola Champion Ribbon
-IconPosition = 53
-Description = A Ribbon awarded for beating the Alola Champion and entering the Alola Hall of Fame.
-Flags = LeagueRibbon
-Title = the Alola Champion
-#-------------------------------
-[GALARCHAMPION]
-Name = Galar Champion Ribbon
-IconPosition = 54
-Description = A Ribbon awarded for beating the Galar Champion and entering the Galar Hall of Fame.
-Flags = LeagueRibbon
-Title = the Galar Champion
-#-------------------------------
-[PALDEACHAMPION]
-Name = Paldea Champion Ribbon
-IconPosition = 55
-Description = A Ribbon awarded for beating the Paldea Champion and entering the Paldea Hall of Fame.
-Flags = LeagueRibbon
-Title = the Paldea Champion
 #-------------------------------
 [WINNING]
 Name = Winning Ribbon
-IconPosition = 56
+IconPosition = 40
 Description = Ribbon awarded for clearing Hoenn's Battle Tower's Lv. 50 challenge.
-Flags = FrontierRibbon
 #-------------------------------
 [VICTORY]
 Name = Victory Ribbon
-IconPosition = 57
+IconPosition = 41
 Description = Ribbon awarded for clearing Hoenn's Battle Tower's Lv. 100 challenge.
-Flags = FrontierRibbon
-PreviousRanks = WINNING
 #-------------------------------
 [ABILITY]
 Name = Ability Ribbon
-IconPosition = 58
+IconPosition = 42
 Description = A Ribbon awarded for defeating the Tower Tycoon at the Battle Tower.
-Flags = FrontierRibbon
 #-------------------------------
 [GREATABILITY]
 Name = Great Ability Ribbon
-IconPosition = 59
+IconPosition = 43
 Description = A Ribbon awarded for defeating the Tower Tycoon at the Battle Tower.
-Flags = FrontierRibbon
-PreviousRanks = ABILITY
 #-------------------------------
 [DOUBLEABILITY]
 Name = Double Ability Ribbon
-IconPosition = 60
+IconPosition = 44
 Description = A Ribbon awarded for completing the Battle Tower Double challenge.
-Flags = FrontierRibbon
 #-------------------------------
 [MULTIABILITY]
 Name = Multi Ability Ribbon
-IconPosition = 61
+IconPosition = 45
 Description = A Ribbon awarded for completing the Battle Tower Multi challenge.
-Flags = FrontierRibbon
-PreviousRanks = DOUBLEABILITY
 #-------------------------------
 [PAIRABILITY]
 Name = Pair Ability Ribbon
-IconPosition = 62
+IconPosition = 46
 Description = A Ribbon awarded for completing the Battle Tower Link Multi challenge.
-Flags = FrontierRibbon
 #-------------------------------
 [WORLDABILITY]
 Name = World Ability Ribbon
-IconPosition = 63
+IconPosition = 47
 Description = A Ribbon awarded for completing the Wi-Fi Battle Tower challenge.
-Flags = FrontierRibbon
 #-------------------------------
-[BATTLEMEMORY]
-Name = Battle Memory Ribbon
-IconPosition = 64
-Description = A commemorative Ribbon representing all of the Ribbons you collected for battling somewhere long ago.
-Flags = FrontierRibbon
-Title = the Exciting Memory
-PreviousRanks = WINNING,VICTORY,ABILITY,GREATABILITY,DOUBLEABILITY,MULTIABILITY,PAIRABILITY,WORLDABILITY
+[CHAMPION]
+Name = Champion Ribbon
+IconPosition = 48
+Description = Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region.
 #-------------------------------
-[BATTLEMEMORYGOLD]
-Name = Battle Memory Ribbon
-IconPosition = 65
-Description = A commemorative Ribbon representing all of the Ribbons you collected for battling somewhere long ago.
-Flags = FrontierRibbon
-Title = the Exciting Memory
-PreviousRanks = WINNING,VICTORY,ABILITY,GREATABILITY,DOUBLEABILITY,MULTIABILITY,PAIRABILITY,WORLDABILITY
-#-------------------------------
-[SKILLFULBATTLER]
-Name = Skillful Battler Ribbon
-IconPosition = 66
-Description = A Ribbon that can be given to a Pokémon that has achieved victory in difficult battles.
-Flags = FrontierRibbon
-Title = the Veteran
-#-------------------------------
-[EXPERTBATTLER]
-Name = Expert Battler Ribbon
-IconPosition = 67
-Description = A Ribbon that can be given to a brave Pokémon that has honed its battle skills to an art.
-Flags = FrontierRibbon
-Title = the Master
-PreviousRanks = SKILLFULBATTLER
-#-------------------------------
-[BATTLETREEGREAT]
-Name = Battle Tree Great Ribbon
-IconPosition = 68
-Description = A Ribbon awarded for winning against a Battle Legend in the Battle Tree.
-Flags = FrontierRibbon
-Title = the Tree Victor
-#-------------------------------
-[BATTLETREEMASTER]
-Name = Battle Tree Master Ribbon
-IconPosition = 69
-Description = A Ribbon awarded for winning against a Battle Legend in super battles in the Battle Tree.
-Flags = FrontierRibbon
-Title = the Tree Master
-PreviousRanks = BATTLETREEGREAT
-#-------------------------------
-[TOWERMASTER]
-Name = Tower Master Ribbon
-IconPosition = 70
-Description = A Ribbon awarded for winning against a champion in the Battle Tower.
-Flags = FrontierRibbon
-Title = the Tower Master
-#-------------------------------
-[ARTIST]
-Name = Artist Ribbon
-IconPosition = 71
-Description = A Ribbon awarded for being chosen as a super sketch model in the Hoenn region.
-Flags = MemorialRibbon
-Title = the Model for Paintings
-#-------------------------------
-[EFFORT]
-Name = Effort Ribbon
-IconPosition = 72
-Description = Ribbon awarded for being an exceptionally hard worker.
-Flags = MemorialRibbon
-Title = the Once Well-Trained
-#-------------------------------
-[ALERT]
-Name = Alert Ribbon
-IconPosition = 73
-Description = A Ribbon for recalling an invigorating event that created life energy.
-Flags = MemorialRibbon
-Title = the Once Vigilant
-#-------------------------------
-[SHOCK]
-Name = Shock Ribbon
-IconPosition = 74
-Description = A Ribbon for recalling a thrilling event that made life more exciting.
-Flags = MemorialRibbon
-Title = the Once Cowardly
-#-------------------------------
-[DOWNCAST]
-Name = Downcast Ribbon
-IconPosition = 75
-Description = A Ribbon for recalling feelings of sadness that added spice to life.
-Flags = MemorialRibbon
-Title = the Once Shaken
-#-------------------------------
-[CARELESS]
-Name = Careless Ribbon
-IconPosition = 76
-Description = A Ribbon for recalling a careless error that helped steer life decisions.
-Flags = MemorialRibbon
-Title = the Once Imperfect
-#-------------------------------
-[RELAX]
-Name = Relax Ribbon
-IconPosition = 77
-Description = A Ribbon for recalling a refreshing event that added sparkle to life.
-Flags = MemorialRibbon
-Title = the Once Well-Rested
-#-------------------------------
-[SNOOZE]
-Name = Snooze Ribbon
-IconPosition = 78
-Description = A Ribbon for recalling a deep slumber that made life soothing.
-Flags = MemorialRibbon
-Title = the Once Sleepy
-#-------------------------------
-[SMILE]
-Name = Smile Ribbon
-IconPosition = 79
-Description = A Ribbon for recalling that smiles enrich the quality of life.
-Flags = MemorialRibbon
-Title = the Once Cheery
-#-------------------------------
-[GORGEOUS]
-Name = Gorgeous Ribbon
-IconPosition = 80
-Description = An extraordinarily gorgeous and extravagant Ribbon.
-Flags = MemorialRibbon
-Title = the Gorgeous
-#-------------------------------
-[ROYAL]
-Name = Royal Ribbon
-IconPosition = 81
-Description = An incredibly regal Ribbon with an air of nobility.
-Flags = MemorialRibbon
-Title = the Royal
-#-------------------------------
-[GORGEOUSROYAL]
-Name = Gorgeous Royal Ribbon
-IconPosition = 82
-Description = A gorgeous and regal Ribbon that is the peak of fabulous.
-Flags = MemorialRibbon
-Title = the Gorgeous Royal
-PreviousRanks = GORGEOUS,ROYAL
-#-------------------------------
-[FOOTPRINT]
-Name = Footprint Ribbon
-IconPosition = 83
-Description = A Ribbon awarded to a Pokémon deemed to have a top-quality footprint.
-Flags = MemorialRibbon
-Title = the Strutter
+[SINNOHCHAMP]
+Name = Sinnoh Champ Ribbon
+IconPosition = 49
+Description = Ribbon awarded for beating the Sinnoh Champion and entering the Hall of Fame.
 #-------------------------------
 [RECORD]
 Name = Record Ribbon
-IconPosition = 84
+IconPosition = 50
 Description = A Ribbon awarded for setting an incredible record.
-Flags = MemorialRibbon
-Title = the Record Holder
-#-------------------------------
-[LEGEND]
-Name = Legend Ribbon
-IconPosition = 85
-Description = A Ribbon awarded for setting a legendary record.
-Flags = MemorialRibbon
-Title = the Living Legend
-#-------------------------------
-[BESTFRIENDS]
-Name = Best Friends Ribbon
-IconPosition = 86
-Description = A Ribbon that can be given to a Pokémon with which you share a close and meaningful bond.
-Flags = MemorialRibbon
-Title = the Great Friend
-#-------------------------------
-[TRAINING]
-Name = Training Ribbon
-IconPosition = 87
-Description = A Ribbon that can be given to a Pokémon that has overcome rigorous trials and training.
-Flags = MemorialRibbon
-Title = the Tried and True
-#-------------------------------
-[BATTLEROYALMASTER]
-Name = Battle Royal Master Ribbon
-IconPosition = 88
-Description = A Ribbon that can be given to a Pokémon that has achieved victory in the Battle Royal.
-Flags = FrontierRibbon
-Title = the Royal Master
-#-------------------------------
-[MASTERRANK]
-Name = Master Rank Ribbon
-IconPosition = 89
-Description = A Ribbon awarded for winning against a Trainer in the Master Ball Tier of Ranked Battles.
-Flags = MemorialRibbon
-Title = the Rank Master
-#-------------------------------
-[PIONEER]
-Name = Hisui Ribbon
-IconPosition = 90
-Description = A ribbon awarded to a Pokémon that posed for a photograph in Hisui in the distant past.
-Flags = MemorialRibbon
-Title = of the Distant Past
-#-------------------------------
-[LIFETIME]
-Name = Once-in-a-Lifetime Ribbon
-IconPosition = 91
-Description = A rare ribbon found extremely infrequently on Pokémon obtained in a Surprise Trade.
-Flags = MemorialRibbon
-Title = the One-in-a-Million
 #-------------------------------
 [EVENT]
 Name = Event Ribbon
-IconPosition = 92
-Description = A Ribbon awarded for participating in a special Pokémon event.
-Flags = GiftRibbon
-Title = the Festive
+IconPosition = 51
+Description = Pokémon Event Participation Ribbon.
+#-------------------------------
+[LEGEND]
+Name = Legend Ribbon
+IconPosition = 52
+Description = A Ribbon awarded for setting a legendary record.
+#-------------------------------
+[GORGEOUS]
+Name = Gorgeous Ribbon
+IconPosition = 53
+Description = An extraordinarily gorgeous and extravagant Ribbon.
+#-------------------------------
+[ROYAL]
+Name = Royal Ribbon
+IconPosition = 54
+Description = An incredibly regal Ribbon with an air of nobility.
+#-------------------------------
+[GORGEOUSROYAL]
+Name = Gorgeous Royal Ribbon
+IconPosition = 55
+Description = A gorgeous and regal Ribbon that is the peak of fabulous.
+#-------------------------------
+[ALERT]
+Name = Alert Ribbon
+IconPosition = 56
+Description = A Ribbon for recalling an invigorating event that created life energy.
+#-------------------------------
+[SHOCK]
+Name = Shock Ribbon
+IconPosition = 57
+Description = A Ribbon for recalling a thrilling event that made life more exciting.
+#-------------------------------
+[DOWNCAST]
+Name = Downcast Ribbon
+IconPosition = 58
+Description = A Ribbon for recalling feelings of sadness that added spice to life.
+#-------------------------------
+[CARELESS]
+Name = Careless Ribbon
+IconPosition = 59
+Description = A Ribbon for recalling a careless error that helped steer life decisions.
+#-------------------------------
+[RELAX]
+Name = Relax Ribbon
+IconPosition = 60
+Description = A Ribbon for recalling a refreshing event that added sparkle to life.
+#-------------------------------
+[SNOOZE]
+Name = Snooze Ribbon
+IconPosition = 61
+Description = A Ribbon for recalling a deep slumber that made life soothing.
+#-------------------------------
+[SMILE]
+Name = Smile Ribbon
+IconPosition = 62
+Description = A Ribbon for recalling that smiles enrich the quality of life.
+#-------------------------------
+[FOOTPRINT]
+Name = Footprint Ribbon
+IconPosition = 63
+Description = A Ribbon awarded to a Pokémon deemed to have a top-quality footprint.
+#-------------------------------
+[ARTIST]
+Name = Artist Ribbon
+IconPosition = 64
+Description = Ribbon awarded for being chosen as a super sketch model in Hoenn.
+#-------------------------------
+[EFFORT]
+Name = Effort Ribbon
+IconPosition = 65
+Description = Ribbon awarded for being an exceptionally hard worker.
 #-------------------------------
 [BIRTHDAY]
 Name = Birthday Ribbon
-IconPosition = 93
-Description = A Ribbon that commemorates a birthday.
-Flags = GiftRibbon
-Title = the Best Buddy
+IconPosition = 66
+Description = A Ribbon to celebrate a birthday.
 #-------------------------------
 [SPECIAL]
 Name = Special Ribbon
-IconPosition = 94
+IconPosition = 67
 Description = A special Ribbon for a special day.
-Flags = GiftRibbon
-Title = the Premium
-#-------------------------------
-[SOUVENIR]
-Name = Souvenir Ribbon
-IconPosition = 95
-Description = A Ribbon for cherishing a special memory.
-Flags = GiftRibbon
-Title = the Cherished
-#-------------------------------
-[NATIONAL]
-Name = National Ribbon
-IconPosition = 96
-Description = A Ribbon awarded for overcoming all difficult challenges.
-Flags = GiftRibbon
-Title = the Triumphant
-#-------------------------------
-[COUNTRY]
-Name = Country Ribbon
-IconPosition = 97
-Description = A Ribbon awarded to a Pokémon League Champion.
-Flags = GiftRibbon
-Title = the Victor
-#-------------------------------
-[BATTLECHAMPION]
-Name = Battle Champion Ribbon
-IconPosition = 98
-Description = A Ribbon awarded to a Battle Competition Champion.
-Flags = GiftRibbon
-Title = the Battle Champion
-#-------------------------------
-[REGIONALCHAMPION]
-Name = Regional Champion Ribbon
-IconPosition = 99
-Description = A Ribbon awarded to a Regional Champion in the Pokémon World Championships.
-Flags = GiftRibbon
-Title = the Regional Champion
-PreviousRanks = BATTLECHAMPION
-#-------------------------------
-[EARTH]
-Name = Earth Ribbon
-IconPosition = 100
-Description = A Ribbon awarded for winning one hundred battles in a row.
-Flags = GiftRibbon
-Title = the 100x Victorious
-#-------------------------------
-[WORLD]
-Name = World Ribbon
-IconPosition = 101
-Description = A Ribbon awarded to a Pokémon League Champion.
-Flags = GiftRibbon
-Title = the World Conqueror
-#-------------------------------
-[NATIONALCHAMPION]
-Name = National Champion Ribbon
-IconPosition = 102
-Description = A Ribbon awarded to a National Champion in the Pokémon World Championships.
-Flags = GiftRibbon
-Title = the National Champion
-#-------------------------------
-[WORLDCHAMPION]
-Name = World Champion Ribbon
-IconPosition = 103
-Description = A Ribbon awarded to a World Champion in the Pokémon World Championships.
-Flags = GiftRibbon
-Title = the World Champion
-PreviousRanks = NATIONALCHAMPION
 #-------------------------------
 [CLASSIC]
 Name = Classic Ribbon
-IconPosition = 104
+IconPosition = 68
 Description = A Ribbon that proclaims love for Pokémon.
-Flags = GiftRibbon
-Title = the Pokémon Fan
 #-------------------------------
 [PREMIER]
 Name = Premier Ribbon
-IconPosition = 105
-Description = A Ribbon awarded for a special holiday.
-Flags = GiftRibbon
-Title = the Celebratory
+IconPosition = 69
+Description = Special Holiday Ribbon.
 #-------------------------------
-[RED]
-Name = Red Ribbon
-IconPosition = 106
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
-#-------------------------------
-[GREEN]
-Name = Green Ribbon
-IconPosition = 107
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
-#-------------------------------
-[BLUE]
-Name = Blue Ribbon
-IconPosition = 108
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
-#-------------------------------
-[MARINE]
-Name = Marine Ribbon
-IconPosition = 109
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
-#-------------------------------
-[LAND]
-Name = Land Ribbon
-IconPosition = 110
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
-#-------------------------------
-[SKY]
-Name = Sky Ribbon
-IconPosition = 111
-Description = A commemorative Ribbon obtained in a Mystery Zone.
-Flags = GiftRibbon
+[SOUVENIR]
+Name = Souvenir Ribbon
+IconPosition = 70
+Description = A Ribbon to cherish a special memory.
 #-------------------------------
 [WISHING]
 Name = Wishing Ribbon
-IconPosition = 112
+IconPosition = 71
 Description = A Ribbon said to make your wish come true.
-Flags = GiftRibbon
-Title = the Wish Granter
 #-------------------------------
-[LUNCHTIMEMARK]
-Name = Lunchtime Mark
-IconPosition = 113
-Description = A mark for a peckish Pokémon.
-Flags = TimeMark
-Title = the Peckish
-IsMark = true
+[NATIONAL]
+Name = National Ribbon
+IconPosition = 72
+Description = A Ribbon awarded for overcoming all difficult challenges.
 #-------------------------------
-[SLEEPYTIMEMARK]
-Name = Sleepy-Time Mark
-IconPosition = 114
-Description = A mark for a sleepy Pokémon.
-Flags = TimeMark
-Title = the Sleepy
-IsMark = true
+[COUNTRY]
+Name = Country Ribbon
+IconPosition = 73
+Description = Pokémon League Champion Ribbon.
 #-------------------------------
-[DUSKMARK]
-Name = Dusk Mark
-IconPosition = 115
-Description = A mark for a dozy Pokémon.
-Flags = TimeMark
-Title = the Dozy
-IsMark = true
+[BATTLECHAMPION]
+Name = Battle Champion Ribbon
+IconPosition = 74
+Description = Battle Competition Champion Ribbon.
 #-------------------------------
-[DAWNMARK]
-Name = Dawn Mark
-IconPosition = 116
-Description = A mark for an early-riser Pokémon.
-Flags = TimeMark
-Title = the Early Riser
-IsMark = true
+[REGIONALCHAMPION]
+Name = Regional Champion Ribbon
+IconPosition = 75
+Description = Pokémon World Championships Regional Champion Ribbon.
 #-------------------------------
-[CLOUDYMARK]
-Name = Cloudy Mark
-IconPosition = 117
-Description = A mark for a cloud-watching Pokémon.
-Flags = WeatherMark
-Title = the Cloud Watcher
-IsMark = true
+[EARTH]
+Name = Earth Ribbon
+IconPosition = 76
+Description = A Ribbon awarded for winning 100 matches in a row.
 #-------------------------------
-[RAINYMARK]
-Name = Rainy Mark
-IconPosition = 118
-Description = A mark for a sodden Pokémon.
-Flags = WeatherMark
-Title = the Sodden
-IsMark = true
+[WORLD]
+Name = World Ribbon
+IconPosition = 77
+Description = Pokémon League Champion Ribbon.
 #-------------------------------
-[STORMYMARK]
-Name = Stormy Mark
-IconPosition = 119
-Description = A mark for a thunderstruck Pokémon.
-Flags = WeatherMark
-Title = the Thunderstruck
-IsMark = true
+[NATIONALCHAMPION]
+Name = National Champion Ribbon
+IconPosition = 78
+Description = Pokémon World Championships National Champion Ribbon.
 #-------------------------------
-[SNOWYMARK]
-Name = Snowy Mark
-IconPosition = 120
-Description = A mark for a snow-frolicking Pokémon.
-Flags = WeatherMark
-Title = the Snow Frolicker
-IsMark = true
-#-------------------------------
-[BLIZZARDMARK]
-Name = Blizzard Mark
-IconPosition = 121
-Description = A mark for a shivering Pokémon.
-Flags = WeatherMark
-Title = the Shivering
-IsMark = true
-#-------------------------------
-[DRYMARK]
-Name = Dry Mark
-IconPosition = 122
-Description = A mark for a parched Pokémon.
-Flags = WeatherMark
-Title = the Parched
-IsMark = true
-#-------------------------------
-[SANDSTORMMARK]
-Name = Sandstorm Mark
-IconPosition = 123
-Description = A mark for a sandswept Pokémon.
-Flags = WeatherMark
-Title = the Sandswept
-IsMark = true
-#-------------------------------
-[MISTYMARK]
-Name = Misty Mark
-IconPosition = 124
-Description = A mark for a mist-drifter Pokémon.
-Flags = WeatherMark
-Title = the Mist Drifter
-IsMark = true
-#-------------------------------
-[DESTINYMARK]
-Name = Destiny Mark
-IconPosition = 125
-Description = A mark of a chosen Pokémon.
-Flags = EncounterMark
-Title = the Chosen One
-IsMark = true
-#-------------------------------
-[FISHINGMARK]
-Name = Fishing Mark
-IconPosition = 126
-Description = A mark for a catch-of-the-day Pokémon.
-Flags = EncounterMark
-Title = the Catch of the Day
-IsMark = true
-#-------------------------------
-[CURRYMARK]
-Name = Curry Mark
-IconPosition = 127
-Description = A mark for a curry-connoisseur Pokémon.
-Flags = EncounterMark
-Title = the Curry Connoisseur
-IsMark = true
-#-------------------------------
-[RAREMARK]
-Name = Rare Mark
-IconPosition = 128
-Description = A mark for a reclusive Pokémon.
-Flags = RarityMark
-Title = the Recluse
-IsMark = true
-#-------------------------------
-[UNCOMMONMARK]
-Name = Uncommon Mark
-IconPosition = 129
-Description = A mark for a sociable Pokémon.
-Flags = RarityMark
-Title = the Sociable
-IsMark = true
-#-------------------------------
-[ROWDYMARK]
-Name = Rowdy Mark
-IconPosition = 130
-Description = A mark for a rowdy Pokémon.
-Flags = PersonalityMark
-Title = the Rowdy
-IsMark = true
-#-------------------------------
-[ABSENTMINDEDMARK]
-Name = Absent-Minded Mark
-IconPosition = 131
-Description = A mark for a spacey Pokémon.
-Flags = PersonalityMark
-Title = the Spacey
-IsMark = true
-#-------------------------------
-[JITTERYMARK]
-Name = Jittery Mark
-IconPosition = 132
-Description = A mark for an anxious Pokémon.
-Flags = PersonalityMark
-Title = the Anxious
-IsMark = true
-#-------------------------------
-[EXCITEDMARK]
-Name = Excited Mark
-IconPosition = 133
-Description = A mark for a giddy Pokémon.
-Flags = PersonalityMark
-Title = the Giddy
-IsMark = true
-#-------------------------------
-[CHARISMATICMARK]
-Name = Charismatic Mark
-IconPosition = 134
-Description = A mark for a radiant Pokémon.
-Flags = PersonalityMark
-Title = the Radiant
-IsMark = true
-#-------------------------------
-[CALMNESSMARK]
-Name = Calmness Mark
-IconPosition = 135
-Description = A mark for a serene Pokémon.
-Flags = PersonalityMark
-Title = the Serene
-IsMark = true
-#-------------------------------
-[INTENSEMARK]
-Name = Intense Mark
-IconPosition = 136
-Description = A mark for a feisty Pokémon.
-Flags = PersonalityMark
-Title = the Feisty
-IsMark = true
-#-------------------------------
-[ZONEDOUTMARK]
-Name = Zoned-Out Mark
-IconPosition = 137
-Description = A mark for a daydreaming Pokémon.
-Flags = PersonalityMark
-Title = the Daydreamer
-IsMark = true
-#-------------------------------
-[JOYFULMARK]
-Name = Joyful Mark
-IconPosition = 138
-Description = A mark for a joyful Pokémon.
-Flags = PersonalityMark
-Title = the Joyful
-IsMark = true
-#-------------------------------
-[ANGRYMARK]
-Name = Angry Mark
-IconPosition = 139
-Description = A mark for a furious Pokémon.
-Flags = PersonalityMark
-Title = the Furious
-IsMark = true
-#-------------------------------
-[SMILEYMARK]
-Name = Smiley Mark
-IconPosition = 140
-Description = A mark for a beaming Pokémon.
-Flags = PersonalityMark
-Title = the Beaming
-IsMark = true
-#-------------------------------
-[TEARYMARK]
-Name = Teary Mark
-IconPosition = 141
-Description = A mark for a teary-eyed Pokémon.
-Flags = PersonalityMark
-Title = the Teary-Eyed
-IsMark = true
-#-------------------------------
-[UPBEATMARK]
-Name = Upbeat Mark
-IconPosition = 142
-Description = A mark for a chipper Pokémon.
-Flags = PersonalityMark
-Title = the Chipper
-IsMark = true
-#-------------------------------
-[PEEVEDMARK]
-Name = Peeved Mark
-IconPosition = 143
-Description = A mark for a grumpy Pokémon.
-Flags = PersonalityMark
-Title = the Grumpy
-IsMark = true
-#-------------------------------
-[INTELLECTUALMARK]
-Name = Intellectual Mark
-IconPosition = 144
-Description = A mark for a scholarly Pokémon.
-Flags = PersonalityMark
-Title = the Scholar
-IsMark = true
-#-------------------------------
-[FEROCIOUSMARK]
-Name = Ferocious Mark
-IconPosition = 145
-Description = A mark for a rampaging Pokémon.
-Flags = PersonalityMark
-Title = the Rampaging
-IsMark = true
-#-------------------------------
-[CRAFTYMARK]
-Name = Crafty Mark
-IconPosition = 146
-Description = A mark for an opportunistic Pokémon.
-Flags = PersonalityMark
-Title = the Opportunist
-IsMark = true
-#-------------------------------
-[SCOWLINGMARK]
-Name = Scowling Mark
-IconPosition = 147
-Description = A mark for a stern Pokémon.
-Flags = PersonalityMark
-Title = the Stern
-IsMark = true
-#-------------------------------
-[KINDLYMARK]
-Name = Kindly Mark
-IconPosition = 148
-Description = A mark for a kindhearted Pokémon.
-Flags = PersonalityMark
-Title = the Kindhearted
-IsMark = true
-#-------------------------------
-[FLUSTEREDMARK]
-Name = Flustered Mark
-IconPosition = 149
-Description = A mark for an easily flustered Pokémon.
-Flags = PersonalityMark
-Title = the Easily Flustered
-IsMark = true
-#-------------------------------
-[PUMPEDUPMARK]
-Name = Pumped-Up Mark
-IconPosition = 150
-Description = A mark for a driven Pokémon.
-Flags = PersonalityMark
-Title = the Driven
-IsMark = true
-#-------------------------------
-[ZEROENERGYMARK]
-Name = Zero Energy Mark
-IconPosition = 151
-Description = A mark for an apathetic Pokémon.
-Flags = PersonalityMark
-Title = the Apathetic
-IsMark = true
-#-------------------------------
-[PRIDEFULMARK]
-Name = Prideful Mark
-IconPosition = 152
-Description = A mark for an arrogant Pokémon.
-Flags = PersonalityMark
-Title = the Arrogant
-IsMark = true
-#-------------------------------
-[UNSUREMARK]
-Name = Unsure Mark
-IconPosition = 153
-Description = A mark for an unsure Pokémon.
-Flags = PersonalityMark
-Title = the Reluctant
-IsMark = true
-#-------------------------------
-[HUMBLEMARK]
-Name = Humble Mark
-IconPosition = 154
-Description = A mark for a humble Pokémon.
-Flags = PersonalityMark
-Title = the Humble
-IsMark = true
-#-------------------------------
-[THORNYMARK]
-Name = Thorny Mark
-IconPosition = 155
-Description = A mark for a pompous Pokémon.
-Flags = PersonalityMark
-Title = the Pompous
-IsMark = true
-#-------------------------------
-[VIGORMARK]
-Name = Vigor Mark
-IconPosition = 156
-Description = A mark for a lively Pokémon.
-Flags = PersonalityMark
-Title = the Lively
-IsMark = true
-#-------------------------------
-[SLUMPMARK]
-Name = Slump Mark
-IconPosition = 157
-Description = A mark for a worn-out Pokémon.
-Flags = PersonalityMark
-Title = the Worn-Out
-IsMark = true
-#-------------------------------
-[JUMBOMARK]
-Name = Jumbo Mark
-IconPosition = 158
-Description = A mark for a Pokémon that's the largest it can be.
-Flags = SizeMark
-Title = the Great
-IsMark = true
-#-------------------------------
-[MINIMARK]
-Name = Mini Mark
-IconPosition = 159
-Description = A mark for a Pokémon that's the smallest it can be.
-Flags = SizeMark
-Title = the Teeny
-IsMark = true
-#-------------------------------
-[ITEMFINDERMARK]
-Name = Itemfinder Mark
-IconPosition = 160
-Description = A mark for a Pokémon that likes to pick things up.
-Flags = PartyMark
-Title = the Treasure Hunter
-IsMark = true
-#-------------------------------
-[PARTNERMARK]
-Name = Partner Mark
-IconPosition = 161
-Description = A mark for a friendly Pokémon.
-Flags = PartyMark
-Title = the Reliable Partner
-IsMark = true
-#-------------------------------
-[GOURMANDMARK]
-Name = Gourmand Mark
-IconPosition = 162
-Description = A mark for a Pokémon gourmet.
-Flags = PartyMark
-Title = the Gourmet
-IsMark = true
-#-------------------------------
-[ALPHAMARK]
-Name = Alpha Mark
-IconPosition = 163
-Description = A mark for a Pokémon that was an alpha.
-Flags = BossMark
-Title = the Former Alpha
-IsMark = true
-#-------------------------------
-[MIGHTIESTMARK]
-Name = Mightiest Mark
-IconPosition = 164
-Description = A mark for an especially mighty Pokémon.
-Flags = BossMark
-Title = the Unrivaled
-IsMark = true
-#-------------------------------
-[TITANMARK]
-Name = Titan Mark
-IconPosition = 165
-Description = A mark for a Pokémon that was a Titan.
-Flags = BossMark
-Title = the Former Titan
-IsMark = true
-#-------------------------------
-[PARTNER]
-Name = Partner Ribbon
-IconPosition = 166
-Description = A special Ribbon awarded to a Pokémon that was once partnered with another great Trainer.
-Flags = MemorialRibbon
-Title = /Owner/'s
-PrefixTitle = true
+[WORLDCHAMPION]
+Name = World Champion Ribbon
+IconPosition = 79
+Description = Pokémon World Championships World Champion Ribbon.

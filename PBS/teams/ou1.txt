@@ -1,0 +1,53 @@
+Salamence @ Flyinium Z
+Ability: Moxie
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Fly
+- Outrage
+- Earthquake
+
+Nihilego @ Choice Specs
+Ability: Beast Boost
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+- Power Gem
+- Sludge Bomb
+- Hidden Power Fire
+- Thunderbolt
+
+Hariyama @ Choice Band
+Ability: Guts
+EVs: 252 HP / 252 Atk
+Adamant Nature
+- Close Combat
+- Fake Out
+- Knock Off
+- Bullet Punch
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Scald
+- Recover
+- Haze
+- Toxic
+
+Azumarill @ Sitrus Berry
+Ability: Huge Power
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Play Rough
+- Aqua Jet
+- Knock Off
+- Waterfall
+
+Hippowdon @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 144 Def / 112 SpD
+Impish Nature
+- Slack Off
+- Earthquake
+- Stealth Rock
+- Toxic

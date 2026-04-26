@@ -1,0 +1,53 @@
+Swampert @ Swampertite
+Ability: Damp
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+- Protect
+- Ice Punch
+- Waterfall
+- Earthquake
+
+Pelipper @ Sitrus Berry
+Ability: Drizzle
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+- Hurricane
+- Protect
+- U-turn
+- Wide Guard
+
+Politoed @ Leftovers
+Ability: Drizzle
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Scald
+- Protect
+- Icy Wind
+- Helping Hand
+
+Tornadus-Therian @ Rocky Helmet
+Ability: Regenerator
+EVs: 4 HP / 252 SpA / 252 Spe
+Hasty Nature
+- U-turn
+- Hurricane
+- Knock Off
+- Sludge Bomb
+
+Zapdos @ Sitrus Berry
+Ability: Static
+EVs: 252 HP / 36 Def / 80 SpA / 124 SpD / 16 Spe
+Modest Nature
+- Roost
+- Thunder
+- Hurricane
+- Volt Switch
+
+Kartana @ Life Orb
+Ability: Beast Boost
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Leaf Blade
+- Sacred Sword
+- Smart Strike
+- Protect
