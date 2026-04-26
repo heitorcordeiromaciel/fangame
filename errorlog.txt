@@ -1,0 +1,110 @@
+
+=================
+
+[2026-04-26 11:49:14 -0300]
+[Pokémon Essentials version 21.1]
+[v21.1 Hotfixes 1.0.9]
+
+Error in Plugin: [v21.1 Hotfixes]
+Exception: NameError
+Message: undefined method `pbCheckEventTriggerAfterTurning' for class `Game_Event'
+
+Backtrace:
+[v21.1 Hotfixes] Misc bug fixes.rb:558:in `<class:Game_Event>'
+[v21.1 Hotfixes] Misc bug fixes.rb:545:in `<main>'
+005_PluginManager.rb:635:in `eval'
+005_PluginManager.rb:635:in `block (2 levels) in runPlugins'
+005_PluginManager.rb:625:in `each'
+005_PluginManager.rb:625:in `block in runPlugins'
+005_PluginManager.rb:616:in `each'
+005_PluginManager.rb:616:in `runPlugins'
+999_Main.rb:34:in `mainFunctionDebug'
+999_Main.rb:18:in `block in mainFunction'
+
+=================
+
+[2026-04-26 11:50:01 -0300]
+[Pokémon Essentials version 21.1]
+[v21.1 Hotfixes 1.0.9]
+
+Error in Plugin: [v21.1 Hotfixes]
+Exception: NameError
+Message: undefined method `pbCheckEventTriggerAfterTurning' for class `Game_Event'
+
+Backtrace:
+[v21.1 Hotfixes] Misc bug fixes.rb:558:in `<class:Game_Event>'
+[v21.1 Hotfixes] Misc bug fixes.rb:545:in `<main>'
+005_PluginManager.rb:635:in `eval'
+005_PluginManager.rb:635:in `block (2 levels) in runPlugins'
+005_PluginManager.rb:625:in `each'
+005_PluginManager.rb:625:in `block in runPlugins'
+005_PluginManager.rb:616:in `each'
+005_PluginManager.rb:616:in `runPlugins'
+999_Main.rb:34:in `mainFunctionDebug'
+999_Main.rb:18:in `block in mainFunction'
+
+=================
+
+[2026-04-26 11:50:20 -0300]
+[Pokémon Essentials version 21.1]
+[v21.1 Hotfixes 1.0.9]
+
+Error in Plugin: [v21.1 Hotfixes]
+Exception: NameError
+Message: undefined method `pbCheckEventTriggerAfterTurning' for class `Game_Event'
+
+Backtrace:
+[v21.1 Hotfixes] Misc bug fixes.rb:558:in `<class:Game_Event>'
+[v21.1 Hotfixes] Misc bug fixes.rb:545:in `<main>'
+005_PluginManager.rb:635:in `eval'
+005_PluginManager.rb:635:in `block (2 levels) in runPlugins'
+005_PluginManager.rb:625:in `each'
+005_PluginManager.rb:625:in `block in runPlugins'
+005_PluginManager.rb:616:in `each'
+005_PluginManager.rb:616:in `runPlugins'
+999_Main.rb:34:in `mainFunctionDebug'
+999_Main.rb:18:in `block in mainFunction'
+
+=================
+
+[2026-04-26 11:51:33 -0300]
+[Pokémon Essentials version 21.1]
+[v21.1 Hotfixes 1.0.9]
+
+Error in Plugin: [v21.1 Hotfixes]
+Exception: NameError
+Message: undefined method `pbCheckEventTriggerAfterTurning' for class `Game_Event'
+
+Backtrace:
+[v21.1 Hotfixes] Misc bug fixes.rb:558:in `<class:Game_Event>'
+[v21.1 Hotfixes] Misc bug fixes.rb:545:in `<main>'
+005_PluginManager.rb:635:in `eval'
+005_PluginManager.rb:635:in `block (2 levels) in runPlugins'
+005_PluginManager.rb:625:in `each'
+005_PluginManager.rb:625:in `block in runPlugins'
+005_PluginManager.rb:616:in `each'
+005_PluginManager.rb:616:in `runPlugins'
+999_Main.rb:34:in `mainFunctionDebug'
+999_Main.rb:18:in `block in mainFunction'
+
+=================
+
+[2026-04-26 11:53:14 -0300]
+[Pokémon Essentials version 21.1]
+[v21.1 Hotfixes 1.0.9]
+
+Error in Plugin: [v21.1 Hotfixes]
+Exception: NameError
+Message: undefined method `pbCheckEventTriggerAfterTurning' for class `Game_Event'
+
+Backtrace:
+[v21.1 Hotfixes] Misc bug fixes.rb:558:in `<class:Game_Event>'
+[v21.1 Hotfixes] Misc bug fixes.rb:545:in `<main>'
+005_PluginManager.rb:635:in `eval'
+005_PluginManager.rb:635:in `block (2 levels) in runPlugins'
+005_PluginManager.rb:625:in `each'
+005_PluginManager.rb:625:in `block in runPlugins'
+005_PluginManager.rb:616:in `each'
+005_PluginManager.rb:616:in `runPlugins'
+999_Main.rb:34:in `mainFunctionDebug'
+999_Main.rb:18:in `block in mainFunction'

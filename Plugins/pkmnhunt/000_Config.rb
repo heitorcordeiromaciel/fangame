@@ -10,7 +10,6 @@ module PkmnHunt
     }.freeze
 
     # Species Symbols that will never appear as hunt targets.
-    # Add any legendary, mythical, or otherwise undesirable species here.
     # Example: :ARCEUS, :MEWTWO, :MEW
     SPECIES_BLACKLIST = [
       # Gen 1
@@ -62,30 +61,7 @@ module PkmnHunt
     # Examples:
     #   :MEOWTH  => 2          (always Galarian form)
     #   :ROTOM   => [1, 2, 3]  (randomly Heat, Wash, or Frost)
-    REGIONAL_FORMS = {
-      :AXEW => 1,
-      :FRAXURE => 1,
-      :HAXORUS => 1,
-      :AVALUGG => 1,
-      :SANDSHREW => 1,
-      :SANDSLASH => 1,
-      :SHINX => 1,
-      :LUXIO => 1,
-      :LUXRAY => 1,
-      :BRAVIARY => 1,
-      :MEOWTH => 2,
-      :WOOPER => 1,
-      :GEODUDE => 1,
-      :GRAVELLER => 1,
-      :GOLEM => 1,
-      :DREEPY => 1,
-      :DRAKLOAK => 1,
-      :DRAGAPULT => 1,
-      :ARON => [0, 2, 3, 4],
-      :LAIRON => [0, 2, 3, 4],
-      :AGGRON => [0, 2, 3, 4]
-
-    }.freeze
+    REGIONAL_FORMS = {}.freeze
 
     # Poke Ball Symbols that will never appear as HARD hunt requirements.
     # Add any balls that cannot be normally obtained in your game here.
